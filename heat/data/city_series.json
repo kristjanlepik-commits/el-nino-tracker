@@ -24091,10 +24091,10 @@
   "Nottingham": {
    "country": "UK",
    "station": "Nottingham Watnall",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "source": "Met Office",
-   "cut_at": "11-15",
+   "cut_at": "11-30",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -26027,9 +26027,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 334,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 1,
      "days_to_cut": {
@@ -26057,10 +26057,10 @@
   "Belfast": {
    "country": "UK",
    "station": "Belfast Aldergrove",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "source": "Met Office",
-   "cut_at": "11-15",
+   "cut_at": "11-30",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -28722,9 +28722,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 334,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
@@ -43347,10 +43347,10 @@
   "Budapest": {
    "country": "HU",
    "station": "Budapest/Pestszentlorinc",
-   "counted_to": "2026-11-09",
-   "last_observation": "2026-11-09",
+   "counted_to": "2026-11-23",
+   "last_observation": "2026-11-23",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-09",
+   "cut_at": "11-23",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -44821,7 +44821,7 @@
     },
     "2026": {
      "window_days": 121,
-     "full_days": 220,
+     "full_days": 227,
      "usable_to_cut": true,
      "usable_full_year": false,
      "nights_to_cut": 27,
@@ -44851,10 +44851,10 @@
   "Santiago del Estero": {
    "country": "AR",
    "station": "Santiago del Estero",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -44946,11 +44946,11 @@
      }
     },
     "1956": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 5,
      "nights_full_year": 42,
      "days_to_cut": {
       "90": 1,
@@ -44973,14 +44973,14 @@
      "warmest_night_to_cut_c": 26.4
     },
     "1957": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 13,
      "nights_full_year": 81,
      "days_to_cut": {
-      "90": 5,
+      "90": 6,
       "95": 2,
       "99": 0
      },
@@ -45000,19 +45000,19 @@
      "warmest_night_to_cut_c": 25.8
     },
     "1958": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 10,
      "nights_full_year": 56,
      "days_to_cut": {
-      "90": 2,
-      "95": 0,
+      "90": 5,
+      "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -45023,15 +45023,15 @@
      },
      "warmest_night_c": 25.8,
      "warmest_day_c": 41.6,
-     "warmest_day_to_cut_c": 40.4,
-     "warmest_night_to_cut_c": 23.9
+     "warmest_day_to_cut_c": 41.6,
+     "warmest_night_to_cut_c": 24.7
     },
     "1959": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 7,
      "nights_full_year": 62,
      "days_to_cut": {
       "90": 2,
@@ -45051,17 +45051,17 @@
      "warmest_night_c": 25.4,
      "warmest_day_c": 39.8,
      "warmest_day_to_cut_c": 39.4,
-     "warmest_night_to_cut_c": 21.9
+     "warmest_night_to_cut_c": 22.2
     },
     "1960": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 9,
+     "nights_to_cut": 13,
      "nights_full_year": 77,
      "days_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -45077,23 +45077,23 @@
      },
      "warmest_night_c": 24.2,
      "warmest_day_c": 41.6,
-     "warmest_day_to_cut_c": 37.7,
+     "warmest_day_to_cut_c": 39.5,
      "warmest_night_to_cut_c": 22.2
     },
     "1961": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 12,
      "nights_full_year": 77,
      "days_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
+      "90": 3,
       "95": 0,
       "99": 0
      },
@@ -45108,21 +45108,21 @@
      "warmest_night_to_cut_c": 24.2
     },
     "1962": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 7,
+     "nights_to_cut": 14,
      "nights_full_year": 87,
      "days_to_cut": {
-      "90": 2,
-      "95": 2,
-      "99": 0
+      "90": 8,
+      "95": 5,
+      "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 2,
-      "99": 0
+      "90": 4,
+      "95": 3,
+      "99": 1
      },
      "days_full_year": {
       "90": 19,
@@ -45131,20 +45131,20 @@
      },
      "warmest_night_c": 28.8,
      "warmest_day_c": 46.4,
-     "warmest_day_to_cut_c": 41.5,
-     "warmest_night_to_cut_c": 25.4
+     "warmest_day_to_cut_c": 46.4,
+     "warmest_night_to_cut_c": 28.8
     },
     "1963": {
-     "window_days": 44,
+     "window_days": 58,
      "full_days": 359,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 10,
      "nights_full_year": 75,
      "days_to_cut": {
-      "90": 3,
-      "95": 3,
-      "99": 0
+      "90": 4,
+      "95": 4,
+      "99": 1
      },
      "warm_nights_to_cut": {
       "90": 0,
@@ -45158,23 +45158,23 @@
      },
      "warmest_night_c": 27.2,
      "warmest_day_c": 43.4,
-     "warmest_day_to_cut_c": 42.6,
+     "warmest_day_to_cut_c": 43.4,
      "warmest_night_to_cut_c": 23.6
     },
     "1964": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 10,
      "nights_full_year": 69,
      "days_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 2,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -45185,25 +45185,25 @@
      },
      "warmest_night_c": 27.0,
      "warmest_day_c": 41.2,
-     "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 22.8
+     "warmest_day_to_cut_c": 41.2,
+     "warmest_night_to_cut_c": 24.1
     },
     "1965": {
-     "window_days": 46,
+     "window_days": 59,
      "full_days": 361,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 16,
      "nights_full_year": 71,
      "days_to_cut": {
-      "90": 2,
-      "95": 0,
-      "99": 0
+      "90": 9,
+      "95": 5,
+      "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
-      "99": 0
+      "90": 4,
+      "95": 4,
+      "99": 3
      },
      "days_full_year": {
       "90": 16,
@@ -45212,23 +45212,23 @@
      },
      "warmest_night_c": 29.2,
      "warmest_day_c": 44.2,
-     "warmest_day_to_cut_c": 40.4,
-     "warmest_night_to_cut_c": 23.2
+     "warmest_day_to_cut_c": 44.2,
+     "warmest_night_to_cut_c": 29.2
     },
     "1966": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 11,
+     "nights_to_cut": 19,
      "nights_full_year": 83,
      "days_to_cut": {
-      "90": 3,
+      "90": 4,
       "95": 2,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 1,
       "99": 0
      },
@@ -45243,7 +45243,7 @@
      "warmest_night_to_cut_c": 25.8
     },
     "1967": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -45270,20 +45270,20 @@
      "warmest_night_to_cut_c": 23.6
     },
     "1968": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 7,
+     "nights_to_cut": 14,
      "nights_full_year": 87,
      "days_to_cut": {
-      "90": 4,
-      "95": 2,
+      "90": 5,
+      "95": 3,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 2,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -45294,23 +45294,23 @@
      "warmest_night_c": 27.9,
      "warmest_day_c": 43.0,
      "warmest_day_to_cut_c": 43.0,
-     "warmest_night_to_cut_c": 24.6
+     "warmest_night_to_cut_c": 24.9
     },
     "1969": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 10,
+     "nights_to_cut": 17,
      "nights_full_year": 79,
      "days_to_cut": {
-      "90": 2,
+      "90": 3,
       "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 0,
+      "90": 5,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -45321,17 +45321,17 @@
      "warmest_night_c": 26.5,
      "warmest_day_c": 43.6,
      "warmest_day_to_cut_c": 41.6,
-     "warmest_night_to_cut_c": 24.2
+     "warmest_night_to_cut_c": 25.6
     },
     "1970": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 7,
      "nights_full_year": 65,
      "days_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -45347,15 +45347,15 @@
      },
      "warmest_night_c": 26.2,
      "warmest_day_c": 43.6,
-     "warmest_day_to_cut_c": 39.8,
+     "warmest_day_to_cut_c": 40.2,
      "warmest_night_to_cut_c": 24.2
     },
     "1971": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 7,
+     "nights_to_cut": 10,
      "nights_full_year": 77,
      "days_to_cut": {
       "90": 0,
@@ -45374,24 +45374,24 @@
      },
      "warmest_night_c": 29.7,
      "warmest_day_c": 43.6,
-     "warmest_day_to_cut_c": 37.9,
+     "warmest_day_to_cut_c": 38.0,
      "warmest_night_to_cut_c": 23.4
     },
     "1972": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 12,
      "nights_full_year": 78,
      "days_to_cut": {
-      "90": 2,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 2,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -45401,18 +45401,18 @@
      },
      "warmest_night_c": 27.1,
      "warmest_day_c": 43.9,
-     "warmest_day_to_cut_c": 39.5,
-     "warmest_night_to_cut_c": 24.6
+     "warmest_day_to_cut_c": 41.0,
+     "warmest_night_to_cut_c": 25.2
     },
     "1973": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 8,
      "nights_full_year": 48,
      "days_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 1,
       "99": 0
      },
@@ -45432,11 +45432,11 @@
      "warmest_night_to_cut_c": 23.5
     },
     "1974": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 5,
      "nights_full_year": 71,
      "days_to_cut": {
       "90": 0,
@@ -45455,18 +45455,18 @@
      },
      "warmest_night_c": 25.4,
      "warmest_day_c": 41.7,
-     "warmest_day_to_cut_c": 38.6,
-     "warmest_night_to_cut_c": 21.2
+     "warmest_day_to_cut_c": 39.0,
+     "warmest_night_to_cut_c": 23.0
     },
     "1975": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 6,
      "nights_full_year": 49,
      "days_to_cut": {
-      "90": 3,
+      "90": 4,
       "95": 3,
       "99": 0
      },
@@ -45486,11 +45486,11 @@
      "warmest_night_to_cut_c": 24.2
     },
     "1976": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 361,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 9,
      "nights_full_year": 66,
      "days_to_cut": {
       "90": 4,
@@ -45513,15 +45513,15 @@
      "warmest_night_to_cut_c": 23.6
     },
     "1977": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 10,
      "nights_full_year": 62,
      "days_to_cut": {
-      "90": 4,
-      "95": 4,
+      "90": 5,
+      "95": 5,
       "99": 1
      },
      "warm_nights_to_cut": {
@@ -45540,11 +45540,11 @@
      "warmest_night_to_cut_c": 23.7
     },
     "1978": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 10,
+     "nights_to_cut": 16,
      "nights_full_year": 72,
      "days_to_cut": {
       "90": 1,
@@ -45567,11 +45567,11 @@
      "warmest_night_to_cut_c": 23.6
     },
     "1979": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 7,
      "nights_full_year": 60,
      "days_to_cut": {
       "90": 1,
@@ -45594,11 +45594,11 @@
      "warmest_night_to_cut_c": 22.3
     },
     "1980": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 10,
      "nights_full_year": 78,
      "days_to_cut": {
       "90": 0,
@@ -45621,19 +45621,19 @@
      "warmest_night_to_cut_c": 22.1
     },
     "1981": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 13,
+     "nights_to_cut": 18,
      "nights_full_year": 69,
      "days_to_cut": {
-      "90": 3,
+      "90": 4,
       "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 1,
       "99": 0
      },
@@ -45648,20 +45648,20 @@
      "warmest_night_to_cut_c": 25.3
     },
     "1982": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 8,
      "nights_full_year": 59,
      "days_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 2,
+      "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -45671,19 +45671,19 @@
      },
      "warmest_night_c": 25.5,
      "warmest_day_c": 42.2,
-     "warmest_day_to_cut_c": 39.0,
-     "warmest_night_to_cut_c": 21.5
+     "warmest_day_to_cut_c": 41.0,
+     "warmest_night_to_cut_c": 25.3
     },
     "1983": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 5,
      "nights_full_year": 72,
      "days_to_cut": {
-      "90": 5,
-      "95": 2,
+      "90": 6,
+      "95": 3,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -45698,18 +45698,18 @@
      },
      "warmest_night_c": 27.0,
      "warmest_day_c": 42.2,
-     "warmest_day_to_cut_c": 40.7,
+     "warmest_day_to_cut_c": 41.6,
      "warmest_night_to_cut_c": 23.5
     },
     "1984": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 9,
      "nights_full_year": 47,
      "days_to_cut": {
-      "90": 2,
+      "90": 3,
       "95": 0,
       "99": 0
      },
@@ -45729,11 +45729,11 @@
      "warmest_night_to_cut_c": 23.2
     },
     "1985": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 14,
      "nights_full_year": 75,
      "days_to_cut": {
       "90": 3,
@@ -45756,14 +45756,14 @@
      "warmest_night_to_cut_c": 27.6
     },
     "1986": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 9,
+     "nights_to_cut": 16,
      "nights_full_year": 92,
      "days_to_cut": {
-      "90": 3,
+      "90": 4,
       "95": 0,
       "99": 0
      },
@@ -45783,19 +45783,19 @@
      "warmest_night_to_cut_c": 24.5
     },
     "1987": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 10,
+     "nights_to_cut": 15,
      "nights_full_year": 77,
      "days_to_cut": {
-      "90": 4,
-      "95": 2,
+      "90": 6,
+      "95": 3,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -45807,23 +45807,23 @@
      "warmest_night_c": 28.2,
      "warmest_day_c": 43.0,
      "warmest_day_to_cut_c": 43.0,
-     "warmest_night_to_cut_c": 22.9
+     "warmest_night_to_cut_c": 24.1
     },
     "1988": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 10,
+     "nights_to_cut": 15,
      "nights_full_year": 99,
      "days_to_cut": {
-      "90": 3,
-      "95": 2,
+      "90": 6,
+      "95": 3,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 2,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -45834,14 +45834,14 @@
      "warmest_night_c": 27.0,
      "warmest_day_c": 45.2,
      "warmest_day_to_cut_c": 44.2,
-     "warmest_night_to_cut_c": 24.5
+     "warmest_night_to_cut_c": 25.0
     },
     "1989": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 13,
      "nights_full_year": 101,
      "days_to_cut": {
       "90": 1,
@@ -45864,21 +45864,21 @@
      "warmest_night_to_cut_c": 24.0
     },
     "1990": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 11,
+     "nights_to_cut": 20,
      "nights_full_year": 97,
      "days_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 4,
+      "95": 3,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
-      "99": 0
+      "90": 2,
+      "95": 1,
+      "99": 1
      },
      "days_full_year": {
       "90": 13,
@@ -45887,24 +45887,24 @@
      },
      "warmest_night_c": 27.0,
      "warmest_day_c": 44.5,
-     "warmest_day_to_cut_c": 40.0,
-     "warmest_night_to_cut_c": 23.5
+     "warmest_day_to_cut_c": 41.3,
+     "warmest_night_to_cut_c": 27.0
     },
     "1991": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 10,
      "nights_full_year": 79,
      "days_to_cut": {
-      "90": 3,
+      "90": 4,
       "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -45915,14 +45915,14 @@
      "warmest_night_c": 25.6,
      "warmest_day_c": 41.7,
      "warmest_day_to_cut_c": 41.7,
-     "warmest_night_to_cut_c": 21.8
+     "warmest_night_to_cut_c": 25.6
     },
     "1992": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 12,
      "nights_full_year": 72,
      "days_to_cut": {
       "90": 1,
@@ -45945,19 +45945,19 @@
      "warmest_night_to_cut_c": 23.0
     },
     "1993": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 9,
+     "nights_to_cut": 14,
      "nights_full_year": 81,
      "days_to_cut": {
-      "90": 7,
+      "90": 8,
       "95": 3,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 2,
+      "90": 3,
       "95": 1,
       "99": 1
      },
@@ -45972,11 +45972,11 @@
      "warmest_night_to_cut_c": 26.7
     },
     "1994": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 11,
+     "nights_to_cut": 12,
      "nights_full_year": 79,
      "days_to_cut": {
       "90": 1,
@@ -45999,14 +45999,14 @@
      "warmest_night_to_cut_c": 23.3
     },
     "1995": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 13,
+     "nights_to_cut": 17,
      "nights_full_year": 83,
      "days_to_cut": {
-      "90": 6,
+      "90": 7,
       "95": 4,
       "99": 1
      },
@@ -46026,14 +46026,14 @@
      "warmest_night_to_cut_c": 27.8
     },
     "1996": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 11,
      "nights_full_year": 84,
      "days_to_cut": {
-      "90": 2,
+      "90": 4,
       "95": 1,
       "99": 0
      },
@@ -46053,11 +46053,11 @@
      "warmest_night_to_cut_c": 24.5
     },
     "1997": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 12,
+     "nights_to_cut": 21,
      "nights_full_year": 85,
      "days_to_cut": {
       "90": 2,
@@ -46065,7 +46065,7 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
+      "90": 3,
       "95": 0,
       "99": 0
      },
@@ -46080,20 +46080,20 @@
      "warmest_night_to_cut_c": 24.4
     },
     "1998": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 12,
      "nights_full_year": 75,
      "days_to_cut": {
-      "90": 2,
-      "95": 1,
+      "90": 3,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 1,
+      "90": 2,
+      "95": 2,
       "99": 0
      },
      "days_full_year": {
@@ -46104,14 +46104,14 @@
      "warmest_night_c": 28.2,
      "warmest_day_c": 43.8,
      "warmest_day_to_cut_c": 41.0,
-     "warmest_night_to_cut_c": 25.5
+     "warmest_night_to_cut_c": 26.0
     },
     "1999": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 6,
      "nights_full_year": 64,
      "days_to_cut": {
       "90": 0,
@@ -46134,11 +46134,11 @@
      "warmest_night_to_cut_c": 22.0
     },
     "2000": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 360,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 11,
+     "nights_to_cut": 13,
      "nights_full_year": 91,
      "days_to_cut": {
       "90": 2,
@@ -46146,8 +46146,8 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -46158,18 +46158,18 @@
      "warmest_night_c": 25.2,
      "warmest_day_c": 41.0,
      "warmest_day_to_cut_c": 40.0,
-     "warmest_night_to_cut_c": 23.5
+     "warmest_night_to_cut_c": 25.2
     },
     "2001": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 10,
      "nights_full_year": 71,
      "days_to_cut": {
-      "90": 2,
-      "95": 1,
+      "90": 3,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -46184,15 +46184,15 @@
      },
      "warmest_night_c": 26.8,
      "warmest_day_c": 40.8,
-     "warmest_day_to_cut_c": 40.5,
+     "warmest_day_to_cut_c": 40.7,
      "warmest_night_to_cut_c": 24.0
     },
     "2002": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 12,
+     "nights_to_cut": 21,
      "nights_full_year": 90,
      "days_to_cut": {
       "90": 4,
@@ -46200,8 +46200,8 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 2,
+      "90": 3,
+      "95": 3,
       "99": 1
      },
      "days_full_year": {
@@ -46215,21 +46215,21 @@
      "warmest_night_to_cut_c": 27.2
     },
     "2003": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 360,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 13,
+     "nights_to_cut": 22,
      "nights_full_year": 85,
      "days_to_cut": {
-      "90": 8,
-      "95": 3,
-      "99": 1
+      "90": 11,
+      "95": 6,
+      "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
-      "99": 0
+      "90": 2,
+      "95": 1,
+      "99": 1
      },
      "days_full_year": {
       "90": 23,
@@ -46238,18 +46238,18 @@
      },
      "warmest_night_c": 27.7,
      "warmest_day_c": 44.6,
-     "warmest_day_to_cut_c": 43.0,
-     "warmest_night_to_cut_c": 23.6
+     "warmest_day_to_cut_c": 44.6,
+     "warmest_night_to_cut_c": 27.7
     },
     "2004": {
-     "window_days": 44,
+     "window_days": 58,
      "full_days": 361,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 9,
+     "nights_to_cut": 14,
      "nights_full_year": 78,
      "days_to_cut": {
-      "90": 6,
+      "90": 8,
       "95": 2,
       "99": 0
      },
@@ -46266,23 +46266,23 @@
      "warmest_night_c": 25.6,
      "warmest_day_c": 42.8,
      "warmest_day_to_cut_c": 41.5,
-     "warmest_night_to_cut_c": 22.5
+     "warmest_night_to_cut_c": 23.4
     },
     "2005": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 9,
+     "nights_to_cut": 18,
      "nights_full_year": 78,
      "days_to_cut": {
-      "90": 4,
-      "95": 2,
+      "90": 7,
+      "95": 4,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -46293,23 +46293,23 @@
      "warmest_night_c": 27.5,
      "warmest_day_c": 44.5,
      "warmest_day_to_cut_c": 41.6,
-     "warmest_night_to_cut_c": 23.5
+     "warmest_night_to_cut_c": 25.6
     },
     "2006": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 13,
+     "nights_to_cut": 18,
      "nights_full_year": 88,
      "days_to_cut": {
-      "90": 4,
-      "95": 1,
+      "90": 8,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 3,
+      "95": 2,
       "99": 0
      },
      "days_full_year": {
@@ -46320,17 +46320,17 @@
      "warmest_night_c": 28.4,
      "warmest_day_c": 42.0,
      "warmest_day_to_cut_c": 42.0,
-     "warmest_night_to_cut_c": 23.7
+     "warmest_night_to_cut_c": 25.2
     },
     "2007": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 14,
+     "nights_to_cut": 18,
      "nights_full_year": 78,
      "days_to_cut": {
-      "90": 6,
+      "90": 9,
       "95": 5,
       "99": 1
      },
@@ -46350,21 +46350,21 @@
      "warmest_night_to_cut_c": 23.6
     },
     "2008": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 15,
      "nights_full_year": 71,
      "days_to_cut": {
-      "90": 2,
-      "95": 2,
-      "99": 0
+      "90": 8,
+      "95": 8,
+      "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
-      "99": 0
+      "90": 3,
+      "95": 2,
+      "99": 1
      },
      "days_full_year": {
       "90": 21,
@@ -46373,25 +46373,25 @@
      },
      "warmest_night_c": 29.0,
      "warmest_day_c": 43.0,
-     "warmest_day_to_cut_c": 40.9,
-     "warmest_night_to_cut_c": 22.6
+     "warmest_day_to_cut_c": 43.0,
+     "warmest_night_to_cut_c": 29.0
     },
     "2009": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 13,
+     "nights_to_cut": 26,
      "nights_full_year": 99,
      "days_to_cut": {
-      "90": 9,
-      "95": 5,
+      "90": 15,
+      "95": 9,
       "99": 5
      },
      "warm_nights_to_cut": {
-      "90": 6,
-      "95": 4,
-      "99": 4
+      "90": 13,
+      "95": 11,
+      "99": 6
      },
      "days_full_year": {
       "90": 26,
@@ -46404,7 +46404,7 @@
      "warmest_night_to_cut_c": 29.4
     },
     "2010": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -46431,20 +46431,20 @@
      "warmest_night_to_cut_c": 23.5
     },
     "2011": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 10,
+     "nights_to_cut": 15,
      "nights_full_year": 96,
      "days_to_cut": {
-      "90": 5,
+      "90": 7,
       "95": 4,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -46455,14 +46455,14 @@
      "warmest_night_c": 27.0,
      "warmest_day_c": 44.2,
      "warmest_day_to_cut_c": 41.0,
-     "warmest_night_to_cut_c": 23.5
+     "warmest_night_to_cut_c": 25.5
     },
     "2012": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 17,
+     "nights_to_cut": 26,
      "nights_full_year": 103,
      "days_to_cut": {
       "90": 0,
@@ -46470,7 +46470,7 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 1,
       "99": 0
      },
@@ -46485,11 +46485,11 @@
      "warmest_night_to_cut_c": 25.0
     },
     "2013": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 12,
      "nights_full_year": 88,
      "days_to_cut": {
       "90": 6,
@@ -46497,8 +46497,8 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -46509,17 +46509,17 @@
      "warmest_night_c": 27.0,
      "warmest_day_c": 45.0,
      "warmest_day_to_cut_c": 42.6,
-     "warmest_night_to_cut_c": 24.0
+     "warmest_night_to_cut_c": 25.5
     },
     "2014": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 20,
+     "nights_to_cut": 24,
      "nights_full_year": 101,
      "days_to_cut": {
-      "90": 4,
+      "90": 5,
       "95": 2,
       "99": 2
      },
@@ -46539,11 +46539,11 @@
      "warmest_night_to_cut_c": 25.0
     },
     "2015": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 10,
      "nights_full_year": 92,
      "days_to_cut": {
       "90": 0,
@@ -46563,18 +46563,18 @@
      "warmest_night_c": 26.2,
      "warmest_day_c": 42.2,
      "warmest_day_to_cut_c": 36.6,
-     "warmest_night_to_cut_c": 21.5
+     "warmest_night_to_cut_c": 22.5
     },
     "2016": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 6,
      "nights_full_year": 83,
      "days_to_cut": {
-      "90": 2,
-      "95": 2,
+      "90": 3,
+      "95": 3,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -46589,15 +46589,15 @@
      },
      "warmest_night_c": 27.2,
      "warmest_day_c": 42.8,
-     "warmest_day_to_cut_c": 40.5,
+     "warmest_day_to_cut_c": 41.2,
      "warmest_night_to_cut_c": 24.5
     },
     "2017": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 11,
+     "nights_to_cut": 14,
      "nights_full_year": 95,
      "days_to_cut": {
       "90": 7,
@@ -46617,14 +46617,14 @@
      "warmest_night_c": 26.4,
      "warmest_day_c": 44.5,
      "warmest_day_to_cut_c": 44.5,
-     "warmest_night_to_cut_c": 22.5
+     "warmest_night_to_cut_c": 22.8
     },
     "2018": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 12,
+     "nights_to_cut": 17,
      "nights_full_year": 76,
      "days_to_cut": {
       "90": 0,
@@ -46647,20 +46647,20 @@
      "warmest_night_to_cut_c": 25.0
     },
     "2019": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 12,
+     "nights_to_cut": 22,
      "nights_full_year": 93,
      "days_to_cut": {
-      "90": 5,
-      "95": 4,
+      "90": 7,
+      "95": 6,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -46671,24 +46671,24 @@
      "warmest_night_c": 27.0,
      "warmest_day_c": 43.0,
      "warmest_day_to_cut_c": 43.0,
-     "warmest_night_to_cut_c": 24.2
+     "warmest_night_to_cut_c": 25.0
     },
     "2020": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 16,
      "nights_full_year": 77,
      "days_to_cut": {
-      "90": 4,
-      "95": 3,
+      "90": 8,
+      "95": 7,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 1,
-      "99": 0
+      "90": 4,
+      "95": 3,
+      "99": 1
      },
      "days_full_year": {
       "90": 23,
@@ -46698,18 +46698,18 @@
      "warmest_night_c": 27.3,
      "warmest_day_c": 42.5,
      "warmest_day_to_cut_c": 42.4,
-     "warmest_night_to_cut_c": 25.7
+     "warmest_night_to_cut_c": 27.3
     },
     "2021": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 8,
      "nights_full_year": 69,
      "days_to_cut": {
-      "90": 5,
-      "95": 2,
+      "90": 7,
+      "95": 4,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -46724,23 +46724,23 @@
      },
      "warmest_night_c": 26.8,
      "warmest_day_c": 43.4,
-     "warmest_day_to_cut_c": 40.8,
+     "warmest_day_to_cut_c": 41.5,
      "warmest_night_to_cut_c": 22.8
     },
     "2022": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 9,
      "nights_full_year": 95,
      "days_to_cut": {
-      "90": 3,
+      "90": 8,
       "95": 1,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -46752,23 +46752,23 @@
      "warmest_night_c": 27.9,
      "warmest_day_c": 45.6,
      "warmest_day_to_cut_c": 42.7,
-     "warmest_night_to_cut_c": 22.8
+     "warmest_night_to_cut_c": 24.2
     },
     "2023": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 11,
+     "nights_to_cut": 21,
      "nights_full_year": 112,
      "days_to_cut": {
-      "90": 6,
-      "95": 5,
+      "90": 10,
+      "95": 6,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -46779,23 +46779,23 @@
      "warmest_night_c": 29.1,
      "warmest_day_c": 45.2,
      "warmest_day_to_cut_c": 44.9,
-     "warmest_night_to_cut_c": 24.4
+     "warmest_night_to_cut_c": 26.3
     },
     "2024": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 12,
+     "nights_to_cut": 20,
      "nights_full_year": 98,
      "days_to_cut": {
-      "90": 3,
-      "95": 1,
+      "90": 6,
+      "95": 2,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 1,
+      "90": 4,
+      "95": 3,
       "99": 0
      },
      "days_full_year": {
@@ -46806,23 +46806,23 @@
      "warmest_night_c": 28.9,
      "warmest_day_c": 45.7,
      "warmest_day_to_cut_c": 43.0,
-     "warmest_night_to_cut_c": 24.8
+     "warmest_night_to_cut_c": 26.5
     },
     "2025": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 13,
+     "nights_to_cut": 19,
      "nights_full_year": 111,
      "days_to_cut": {
-      "90": 2,
-      "95": 0,
-      "99": 0
+      "90": 9,
+      "95": 5,
+      "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 0,
+      "90": 7,
+      "95": 4,
       "99": 0
      },
      "days_full_year": {
@@ -46832,16 +46832,16 @@
      },
      "warmest_night_c": 29.0,
      "warmest_day_c": 44.2,
-     "warmest_day_to_cut_c": 40.0,
-     "warmest_night_to_cut_c": 24.3
+     "warmest_day_to_cut_c": 43.2,
+     "warmest_night_to_cut_c": 26.6
     },
     "2026": {
-     "window_days": 46,
-     "full_days": 46,
+     "window_days": 60,
+     "full_days": 60,
      "usable_to_cut": true,
      "usable_full_year": false,
-     "nights_to_cut": 7,
-     "nights_full_year": 7,
+     "nights_to_cut": 10,
+     "nights_full_year": 10,
      "days_to_cut": {
       "90": 2,
       "95": 2,
@@ -46867,10 +46867,10 @@
   "Parana": {
    "country": "AR",
    "station": "Parana Aero",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -48853,11 +48853,11 @@
     },
     "2026": {
      "window_days": 0,
-     "full_days": 46,
+     "full_days": 60,
      "usable_to_cut": false,
      "usable_full_year": false,
      "nights_to_cut": 0,
-     "nights_full_year": 3,
+     "nights_full_year": 4,
      "days_to_cut": {
       "90": 0,
       "95": 0,
@@ -48883,10 +48883,10 @@
   "Laboulaye": {
    "country": "AR",
    "station": "Laboulaye Aero",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -51031,7 +51031,7 @@
     },
     "2026": {
      "window_days": 0,
-     "full_days": 46,
+     "full_days": 60,
      "usable_to_cut": false,
      "usable_full_year": false,
      "nights_to_cut": 0,
@@ -51061,10 +51061,10 @@
   "Mar del Plata": {
    "country": "AR",
    "station": "Mar del Plata Aero",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -53043,7 +53043,7 @@
     },
     "2026": {
      "window_days": 0,
-     "full_days": 15,
+     "full_days": 29,
      "usable_to_cut": false,
      "usable_full_year": false,
      "nights_to_cut": 0,
@@ -53059,7 +53059,7 @@
       "99": 0
      },
      "days_full_year": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -53073,10 +53073,10 @@
   "Neuquen": {
    "country": "AR",
    "station": "Neuquen Aero",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -55035,16 +55035,16 @@
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 16,
-     "nights_full_year": 17,
+     "nights_to_cut": 17,
+     "nights_full_year": 18,
      "days_to_cut": {
       "90": 23,
       "95": 18,
       "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 28,
-      "95": 16,
+      "90": 29,
+      "95": 17,
       "99": 7
      },
      "days_full_year": {
@@ -55059,7 +55059,7 @@
     },
     "2026": {
      "window_days": 0,
-     "full_days": 15,
+     "full_days": 29,
      "usable_to_cut": false,
      "usable_full_year": false,
      "nights_to_cut": 0,
@@ -55075,7 +55075,7 @@
       "99": 0
      },
      "days_full_year": {
-      "90": 0,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -55089,10 +55089,10 @@
   "Salta": {
    "country": "AR",
    "station": "Salta Aero",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -55184,7 +55184,7 @@
      }
     },
     "1956": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55211,14 +55211,14 @@
      "warmest_night_to_cut_c": 16.2
     },
     "1957": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 6,
+      "90": 7,
       "95": 5,
       "99": 2
      },
@@ -55235,14 +55235,14 @@
      "warmest_night_c": 22.0,
      "warmest_day_c": 36.8,
      "warmest_day_to_cut_c": 36.8,
-     "warmest_night_to_cut_c": 16.6
+     "warmest_night_to_cut_c": 17.9
     },
     "1958": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 0,
+     "nights_to_cut": 2,
      "nights_full_year": 3,
      "days_to_cut": {
       "90": 0,
@@ -55250,9 +55250,9 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
-      "99": 0
+      "90": 3,
+      "95": 2,
+      "99": 2
      },
      "days_full_year": {
       "90": 0,
@@ -55262,10 +55262,10 @@
      "warmest_night_c": 20.6,
      "warmest_day_c": 35.8,
      "warmest_day_to_cut_c": null,
-     "warmest_night_to_cut_c": 17.1
+     "warmest_night_to_cut_c": 20.6
     },
     "1959": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55292,7 +55292,7 @@
      "warmest_night_to_cut_c": 18.2
     },
     "1960": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55319,20 +55319,20 @@
      "warmest_night_to_cut_c": 18.8
     },
     "1961": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 7,
-      "95": 4,
+      "90": 11,
+      "95": 5,
       "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 1,
+      "90": 3,
+      "95": 2,
       "99": 1
      },
      "days_full_year": {
@@ -55346,16 +55346,16 @@
      "warmest_night_to_cut_c": 20.5
     },
     "1962": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 4,
-      "95": 2,
-      "99": 0
+      "90": 11,
+      "95": 6,
+      "99": 3
      },
      "warm_nights_to_cut": {
       "90": 0,
@@ -55369,23 +55369,23 @@
      },
      "warmest_night_c": 20.1,
      "warmest_day_c": 37.3,
-     "warmest_day_to_cut_c": 34.3,
-     "warmest_night_to_cut_c": 18.0
+     "warmest_day_to_cut_c": 37.3,
+     "warmest_night_to_cut_c": 18.3
     },
     "1963": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 8,
-      "95": 5,
-      "99": 2
+      "90": 13,
+      "95": 10,
+      "99": 4
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -55396,19 +55396,19 @@
      },
      "warmest_night_c": 19.5,
      "warmest_day_c": 38.7,
-     "warmest_day_to_cut_c": 36.6,
-     "warmest_night_to_cut_c": 17.9
+     "warmest_day_to_cut_c": 38.7,
+     "warmest_night_to_cut_c": 18.8
     },
     "1964": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 2,
-      "95": 1,
+      "90": 3,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -55427,16 +55427,16 @@
      "warmest_night_to_cut_c": 17.6
     },
     "1965": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 6,
-      "95": 4,
-      "99": 1
+      "90": 13,
+      "95": 10,
+      "99": 5
      },
      "warm_nights_to_cut": {
       "90": 2,
@@ -55454,19 +55454,19 @@
      "warmest_night_to_cut_c": 19.3
     },
     "1966": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 8,
-      "95": 6,
+      "90": 10,
+      "95": 7,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -55481,7 +55481,7 @@
      "warmest_night_to_cut_c": 18.7
     },
     "1967": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55508,7 +55508,7 @@
      "warmest_night_to_cut_c": 19.4
     },
     "1968": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55532,23 +55532,23 @@
      "warmest_night_c": 19.3,
      "warmest_day_c": 36.6,
      "warmest_day_to_cut_c": 36.6,
-     "warmest_night_to_cut_c": 17.5
+     "warmest_night_to_cut_c": 17.8
     },
     "1969": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 8,
-      "95": 4,
-      "99": 1
+      "90": 13,
+      "95": 8,
+      "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -55559,19 +55559,19 @@
      "warmest_night_c": 19.6,
      "warmest_day_c": 36.5,
      "warmest_day_to_cut_c": 36.5,
-     "warmest_night_to_cut_c": 18.1
+     "warmest_night_to_cut_c": 19.1
     },
     "1970": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 2,
-      "95": 2,
-      "99": 1
+      "90": 5,
+      "95": 4,
+      "99": 2
      },
      "warm_nights_to_cut": {
       "90": 1,
@@ -55585,11 +55585,11 @@
      },
      "warmest_night_c": 19.6,
      "warmest_day_c": 38.4,
-     "warmest_day_to_cut_c": 36.0,
+     "warmest_day_to_cut_c": 36.8,
      "warmest_night_to_cut_c": 19.2
     },
     "1971": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55612,20 +55612,20 @@
      },
      "warmest_night_c": 21.1,
      "warmest_day_c": 35.6,
-     "warmest_day_to_cut_c": 31.1,
+     "warmest_day_to_cut_c": 31.7,
      "warmest_night_to_cut_c": 17.2
     },
     "1972": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 10,
-      "95": 9,
-      "99": 5
+      "90": 14,
+      "95": 13,
+      "99": 8
      },
      "warm_nights_to_cut": {
       "90": 4,
@@ -55639,20 +55639,20 @@
      },
      "warmest_night_c": 20.1,
      "warmest_day_c": 39.9,
-     "warmest_day_to_cut_c": 37.4,
+     "warmest_day_to_cut_c": 39.9,
      "warmest_night_to_cut_c": 20.1
     },
     "1973": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 3,
-      "95": 3,
-      "99": 1
+      "90": 7,
+      "95": 6,
+      "99": 2
      },
      "warm_nights_to_cut": {
       "90": 2,
@@ -55670,19 +55670,19 @@
      "warmest_night_to_cut_c": 18.6
     },
     "1974": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 2,
-      "95": 1,
-      "99": 0
+      "90": 6,
+      "95": 5,
+      "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -55693,19 +55693,19 @@
      },
      "warmest_night_c": 20.4,
      "warmest_day_c": 35.7,
-     "warmest_day_to_cut_c": 33.2,
-     "warmest_night_to_cut_c": 17.8
+     "warmest_day_to_cut_c": 35.7,
+     "warmest_night_to_cut_c": 18.6
     },
     "1975": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 5,
-      "95": 4,
+      "90": 7,
+      "95": 6,
       "99": 3
      },
      "warm_nights_to_cut": {
@@ -55721,17 +55721,17 @@
      "warmest_night_c": 19.9,
      "warmest_day_c": 38.1,
      "warmest_day_to_cut_c": 38.1,
-     "warmest_night_to_cut_c": 16.3
+     "warmest_night_to_cut_c": 18.1
     },
     "1976": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 4,
+      "90": 5,
       "95": 4,
       "99": 2
      },
@@ -55748,17 +55748,17 @@
      "warmest_night_c": 19.7,
      "warmest_day_c": 35.9,
      "warmest_day_to_cut_c": 35.9,
-     "warmest_night_to_cut_c": 17.4
+     "warmest_night_to_cut_c": 18.1
     },
     "1977": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 10,
+      "90": 13,
       "95": 8,
       "99": 2
      },
@@ -55778,19 +55778,19 @@
      "warmest_night_to_cut_c": 18.0
     },
     "1978": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 5,
-      "95": 4,
-      "99": 1
+      "90": 8,
+      "95": 6,
+      "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -55801,20 +55801,20 @@
      },
      "warmest_night_c": 19.7,
      "warmest_day_c": 36.2,
-     "warmest_day_to_cut_c": 35.6,
-     "warmest_night_to_cut_c": 17.0
+     "warmest_day_to_cut_c": 36.2,
+     "warmest_night_to_cut_c": 18.7
     },
     "1979": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 8,
-      "95": 4,
-      "99": 1
+      "90": 10,
+      "95": 6,
+      "99": 2
      },
      "warm_nights_to_cut": {
       "90": 1,
@@ -55828,18 +55828,18 @@
      },
      "warmest_night_c": 19.5,
      "warmest_day_c": 35.6,
-     "warmest_day_to_cut_c": 35.5,
+     "warmest_day_to_cut_c": 35.6,
      "warmest_night_to_cut_c": 19.3
     },
     "1980": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 11,
+      "90": 12,
       "95": 5,
       "99": 1
      },
@@ -55859,7 +55859,7 @@
      "warmest_night_to_cut_c": 17.7
     },
     "1981": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55871,7 +55871,7 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -55883,24 +55883,24 @@
      "warmest_night_c": 19.7,
      "warmest_day_c": 36.0,
      "warmest_day_to_cut_c": 34.3,
-     "warmest_night_to_cut_c": 18.8
+     "warmest_night_to_cut_c": 19.0
     },
     "1982": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 0,
+     "nights_to_cut": 1,
      "nights_full_year": 7,
      "days_to_cut": {
-      "90": 7,
-      "95": 6,
+      "90": 9,
+      "95": 7,
       "99": 5
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
-      "99": 0
+      "90": 2,
+      "95": 1,
+      "99": 1
      },
      "days_full_year": {
       "90": 20,
@@ -55910,17 +55910,17 @@
      "warmest_night_c": 20.4,
      "warmest_day_c": 37.5,
      "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 18.3
+     "warmest_night_to_cut_c": 20.4
     },
     "1983": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 11,
+      "90": 13,
       "95": 5,
       "99": 2
      },
@@ -55940,7 +55940,7 @@
      "warmest_night_to_cut_c": 16.7
     },
     "1984": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55952,8 +55952,8 @@
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 1,
+      "90": 3,
+      "95": 3,
       "99": 0
      },
      "days_full_year": {
@@ -55967,7 +55967,7 @@
      "warmest_night_to_cut_c": 19.9
     },
     "1985": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -55991,22 +55991,22 @@
      "warmest_night_c": 20.0,
      "warmest_day_c": 34.9,
      "warmest_day_to_cut_c": 34.3,
-     "warmest_night_to_cut_c": 17.6
+     "warmest_night_to_cut_c": 17.9
     },
     "1986": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 4,
-      "95": 1,
-      "99": 0
+      "90": 8,
+      "95": 5,
+      "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -56017,20 +56017,20 @@
      },
      "warmest_night_c": 19.3,
      "warmest_day_c": 35.2,
-     "warmest_day_to_cut_c": 34.0,
-     "warmest_night_to_cut_c": 18.0
+     "warmest_day_to_cut_c": 35.2,
+     "warmest_night_to_cut_c": 19.0
     },
     "1987": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 10,
-      "95": 6,
-      "99": 3
+      "90": 12,
+      "95": 7,
+      "99": 4
      },
      "warm_nights_to_cut": {
       "90": 1,
@@ -56048,16 +56048,16 @@
      "warmest_night_to_cut_c": 18.8
     },
     "1988": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 10,
-      "95": 6,
-      "99": 3
+      "90": 12,
+      "95": 8,
+      "99": 4
      },
      "warm_nights_to_cut": {
       "90": 1,
@@ -56075,19 +56075,19 @@
      "warmest_night_to_cut_c": 19.4
     },
     "1989": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 5,
-      "95": 4,
-      "99": 1
+      "90": 8,
+      "95": 6,
+      "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -56099,23 +56099,23 @@
      "warmest_night_c": 19.9,
      "warmest_day_c": 36.0,
      "warmest_day_to_cut_c": 36.0,
-     "warmest_night_to_cut_c": 18.3
+     "warmest_night_to_cut_c": 18.5
     },
     "1990": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 7,
-      "95": 3,
+      "90": 9,
+      "95": 4,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -56126,18 +56126,18 @@
      "warmest_night_c": 19.4,
      "warmest_day_c": 34.3,
      "warmest_day_to_cut_c": 34.3,
-     "warmest_night_to_cut_c": 18.5
+     "warmest_night_to_cut_c": 19.3
     },
     "1991": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 4,
-      "95": 3,
+      "90": 6,
+      "95": 5,
       "99": 1
      },
      "warm_nights_to_cut": {
@@ -56153,17 +56153,17 @@
      "warmest_night_c": 19.5,
      "warmest_day_c": 35.5,
      "warmest_day_to_cut_c": 35.5,
-     "warmest_night_to_cut_c": 18.3
+     "warmest_night_to_cut_c": 18.4
     },
     "1992": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 8,
+      "90": 10,
       "95": 4,
       "99": 3
      },
@@ -56183,19 +56183,19 @@
      "warmest_night_to_cut_c": 18.0
     },
     "1993": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 5,
+      "90": 7,
       "95": 3,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 1,
+      "90": 2,
       "95": 1,
       "99": 0
      },
@@ -56210,7 +56210,7 @@
      "warmest_night_to_cut_c": 19.2
     },
     "1994": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -56237,7 +56237,7 @@
      "warmest_night_to_cut_c": 18.8
     },
     "1995": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -56264,15 +56264,15 @@
      "warmest_night_to_cut_c": 18.2
     },
     "1996": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 7,
-      "95": 7,
+      "90": 8,
+      "95": 8,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -56291,19 +56291,19 @@
      "warmest_night_to_cut_c": 18.7
     },
     "1997": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 2,
      "nights_full_year": 15,
      "days_to_cut": {
-      "90": 13,
-      "95": 9,
+      "90": 16,
+      "95": 10,
       "99": 5
      },
      "warm_nights_to_cut": {
-      "90": 3,
+      "90": 5,
       "95": 2,
       "99": 0
      },
@@ -56318,14 +56318,14 @@
      "warmest_night_to_cut_c": 20.2
     },
     "1998": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 5,
+      "90": 6,
       "95": 3,
       "99": 2
      },
@@ -56345,7 +56345,7 @@
      "warmest_night_to_cut_c": 18.0
     },
     "1999": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -56372,14 +56372,14 @@
      "warmest_night_to_cut_c": 18.4
     },
     "2000": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 6,
+      "90": 9,
       "95": 4,
       "99": 0
      },
@@ -56399,14 +56399,14 @@
      "warmest_night_to_cut_c": 17.7
     },
     "2001": {
-     "window_days": 44,
+     "window_days": 58,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 7,
      "days_to_cut": {
-      "90": 3,
+      "90": 5,
       "95": 2,
       "99": 1
      },
@@ -56426,21 +56426,21 @@
      "warmest_night_to_cut_c": 20.1
     },
     "2002": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 0,
+     "nights_to_cut": 2,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 13,
-      "95": 10,
-      "99": 2
+      "90": 18,
+      "95": 14,
+      "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
-      "99": 0
+      "90": 4,
+      "95": 2,
+      "99": 1
      },
      "days_full_year": {
       "90": 37,
@@ -56450,23 +56450,23 @@
      "warmest_night_c": 21.5,
      "warmest_day_c": 37.0,
      "warmest_day_to_cut_c": 37.0,
-     "warmest_night_to_cut_c": 18.8
+     "warmest_night_to_cut_c": 21.5
     },
     "2003": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 11,
-      "95": 9,
-      "99": 4
+      "90": 16,
+      "95": 12,
+      "99": 7
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -56477,23 +56477,23 @@
      "warmest_night_c": 20.3,
      "warmest_day_c": 37.7,
      "warmest_day_to_cut_c": 37.7,
-     "warmest_night_to_cut_c": 18.2
+     "warmest_night_to_cut_c": 19.9
     },
     "2004": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 14,
+      "90": 15,
       "95": 11,
       "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 2,
+      "95": 2,
       "99": 0
      },
      "days_full_year": {
@@ -56504,23 +56504,23 @@
      "warmest_night_c": 20.5,
      "warmest_day_c": 39.0,
      "warmest_day_to_cut_c": 39.0,
-     "warmest_night_to_cut_c": 18.4
+     "warmest_night_to_cut_c": 19.4
     },
     "2005": {
-     "window_days": 44,
+     "window_days": 58,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 14,
-      "95": 13,
-      "99": 3
+      "90": 19,
+      "95": 17,
+      "99": 6
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 6,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -56530,24 +56530,24 @@
      },
      "warmest_night_c": 20.7,
      "warmest_day_c": 36.8,
-     "warmest_day_to_cut_c": 36.0,
-     "warmest_night_to_cut_c": 18.5
+     "warmest_day_to_cut_c": 36.8,
+     "warmest_night_to_cut_c": 19.5
     },
     "2006": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 12,
-      "95": 11,
-      "99": 1
+      "90": 18,
+      "95": 13,
+      "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 1,
+      "90": 3,
+      "95": 3,
       "99": 0
      },
      "days_full_year": {
@@ -56557,19 +56557,19 @@
      },
      "warmest_night_c": 21.2,
      "warmest_day_c": 36.2,
-     "warmest_day_to_cut_c": 36.0,
-     "warmest_night_to_cut_c": 19.6
+     "warmest_day_to_cut_c": 36.2,
+     "warmest_night_to_cut_c": 19.7
     },
     "2007": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 14,
-      "95": 6,
+      "90": 17,
+      "95": 8,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -56588,16 +56588,16 @@
      "warmest_night_to_cut_c": 19.2
     },
     "2008": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 350,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 7,
-      "95": 6,
-      "99": 0
+      "90": 13,
+      "95": 12,
+      "99": 2
      },
      "warm_nights_to_cut": {
       "90": 1,
@@ -56611,25 +56611,25 @@
      },
      "warmest_night_c": 19.7,
      "warmest_day_c": 35.7,
-     "warmest_day_to_cut_c": 34.7,
+     "warmest_day_to_cut_c": 35.7,
      "warmest_night_to_cut_c": 19.0
     },
     "2009": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 6,
      "nights_full_year": 15,
      "days_to_cut": {
-      "90": 19,
-      "95": 14,
-      "99": 8
+      "90": 31,
+      "95": 25,
+      "99": 16
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 3,
-      "99": 2
+      "90": 14,
+      "95": 12,
+      "99": 4
      },
      "days_full_year": {
       "90": 67,
@@ -56639,18 +56639,18 @@
      "warmest_night_c": 21.2,
      "warmest_day_c": 38.3,
      "warmest_day_to_cut_c": 38.3,
-     "warmest_night_to_cut_c": 20.9
+     "warmest_night_to_cut_c": 21.2
     },
     "2010": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 361,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 7,
-      "95": 3,
+      "90": 10,
+      "95": 5,
       "99": 1
      },
      "warm_nights_to_cut": {
@@ -56669,20 +56669,20 @@
      "warmest_night_to_cut_c": 15.7
     },
     "2011": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 10,
-      "95": 7,
-      "99": 2
+      "90": 15,
+      "95": 11,
+      "99": 4
      },
      "warm_nights_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -56693,10 +56693,10 @@
      "warmest_night_c": 19.9,
      "warmest_day_c": 37.5,
      "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 17.8
+     "warmest_night_to_cut_c": 19.7
     },
     "2012": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 361,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -56708,7 +56708,7 @@
       "99": 8
      },
      "warm_nights_to_cut": {
-      "90": 6,
+      "90": 8,
       "95": 2,
       "99": 2
      },
@@ -56723,15 +56723,15 @@
      "warmest_night_to_cut_c": 21.3
     },
     "2013": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 362,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 6,
      "days_to_cut": {
-      "90": 11,
-      "95": 10,
+      "90": 14,
+      "95": 11,
       "99": 3
      },
      "warm_nights_to_cut": {
@@ -56750,16 +56750,16 @@
      "warmest_night_to_cut_c": 19.5
     },
     "2014": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 12,
-      "95": 8,
-      "99": 3
+      "90": 15,
+      "95": 10,
+      "99": 4
      },
      "warm_nights_to_cut": {
       "90": 5,
@@ -56777,20 +56777,20 @@
      "warmest_night_to_cut_c": 19.2
     },
     "2015": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 9,
-      "95": 8,
+      "90": 15,
+      "95": 11,
       "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -56801,10 +56801,10 @@
      "warmest_night_c": 20.0,
      "warmest_day_c": 37.8,
      "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 18.9
+     "warmest_night_to_cut_c": 19.3
     },
     "2016": {
-     "window_days": 45,
+     "window_days": 59,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
@@ -56831,19 +56831,19 @@
      "warmest_night_to_cut_c": 19.2
     },
     "2017": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 11,
-      "95": 10,
-      "99": 2
+      "90": 16,
+      "95": 11,
+      "99": 3
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 2,
       "95": 0,
       "99": 0
      },
@@ -56855,18 +56855,18 @@
      "warmest_night_c": 20.4,
      "warmest_day_c": 36.2,
      "warmest_day_to_cut_c": 36.2,
-     "warmest_night_to_cut_c": 16.4
+     "warmest_night_to_cut_c": 18.7
     },
     "2018": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 11,
-      "95": 6,
+      "90": 15,
+      "95": 8,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -56885,20 +56885,20 @@
      "warmest_night_to_cut_c": 19.8
     },
     "2019": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 6,
      "days_to_cut": {
-      "90": 10,
-      "95": 9,
+      "90": 18,
+      "95": 12,
       "99": 6
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 1,
+      "90": 4,
+      "95": 2,
       "99": 0
      },
      "days_full_year": {
@@ -56912,16 +56912,16 @@
      "warmest_night_to_cut_c": 19.7
     },
     "2020": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 11,
-      "95": 10,
-      "99": 5
+      "90": 16,
+      "95": 14,
+      "99": 6
      },
      "warm_nights_to_cut": {
       "90": 4,
@@ -56939,15 +56939,15 @@
      "warmest_night_to_cut_c": 20.0
     },
     "2021": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 8,
      "days_to_cut": {
-      "90": 8,
-      "95": 5,
+      "90": 10,
+      "95": 7,
       "99": 2
      },
      "warm_nights_to_cut": {
@@ -56963,22 +56963,22 @@
      "warmest_night_c": 22.0,
      "warmest_day_c": 35.5,
      "warmest_day_to_cut_c": 35.2,
-     "warmest_night_to_cut_c": 17.7
+     "warmest_night_to_cut_c": 18.0
     },
     "2022": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 12,
-      "95": 6,
+      "90": 24,
+      "95": 16,
       "99": 2
      },
      "warm_nights_to_cut": {
-      "90": 0,
+      "90": 1,
       "95": 0,
       "99": 0
      },
@@ -56990,23 +56990,23 @@
      "warmest_night_c": 21.7,
      "warmest_day_c": 38.6,
      "warmest_day_to_cut_c": 37.7,
-     "warmest_night_to_cut_c": 15.0
+     "warmest_night_to_cut_c": 18.8
     },
     "2023": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 0,
+     "nights_to_cut": 2,
      "nights_full_year": 18,
      "days_to_cut": {
-      "90": 19,
-      "95": 13,
+      "90": 29,
+      "95": 21,
       "99": 12
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 6,
+      "95": 4,
       "99": 0
      },
      "days_full_year": {
@@ -57017,24 +57017,24 @@
      "warmest_night_c": 21.1,
      "warmest_day_c": 39.6,
      "warmest_day_to_cut_c": 39.5,
-     "warmest_night_to_cut_c": 18.9
+     "warmest_night_to_cut_c": 20.0
     },
     "2024": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 0,
+     "nights_to_cut": 2,
      "nights_full_year": 5,
      "days_to_cut": {
-      "90": 18,
+      "90": 20,
       "95": 2,
       "99": 1
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 0,
-      "99": 0
+      "90": 7,
+      "95": 3,
+      "99": 2
      },
      "days_full_year": {
       "90": 50,
@@ -57044,23 +57044,23 @@
      "warmest_night_c": 22.1,
      "warmest_day_c": 37.5,
      "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 19.0
+     "warmest_night_to_cut_c": 20.8
     },
     "2025": {
-     "window_days": 46,
+     "window_days": 60,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 6,
-      "95": 5,
-      "99": 2
+      "90": 12,
+      "95": 8,
+      "99": 4
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 0,
+      "90": 2,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -57070,35 +57070,35 @@
      },
      "warmest_night_c": 21.2,
      "warmest_day_c": 36.6,
-     "warmest_day_to_cut_c": 35.5,
-     "warmest_night_to_cut_c": 18.9
+     "warmest_day_to_cut_c": 36.4,
+     "warmest_night_to_cut_c": 19.1
     },
     "2026": {
-     "window_days": 46,
-     "full_days": 46,
+     "window_days": 60,
+     "full_days": 60,
      "usable_to_cut": true,
      "usable_full_year": false,
-     "nights_to_cut": 0,
-     "nights_full_year": 0,
+     "nights_to_cut": 2,
+     "nights_full_year": 2,
      "days_to_cut": {
-      "90": 4,
-      "95": 1,
+      "90": 6,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 0,
-      "99": 0
+      "90": 8,
+      "95": 3,
+      "99": 2
      },
      "days_full_year": {
-      "90": 4,
-      "95": 1,
+      "90": 6,
+      "95": 2,
       "99": 0
      },
      "warmest_night_c": 26.0,
      "warmest_day_c": 36.8,
      "warmest_day_to_cut_c": 34.0,
-     "warmest_night_to_cut_c": 18.6
+     "warmest_night_to_cut_c": 20.8
     }
    }
   },
@@ -59551,14 +59551,14 @@
   "Trelew": {
    "country": "AR",
    "station": "Trelew Aero",
-   "counted_to": "2026-11-09",
-   "last_observation": "2026-11-08",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "NOAA GHCN-Daily and WMO bulletins",
-   "cut_at": "11-09",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
-   "season_opened_empty": true,
+   "season_opened_empty": false,
    "season_opened_empty_note": "True while this city's counting window is open but the season in progress has no day yet at its 95th percentile, or is not yet complete enough to rank (the 90% bar). It is then handled as not begun: nothing ranked for it, and the last complete season reported instead, because a count of zero ties with nearly every past year on the same date and ranks last by construction.",
    "season": {
     "months": [
@@ -59592,14 +59592,9 @@
      1973
     ],
     "years_present": 29,
-    "count_range": [
-     5
-    ],
+    "count_range": null,
     "rank_range": null,
-    "threshold_range_c": [
-     36.2,
-     36.3
-    ],
+    "threshold_range_c": null,
     "count_is_a_range": false,
     "must_say": null,
     "note": "The baseline is short of the full WMO normal. Where count_is_a_range is false the gap provably cannot move the published count or rank, tested by refilling at both extremes. Where it is true, must_say belongs ON the page."
@@ -59641,21 +59636,21 @@
    "day_counts_note": "Comparable with the other cities: the 1961-1990 baseline is complete.",
    "years": {
     "1955": {
-     "window_days": 28,
+     "window_days": 0,
      "full_days": 272,
      "usable_to_cut": false,
      "usable_full_year": false,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 3,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 1,
-      "95": 1,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 3,
@@ -59664,20 +59659,20 @@
      }
     },
     "1956": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 297,
      "usable_to_cut": true,
      "usable_full_year": false,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 15,
-      "95": 4,
-      "99": 2
+      "90": 3,
+      "95": 1,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 14,
-      "95": 7,
+      "90": 1,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -59687,25 +59682,25 @@
      },
      "warmest_night_c": 22.2,
      "warmest_day_c": 38.4,
-     "warmest_day_to_cut_c": 39.6,
-     "warmest_night_to_cut_c": 21.1
+     "warmest_day_to_cut_c": 37.3,
+     "warmest_night_to_cut_c": 18.3
     },
     "1957": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 6,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 6,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 7,
@@ -59714,24 +59709,24 @@
      },
      "warmest_night_c": 21.1,
      "warmest_day_c": 39.6,
-     "warmest_day_to_cut_c": 39.4,
-     "warmest_night_to_cut_c": 22.6
+     "warmest_day_to_cut_c": 34.4,
+     "warmest_night_to_cut_c": 16.8
     },
     "1958": {
-     "window_days": 118,
+     "window_days": 29,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 8,
-      "95": 4,
-      "99": 1
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 7,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -59741,24 +59736,24 @@
      },
      "warmest_night_c": 22.6,
      "warmest_day_c": 39.4,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 20.6
+     "warmest_day_to_cut_c": 34.6,
+     "warmest_night_to_cut_c": 16.0
     },
     "1959": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 12,
-      "95": 8,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 5,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -59768,25 +59763,25 @@
      },
      "warmest_night_c": 20.6,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 39.6,
-     "warmest_night_to_cut_c": 20.5
+     "warmest_day_to_cut_c": 33.0,
+     "warmest_night_to_cut_c": 14.9
     },
     "1960": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 0,
      "nights_full_year": 5,
      "days_to_cut": {
-      "90": 9,
-      "95": 7,
-      "99": 4
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 9,
-      "95": 7,
-      "99": 3
+      "90": 1,
+      "95": 1,
+      "99": 0
      },
      "days_full_year": {
       "90": 10,
@@ -59795,25 +59790,25 @@
      },
      "warmest_night_c": 21.3,
      "warmest_day_c": 39.8,
-     "warmest_day_to_cut_c": 40.4,
-     "warmest_night_to_cut_c": 24.4
+     "warmest_day_to_cut_c": 34.4,
+     "warmest_night_to_cut_c": 19.2
     },
     "1961": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 7,
-      "95": 5,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 1,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 7,
@@ -59822,25 +59817,25 @@
      },
      "warmest_night_c": 24.4,
      "warmest_day_c": 40.4,
-     "warmest_day_to_cut_c": 40.6,
-     "warmest_night_to_cut_c": 22.4
+     "warmest_day_to_cut_c": 31.6,
+     "warmest_night_to_cut_c": 17.3
     },
     "1962": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 10,
-      "95": 6,
-      "99": 3
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 10,
-      "95": 4,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 10,
@@ -59849,25 +59844,25 @@
      },
      "warmest_night_c": 22.4,
      "warmest_day_c": 40.6,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 22.4
+     "warmest_day_to_cut_c": 34.6,
+     "warmest_night_to_cut_c": 16.7
     },
     "1963": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 6,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 9,
-      "95": 5,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 6,
@@ -59876,25 +59871,25 @@
      },
      "warmest_night_c": 22.0,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 37.1,
-     "warmest_night_to_cut_c": 21.8
+     "warmest_day_to_cut_c": 32.5,
+     "warmest_night_to_cut_c": 14.1
     },
     "1964": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 3,
-      "95": 2,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 9,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 4,
@@ -59903,25 +59898,25 @@
      },
      "warmest_night_c": 21.8,
      "warmest_day_c": 37.1,
-     "warmest_day_to_cut_c": 41.3,
-     "warmest_night_to_cut_c": 25.3
+     "warmest_day_to_cut_c": 33.4,
+     "warmest_night_to_cut_c": 16.2
     },
     "1965": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 6,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 5,
-      "99": 1
+      "90": 6,
+      "95": 2,
+      "99": 0
      },
      "days_full_year": {
       "90": 9,
@@ -59930,24 +59925,24 @@
      },
      "warmest_night_c": 25.3,
      "warmest_day_c": 41.3,
-     "warmest_day_to_cut_c": 39.4,
-     "warmest_night_to_cut_c": 22.1
+     "warmest_day_to_cut_c": 34.0,
+     "warmest_night_to_cut_c": 19.8
     },
     "1966": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 7,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 7,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -59957,25 +59952,25 @@
      },
      "warmest_night_c": 22.1,
      "warmest_day_c": 39.4,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 21.0
+     "warmest_day_to_cut_c": 33.0,
+     "warmest_night_to_cut_c": 17.1
     },
     "1967": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 12,
-      "95": 5,
-      "99": 2
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 9,
-      "95": 4,
-      "99": 2
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 12,
@@ -59984,25 +59979,25 @@
      },
      "warmest_night_c": 21.6,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 40.3,
-     "warmest_night_to_cut_c": 25.4
+     "warmest_day_to_cut_c": 34.8,
+     "warmest_night_to_cut_c": 17.8
     },
     "1968": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 4,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 4,
-      "99": 1
+      "90": 3,
+      "95": 2,
+      "99": 0
      },
      "days_full_year": {
       "90": 7,
@@ -60011,24 +60006,24 @@
      },
      "warmest_night_c": 25.4,
      "warmest_day_c": 40.3,
-     "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 21.8
+     "warmest_day_to_cut_c": 33.2,
+     "warmest_night_to_cut_c": 19.8
     },
     "1969": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 4,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 5,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60038,25 +60033,25 @@
      },
      "warmest_night_c": 21.8,
      "warmest_day_c": 37.5,
-     "warmest_day_to_cut_c": 36.7,
-     "warmest_night_to_cut_c": 21.0
+     "warmest_day_to_cut_c": 30.5,
+     "warmest_night_to_cut_c": 15.5
     },
     "1970": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 3,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 10,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 3,
@@ -60065,25 +60060,25 @@
      },
      "warmest_night_c": 23.8,
      "warmest_day_c": 36.7,
-     "warmest_day_to_cut_c": 37.3,
-     "warmest_night_to_cut_c": 23.8
+     "warmest_day_to_cut_c": 30.2,
+     "warmest_night_to_cut_c": 15.8
     },
     "1971": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 9,
-      "95": 4,
-      "99": 2
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 9,
@@ -60092,25 +60087,25 @@
      },
      "warmest_night_c": 20.6,
      "warmest_day_c": 37.3,
-     "warmest_day_to_cut_c": 39.8,
-     "warmest_night_to_cut_c": 25.8
+     "warmest_day_to_cut_c": 35.4,
+     "warmest_night_to_cut_c": 16.1
     },
     "1972": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 6,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 7,
-      "95": 3,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 6,
@@ -60119,24 +60114,24 @@
      },
      "warmest_night_c": 25.8,
      "warmest_day_c": 39.8,
-     "warmest_day_to_cut_c": 38.9,
-     "warmest_night_to_cut_c": 22.8
+     "warmest_day_to_cut_c": 32.0,
+     "warmest_night_to_cut_c": 13.4
     },
     "1973": {
-     "window_days": 114,
+     "window_days": 24,
      "full_days": 359,
-     "usable_to_cut": true,
+     "usable_to_cut": false,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 6,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 2,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60146,24 +60141,24 @@
      },
      "warmest_night_c": 22.6,
      "warmest_day_c": 38.9,
-     "warmest_day_to_cut_c": 38.0,
-     "warmest_night_to_cut_c": 20.0
+     "warmest_day_to_cut_c": null,
+     "warmest_night_to_cut_c": 14.0
     },
     "1974": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 6,
+      "90": 0,
       "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 7,
-      "95": 3,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60173,25 +60168,25 @@
      },
      "warmest_night_c": 20.0,
      "warmest_day_c": 38.0,
-     "warmest_day_to_cut_c": 36.0,
-     "warmest_night_to_cut_c": 20.2
+     "warmest_day_to_cut_c": 31.7,
+     "warmest_night_to_cut_c": 15.8
     },
     "1975": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 12,
-      "95": 3,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 7,
-      "95": 2,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 12,
@@ -60200,25 +60195,25 @@
      },
      "warmest_night_c": 20.2,
      "warmest_day_c": 36.5,
-     "warmest_day_to_cut_c": 37.2,
-     "warmest_night_to_cut_c": 21.4
+     "warmest_day_to_cut_c": 31.5,
+     "warmest_night_to_cut_c": 14.0
     },
     "1976": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 4,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 10,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 4,
@@ -60227,25 +60222,25 @@
      },
      "warmest_night_c": 21.4,
      "warmest_day_c": 37.2,
-     "warmest_day_to_cut_c": 38.8,
-     "warmest_night_to_cut_c": 21.8
+     "warmest_day_to_cut_c": 34.0,
+     "warmest_night_to_cut_c": 15.1
     },
     "1977": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 361,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 0,
      "nights_full_year": 5,
      "days_to_cut": {
-      "90": 4,
-      "95": 1,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 9,
-      "95": 7,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 5,
@@ -60254,25 +60249,25 @@
      },
      "warmest_night_c": 22.4,
      "warmest_day_c": 38.8,
-     "warmest_day_to_cut_c": 39.7,
-     "warmest_night_to_cut_c": 22.4
+     "warmest_day_to_cut_c": 31.0,
+     "warmest_night_to_cut_c": 16.2
     },
     "1978": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 0,
      "nights_full_year": 5,
      "days_to_cut": {
-      "90": 15,
-      "95": 10,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 17,
-      "95": 8,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 16,
@@ -60281,25 +60276,25 @@
      },
      "warmest_night_c": 21.5,
      "warmest_day_c": 39.7,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 22.6
+     "warmest_day_to_cut_c": 33.0,
+     "warmest_night_to_cut_c": 16.8
     },
     "1979": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 10,
-      "95": 7,
-      "99": 1
+      "90": 1,
+      "95": 1,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 13,
-      "95": 7,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 11,
@@ -60308,24 +60303,24 @@
      },
      "warmest_night_c": 23.1,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 23.1
+     "warmest_day_to_cut_c": 38.3,
+     "warmest_night_to_cut_c": 17.4
     },
     "1980": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 5,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 10,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60335,25 +60330,25 @@
      },
      "warmest_night_c": 21.8,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 39.1,
-     "warmest_night_to_cut_c": 20.3
+     "warmest_day_to_cut_c": 33.3,
+     "warmest_night_to_cut_c": 14.8
     },
     "1981": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 11,
-      "95": 8,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 5,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 13,
@@ -60362,25 +60357,25 @@
      },
      "warmest_night_c": 19.4,
      "warmest_day_c": 39.1,
-     "warmest_day_to_cut_c": 39.7,
-     "warmest_night_to_cut_c": 25.8
+     "warmest_day_to_cut_c": 34.5,
+     "warmest_night_to_cut_c": 16.3
     },
     "1982": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 0,
      "nights_full_year": 7,
      "days_to_cut": {
-      "90": 9,
-      "95": 5,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 16,
-      "95": 9,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 9,
@@ -60389,25 +60384,25 @@
      },
      "warmest_night_c": 25.8,
      "warmest_day_c": 40.5,
-     "warmest_day_to_cut_c": 40.5,
-     "warmest_night_to_cut_c": 25.0
+     "warmest_day_to_cut_c": 31.8,
+     "warmest_night_to_cut_c": 16.2
     },
     "1983": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 1,
      "nights_full_year": 5,
      "days_to_cut": {
-      "90": 13,
-      "95": 9,
-      "99": 2
+      "90": 2,
+      "95": 2,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 17,
-      "95": 8,
-      "99": 1
+      "90": 2,
+      "95": 1,
+      "99": 0
      },
      "days_full_year": {
       "90": 13,
@@ -60416,24 +60411,24 @@
      },
      "warmest_night_c": 25.0,
      "warmest_day_c": 40.5,
-     "warmest_day_to_cut_c": 40.0,
-     "warmest_night_to_cut_c": 24.5
+     "warmest_day_to_cut_c": 38.1,
+     "warmest_night_to_cut_c": 20.4
     },
     "1984": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 9,
-      "95": 5,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 10,
-      "95": 5,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60443,25 +60438,25 @@
      },
      "warmest_night_c": 24.5,
      "warmest_day_c": 39.3,
-     "warmest_day_to_cut_c": 37.2,
-     "warmest_night_to_cut_c": 21.0
+     "warmest_day_to_cut_c": 36.2,
+     "warmest_night_to_cut_c": 15.8
     },
     "1985": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 8,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 5,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 8,
@@ -60470,24 +60465,24 @@
      },
      "warmest_night_c": 21.0,
      "warmest_day_c": 38.0,
-     "warmest_day_to_cut_c": 38.0,
-     "warmest_night_to_cut_c": 22.3
+     "warmest_day_to_cut_c": 33.2,
+     "warmest_night_to_cut_c": 14.8
     },
     "1986": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 9,
-      "95": 6,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 5,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60497,25 +60492,25 @@
      },
      "warmest_night_c": 22.3,
      "warmest_day_c": 39.0,
-     "warmest_day_to_cut_c": 40.8,
-     "warmest_night_to_cut_c": 20.8
+     "warmest_day_to_cut_c": 33.0,
+     "warmest_night_to_cut_c": 16.0
     },
     "1987": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 12,
-      "95": 4,
+      "90": 2,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 9,
-      "95": 5,
-      "99": 1
+      "90": 2,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 12,
@@ -60524,25 +60519,25 @@
      },
      "warmest_night_c": 20.8,
      "warmest_day_c": 40.8,
-     "warmest_day_to_cut_c": 38.0,
-     "warmest_night_to_cut_c": 22.4
+     "warmest_day_to_cut_c": 35.2,
+     "warmest_night_to_cut_c": 18.8
     },
     "1988": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 17,
-      "95": 9,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 7,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 18,
@@ -60551,25 +60546,25 @@
      },
      "warmest_night_c": 22.4,
      "warmest_day_c": 38.0,
-     "warmest_day_to_cut_c": 40.7,
-     "warmest_night_to_cut_c": 22.0
+     "warmest_day_to_cut_c": 34.0,
+     "warmest_night_to_cut_c": 15.6
     },
     "1989": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 10,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 6,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 10,
@@ -60578,25 +60573,25 @@
      },
      "warmest_night_c": 21.8,
      "warmest_day_c": 40.7,
-     "warmest_day_to_cut_c": 37.7,
-     "warmest_night_to_cut_c": 21.8
+     "warmest_day_to_cut_c": 33.5,
+     "warmest_night_to_cut_c": 16.3
     },
     "1990": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 0,
      "nights_full_year": 6,
      "days_to_cut": {
-      "90": 16,
-      "95": 10,
+      "90": 1,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 14,
-      "95": 9,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 17,
@@ -60605,25 +60600,25 @@
      },
      "warmest_night_c": 21.3,
      "warmest_day_c": 37.2,
-     "warmest_day_to_cut_c": 38.6,
-     "warmest_night_to_cut_c": 23.8
+     "warmest_day_to_cut_c": 35.4,
+     "warmest_night_to_cut_c": 15.8
     },
     "1991": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 4,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 6,
@@ -60632,24 +60627,24 @@
      },
      "warmest_night_c": 23.8,
      "warmest_day_c": 38.6,
-     "warmest_day_to_cut_c": 38.2,
-     "warmest_night_to_cut_c": 21.5
+     "warmest_day_to_cut_c": 30.4,
+     "warmest_night_to_cut_c": 17.0
     },
     "1992": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 9,
-      "95": 5,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 5,
-      "95": 3,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60659,24 +60654,24 @@
      },
      "warmest_night_c": 21.5,
      "warmest_day_c": 38.7,
-     "warmest_day_to_cut_c": 40.0,
-     "warmest_night_to_cut_c": 20.4
+     "warmest_day_to_cut_c": 32.4,
+     "warmest_night_to_cut_c": 16.0
     },
     "1993": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 10,
-      "95": 3,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 4,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60686,25 +60681,25 @@
      },
      "warmest_night_c": 20.4,
      "warmest_day_c": 40.0,
-     "warmest_day_to_cut_c": 38.5,
-     "warmest_night_to_cut_c": 21.3
+     "warmest_day_to_cut_c": 34.0,
+     "warmest_night_to_cut_c": 14.9
     },
     "1994": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 8,
-      "95": 2,
-      "99": 1
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 6,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 9,
@@ -60713,23 +60708,23 @@
      },
      "warmest_night_c": 21.3,
      "warmest_day_c": 38.0,
-     "warmest_day_to_cut_c": 40.4,
-     "warmest_night_to_cut_c": 24.0
+     "warmest_day_to_cut_c": 35.0,
+     "warmest_night_to_cut_c": 15.0
     },
     "1995": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 8,
-      "95": 3,
-      "99": 2
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
+      "90": 0,
       "95": 0,
       "99": 0
      },
@@ -60740,24 +60735,24 @@
      },
      "warmest_night_c": 24.0,
      "warmest_day_c": 40.4,
-     "warmest_day_to_cut_c": 39.9,
-     "warmest_night_to_cut_c": 18.5
+     "warmest_day_to_cut_c": 36.0,
+     "warmest_night_to_cut_c": 15.2
     },
     "1996": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 13,
-      "95": 4,
+      "90": 2,
+      "95": 2,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60767,24 +60762,24 @@
      },
      "warmest_night_c": 19.9,
      "warmest_day_c": 37.5,
-     "warmest_day_to_cut_c": 38.2,
-     "warmest_night_to_cut_c": 20.5
+     "warmest_day_to_cut_c": 37.5,
+     "warmest_night_to_cut_c": 16.0
     },
     "1997": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 5,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60794,25 +60789,25 @@
      },
      "warmest_night_c": 22.5,
      "warmest_day_c": 38.2,
-     "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 19.5
+     "warmest_day_to_cut_c": 29.5,
+     "warmest_night_to_cut_c": 14.5
     },
     "1998": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 12,
-      "95": 4,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 6,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 12,
@@ -60821,23 +60816,23 @@
      },
      "warmest_night_c": 20.0,
      "warmest_day_c": 37.5,
-     "warmest_day_to_cut_c": 37.3,
-     "warmest_night_to_cut_c": 21.5
+     "warmest_day_to_cut_c": 36.2,
+     "warmest_night_to_cut_c": 17.4
     },
     "1999": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 7,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
+      "90": 1,
       "95": 1,
       "99": 0
      },
@@ -60848,24 +60843,24 @@
      },
      "warmest_night_c": 21.5,
      "warmest_day_c": 37.3,
-     "warmest_day_to_cut_c": 37.5,
+     "warmest_day_to_cut_c": 32.5,
      "warmest_night_to_cut_c": 20.0
     },
     "2000": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 10,
-      "95": 6,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 3,
+      "90": 1,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60875,25 +60870,25 @@
      },
      "warmest_night_c": 19.5,
      "warmest_day_c": 37.5,
-     "warmest_day_to_cut_c": 37.5,
-     "warmest_night_to_cut_c": 21.0
+     "warmest_day_to_cut_c": 31.5,
+     "warmest_night_to_cut_c": 18.5
     },
     "2001": {
-     "window_days": 119,
+     "window_days": 29,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 9,
-      "95": 4,
-      "99": 1
+      "90": 1,
+      "95": 1,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 4,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 9,
@@ -60902,25 +60897,25 @@
      },
      "warmest_night_c": 21.0,
      "warmest_day_c": 37.5,
-     "warmest_day_to_cut_c": 39.3,
-     "warmest_night_to_cut_c": 22.4
+     "warmest_day_to_cut_c": 37.3,
+     "warmest_night_to_cut_c": 13.0
     },
     "2002": {
-     "window_days": 118,
+     "window_days": 28,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 6,
-      "95": 1,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 4,
-      "95": 4,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 8,
@@ -60929,25 +60924,25 @@
      },
      "warmest_night_c": 22.4,
      "warmest_day_c": 39.3,
-     "warmest_day_to_cut_c": 36.2,
-     "warmest_night_to_cut_c": 21.5
+     "warmest_day_to_cut_c": 32.4,
+     "warmest_night_to_cut_c": 12.5
     },
     "2003": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 10,
-      "95": 7,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 7,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 11,
@@ -60956,24 +60951,24 @@
      },
      "warmest_night_c": 21.5,
      "warmest_day_c": 40.0,
-     "warmest_day_to_cut_c": 40.3,
-     "warmest_night_to_cut_c": 21.6
+     "warmest_day_to_cut_c": 34.0,
+     "warmest_night_to_cut_c": 14.8
     },
     "2004": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 14,
-      "95": 4,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 4,
-      "95": 1,
+      "90": 1,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -60983,24 +60978,24 @@
      },
      "warmest_night_c": 21.6,
      "warmest_day_c": 40.3,
-     "warmest_day_to_cut_c": 38.0,
-     "warmest_night_to_cut_c": 20.0
+     "warmest_day_to_cut_c": 34.4,
+     "warmest_night_to_cut_c": 18.3
     },
     "2005": {
-     "window_days": 118,
+     "window_days": 29,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 11,
-      "95": 4,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -61010,25 +61005,25 @@
      },
      "warmest_night_c": 20.0,
      "warmest_day_c": 38.0,
-     "warmest_day_to_cut_c": 39.5,
-     "warmest_night_to_cut_c": 20.4
+     "warmest_day_to_cut_c": 34.0,
+     "warmest_night_to_cut_c": 16.2
     },
     "2006": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 18,
-      "95": 8,
+      "90": 2,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 4,
-      "95": 2,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 20,
@@ -61037,25 +61032,25 @@
      },
      "warmest_night_c": 20.4,
      "warmest_day_c": 39.5,
-     "warmest_day_to_cut_c": 37.2,
-     "warmest_night_to_cut_c": 22.2
+     "warmest_day_to_cut_c": 35.0,
+     "warmest_night_to_cut_c": 17.6
     },
     "2007": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 16,
-      "95": 5,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 17,
@@ -61064,25 +61059,25 @@
      },
      "warmest_night_c": 22.2,
      "warmest_day_c": 37.2,
-     "warmest_day_to_cut_c": 38.5,
-     "warmest_night_to_cut_c": 21.4
+     "warmest_day_to_cut_c": 32.5,
+     "warmest_night_to_cut_c": 15.0
     },
     "2008": {
-     "window_days": 105,
+     "window_days": 29,
      "full_days": 348,
-     "usable_to_cut": false,
+     "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 6,
+     "nights_to_cut": 0,
      "nights_full_year": 8,
      "days_to_cut": {
-      "90": 23,
-      "95": 12,
-      "99": 2
+      "90": 2,
+      "95": 2,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 20,
-      "95": 8,
-      "99": 3
+      "90": 3,
+      "95": 1,
+      "99": 0
      },
      "days_full_year": {
       "90": 26,
@@ -61091,25 +61086,25 @@
      },
      "warmest_night_c": 20.5,
      "warmest_day_c": 38.5,
-     "warmest_day_to_cut_c": 39.9,
-     "warmest_night_to_cut_c": 25.6
+     "warmest_day_to_cut_c": 37.0,
+     "warmest_night_to_cut_c": 19.6
     },
     "2009": {
-     "window_days": 113,
+     "window_days": 25,
      "full_days": 355,
-     "usable_to_cut": true,
+     "usable_to_cut": false,
      "usable_full_year": true,
-     "nights_to_cut": 5,
+     "nights_to_cut": 0,
      "nights_full_year": 5,
      "days_to_cut": {
-      "90": 9,
-      "95": 3,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 8,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 10,
@@ -61118,25 +61113,25 @@
      },
      "warmest_night_c": 25.6,
      "warmest_day_c": 39.9,
-     "warmest_day_to_cut_c": 36.5,
-     "warmest_night_to_cut_c": 22.0
+     "warmest_day_to_cut_c": 25.6,
+     "warmest_night_to_cut_c": 15.0
     },
     "2010": {
-     "window_days": 118,
+     "window_days": 29,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 8,
+     "nights_to_cut": 0,
      "nights_full_year": 9,
      "days_to_cut": {
-      "90": 6,
-      "95": 3,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 18,
-      "95": 10,
-      "99": 1
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 6,
@@ -61145,25 +61140,25 @@
      },
      "warmest_night_c": 21.4,
      "warmest_day_c": 36.5,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 21.8
+     "warmest_day_to_cut_c": 28.2,
+     "warmest_night_to_cut_c": 18.0
     },
     "2011": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 20,
-      "95": 10,
-      "99": 6
+      "90": 2,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 3,
-      "99": 1
+      "90": 1,
+      "95": 1,
+      "99": 0
      },
      "days_full_year": {
       "90": 22,
@@ -61172,24 +61167,24 @@
      },
      "warmest_night_c": 21.8,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 39.7,
-     "warmest_night_to_cut_c": 22.0
+     "warmest_day_to_cut_c": 35.5,
+     "warmest_night_to_cut_c": 19.2
     },
     "2012": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 13,
-      "95": 5,
+      "90": 4,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 3,
+      "90": 2,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -61199,25 +61194,25 @@
      },
      "warmest_night_c": 22.0,
      "warmest_day_c": 39.7,
-     "warmest_day_to_cut_c": 37.6,
+     "warmest_day_to_cut_c": 36.0,
      "warmest_night_to_cut_c": 21.0
     },
     "2013": {
-     "window_days": 119,
+     "window_days": 29,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 15,
-      "95": 8,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 14,
-      "95": 8,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 18,
@@ -61226,24 +61221,24 @@
      },
      "warmest_night_c": 20.7,
      "warmest_day_c": 38.0,
-     "warmest_day_to_cut_c": 41.2,
-     "warmest_night_to_cut_c": 24.5
+     "warmest_day_to_cut_c": 30.6,
+     "warmest_night_to_cut_c": 17.0
     },
     "2014": {
-     "window_days": 119,
+     "window_days": 29,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 1,
+     "nights_to_cut": 0,
      "nights_full_year": 1,
      "days_to_cut": {
-      "90": 8,
-      "95": 6,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 3,
+      "90": 1,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -61253,24 +61248,24 @@
      },
      "warmest_night_c": 24.5,
      "warmest_day_c": 41.2,
-     "warmest_day_to_cut_c": 38.0,
-     "warmest_night_to_cut_c": 20.2
+     "warmest_day_to_cut_c": 31.0,
+     "warmest_night_to_cut_c": 18.5
     },
     "2015": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 15,
-      "95": 6,
-      "99": 2
+      "90": 2,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 8,
-      "95": 3,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -61280,24 +61275,24 @@
      },
      "warmest_night_c": 20.2,
      "warmest_day_c": 38.3,
-     "warmest_day_to_cut_c": 39.6,
-     "warmest_night_to_cut_c": 20.8
+     "warmest_day_to_cut_c": 35.0,
+     "warmest_night_to_cut_c": 17.0
     },
     "2016": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 16,
-      "95": 6,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 6,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -61307,25 +61302,25 @@
      },
      "warmest_night_c": 20.8,
      "warmest_day_c": 39.6,
-     "warmest_day_to_cut_c": 42.2,
-     "warmest_night_to_cut_c": 20.0
+     "warmest_day_to_cut_c": 32.2,
+     "warmest_night_to_cut_c": 17.0
     },
     "2017": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 353,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 10,
+     "nights_to_cut": 0,
      "nights_full_year": 10,
      "days_to_cut": {
-      "90": 22,
-      "95": 10,
-      "99": 2
+      "90": 2,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 17,
-      "95": 12,
-      "99": 4
+      "90": 1,
+      "95": 1,
+      "99": 0
      },
      "days_full_year": {
       "90": 24,
@@ -61334,25 +61329,25 @@
      },
      "warmest_night_c": 22.5,
      "warmest_day_c": 42.2,
-     "warmest_day_to_cut_c": 39.2,
-     "warmest_night_to_cut_c": 24.5
+     "warmest_day_to_cut_c": 34.6,
+     "warmest_night_to_cut_c": 19.8
     },
     "2018": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 18,
-      "95": 14,
-      "99": 5
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 6,
-      "99": 3
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 20,
@@ -61361,25 +61356,25 @@
      },
      "warmest_night_c": 24.5,
      "warmest_day_c": 39.2,
-     "warmest_day_to_cut_c": 41.0,
-     "warmest_night_to_cut_c": 23.6
+     "warmest_day_to_cut_c": 33.0,
+     "warmest_night_to_cut_c": 17.5
     },
     "2019": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 14,
-      "95": 8,
-      "99": 1
+      "90": 2,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 4,
-      "95": 2,
-      "99": 1
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 16,
@@ -61388,24 +61383,24 @@
      },
      "warmest_night_c": 22.1,
      "warmest_day_c": 41.0,
-     "warmest_day_to_cut_c": 40.5,
-     "warmest_night_to_cut_c": 21.6
+     "warmest_day_to_cut_c": 35.7,
+     "warmest_night_to_cut_c": 14.7
     },
     "2020": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 4,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 18,
-      "95": 13,
-      "99": 4
+      "90": 5,
+      "95": 3,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 9,
-      "95": 6,
+      "90": 3,
+      "95": 1,
       "99": 0
      },
      "days_full_year": {
@@ -61415,24 +61410,24 @@
      },
      "warmest_night_c": 21.6,
      "warmest_day_c": 40.5,
-     "warmest_day_to_cut_c": 40.1,
-     "warmest_night_to_cut_c": 20.9
+     "warmest_day_to_cut_c": 36.5,
+     "warmest_night_to_cut_c": 19.1
     },
     "2021": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 365,
      "usable_to_cut": true,
      "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 22,
-      "95": 13,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 6,
-      "95": 2,
+      "90": 0,
+      "95": 0,
       "99": 0
      },
      "days_full_year": {
@@ -61442,25 +61437,25 @@
      },
      "warmest_night_c": 20.9,
      "warmest_day_c": 40.1,
-     "warmest_day_to_cut_c": 39.0,
-     "warmest_night_to_cut_c": 19.8
+     "warmest_day_to_cut_c": 33.6,
+     "warmest_night_to_cut_c": 15.1
     },
     "2022": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 318,
      "usable_to_cut": true,
      "usable_full_year": false,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 4,
      "days_to_cut": {
-      "90": 26,
-      "95": 15,
-      "99": 2
+      "90": 7,
+      "95": 2,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 11,
-      "95": 5,
-      "99": 1
+      "90": 2,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 34,
@@ -61469,25 +61464,25 @@
      },
      "warmest_night_c": 19.5,
      "warmest_day_c": 39.0,
-     "warmest_day_to_cut_c": 39.5,
-     "warmest_night_to_cut_c": 24.4
+     "warmest_day_to_cut_c": 36.5,
+     "warmest_night_to_cut_c": 18.9
     },
     "2023": {
-     "window_days": 121,
+     "window_days": 29,
      "full_days": 366,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 3,
+     "nights_to_cut": 0,
      "nights_full_year": 3,
      "days_to_cut": {
-      "90": 23,
-      "95": 14,
-      "99": 6
+      "90": 3,
+      "95": 2,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 12,
-      "95": 9,
-      "99": 1
+      "90": 1,
+      "95": 1,
+      "99": 0
      },
      "days_full_year": {
       "90": 23,
@@ -61496,25 +61491,25 @@
      },
      "warmest_night_c": 24.4,
      "warmest_day_c": 39.5,
-     "warmest_day_to_cut_c": 42.6,
-     "warmest_night_to_cut_c": 23.0
+     "warmest_day_to_cut_c": 37.2,
+     "warmest_night_to_cut_c": 19.8
     },
     "2024": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 363,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 2,
+     "nights_to_cut": 0,
      "nights_full_year": 2,
      "days_to_cut": {
-      "90": 9,
-      "95": 7,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 3,
-      "95": 2,
-      "99": 1
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 11,
@@ -61523,25 +61518,25 @@
      },
      "warmest_night_c": 23.0,
      "warmest_day_c": 42.6,
-     "warmest_day_to_cut_c": 43.6,
-     "warmest_night_to_cut_c": 22.4
+     "warmest_day_to_cut_c": 33.6,
+     "warmest_night_to_cut_c": 17.8
     },
     "2025": {
-     "window_days": 120,
+     "window_days": 29,
      "full_days": 364,
      "usable_to_cut": true,
      "usable_full_year": true,
-     "nights_to_cut": 9,
+     "nights_to_cut": 0,
      "nights_full_year": 9,
      "days_to_cut": {
-      "90": 8,
-      "95": 5,
-      "99": 2
+      "90": 0,
+      "95": 0,
+      "99": 0
      },
      "warm_nights_to_cut": {
-      "90": 14,
-      "95": 12,
-      "99": 1
+      "90": 1,
+      "95": 0,
+      "99": 0
      },
      "days_full_year": {
       "90": 9,
@@ -61550,19 +61545,19 @@
      },
      "warmest_night_c": 22.4,
      "warmest_day_c": 43.6,
-     "warmest_day_to_cut_c": 39.6,
-     "warmest_night_to_cut_c": 22.3
+     "warmest_day_to_cut_c": 32.8,
+     "warmest_night_to_cut_c": 18.0
     },
     "2026": {
-     "window_days": 0,
-     "full_days": 8,
-     "usable_to_cut": false,
+     "window_days": 29,
+     "full_days": 29,
+     "usable_to_cut": true,
      "usable_full_year": false,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
-      "90": 0,
-      "95": 0,
+      "90": 1,
+      "95": 1,
       "99": 0
      },
      "warm_nights_to_cut": {
@@ -61577,18 +61572,18 @@
      },
      "warmest_night_c": 22.3,
      "warmest_day_c": 39.6,
-     "warmest_day_to_cut_c": null,
-     "warmest_night_to_cut_c": null
+     "warmest_day_to_cut_c": 36.2,
+     "warmest_night_to_cut_c": 16.4
     }
    }
   },
   "Paris": {
    "country": "FR",
    "station": "ORLY",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -63710,9 +63705,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 22,
      "nights_full_year": 22,
      "days_to_cut": {
@@ -63740,10 +63735,10 @@
   "Marseille": {
    "country": "FR",
    "station": "MARIGNANE",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -65865,9 +65860,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 52,
      "nights_full_year": 56,
      "days_to_cut": {
@@ -65895,10 +65890,10 @@
   "Nice": {
    "country": "FR",
    "station": "NICE",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -68020,9 +68015,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 82,
      "nights_full_year": 109,
      "days_to_cut": {
@@ -68050,10 +68045,10 @@
   "Montpellier": {
    "country": "FR",
    "station": "MONTPELLIER-AEROPORT",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -70175,9 +70170,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 61,
      "nights_full_year": 66,
      "days_to_cut": {
@@ -70205,10 +70200,10 @@
   "Lyon": {
    "country": "FR",
    "station": "LYON-ST EXUPERY",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -71652,9 +71647,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 46,
      "nights_full_year": 49,
      "days_to_cut": {
@@ -71682,10 +71677,10 @@
   "Vienna": {
    "country": "AT",
    "station": "Wien Hohe Warte",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "source": "GeoSphere Austria",
-   "cut_at": "11-15",
+   "cut_at": "11-30",
    "station_class": "urban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -76372,9 +76367,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 334,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 23,
      "nights_full_year": 24,
      "days_to_cut": {
@@ -76402,10 +76397,10 @@
   "Berlin": {
    "country": "DE",
    "station": "Berlin-Tempelhof",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "former airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -78581,9 +78576,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 3,
      "nights_full_year": 3,
      "days_to_cut": {
@@ -78611,10 +78606,10 @@
   "Hamburg": {
    "country": "DE",
    "station": "Hamburg-Fuhlsbuettel",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -81114,9 +81109,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 1,
      "nights_full_year": 1,
      "days_to_cut": {
@@ -81144,10 +81139,10 @@
   "Frankfurt": {
    "country": "DE",
    "station": "Frankfurt/Main",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -83620,9 +83615,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 17,
      "nights_full_year": 17,
      "days_to_cut": {
@@ -83650,10 +83645,10 @@
   "Munich": {
    "country": "DE",
    "station": "Muenchen-Stadt",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "urban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -85667,9 +85662,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 8,
      "nights_full_year": 8,
      "days_to_cut": {
@@ -85697,10 +85692,10 @@
   "Cologne": {
    "country": "DE",
    "station": "Koeln/Bonn",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -87633,9 +87628,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 3,
      "nights_full_year": 3,
      "days_to_cut": {
@@ -87663,10 +87658,10 @@
   "Amsterdam": {
    "country": "NL",
    "station": "Schiphol",
-   "counted_to": "2026-11-14",
-   "last_observation": "2026-11-14",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "KNMI",
-   "cut_at": "11-14",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -89761,9 +89756,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 318,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 3,
      "nights_full_year": 3,
      "days_to_cut": {
@@ -89791,10 +89786,10 @@
   "Stockholm": {
    "country": "SE",
    "station": "Stockholm-Bromma",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "source": "SMHI",
-   "cut_at": "11-15",
+   "cut_at": "11-30",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -91889,9 +91884,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 334,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
@@ -93504,10 +93499,10 @@
   "Helsinki": {
    "country": "FI",
    "station": "Helsinki Kaisaniemi",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "source": "FMI",
-   "cut_at": "11-15",
+   "cut_at": "11-30",
    "station_class": "urban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -95059,9 +95054,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 334,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 0,
      "nights_full_year": 0,
      "days_to_cut": {
@@ -95089,10 +95084,10 @@
   "Zurich": {
    "country": "CH",
    "station": "Zurich/Fluntern",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "MeteoSwiss",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "urban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -99077,9 +99072,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 9,
      "nights_full_year": 9,
      "days_to_cut": {
@@ -99107,10 +99102,10 @@
   "Bordeaux": {
    "country": "FR",
    "station": "BORDEAUX-MERIGNAC",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -101232,9 +101227,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 31,
      "nights_full_year": 32,
      "days_to_cut": {
@@ -101262,10 +101257,10 @@
   "Toulouse": {
    "country": "FR",
    "station": "TOULOUSE-BLAGNAC",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -103387,9 +103382,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 46,
      "nights_full_year": 50,
      "days_to_cut": {
@@ -103417,10 +103412,10 @@
   "Strasbourg": {
    "country": "FR",
    "station": "STRASBOURG-ENTZHEIM",
-   "counted_to": "2026-11-13",
-   "last_observation": "2026-11-13",
+   "counted_to": "2026-11-28",
+   "last_observation": "2026-11-28",
    "source": "Meteo-France, via data.gouv.fr",
-   "cut_at": "11-13",
+   "cut_at": "11-28",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -105542,9 +105537,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 317,
+     "full_days": 332,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 13,
      "nights_full_year": 13,
      "days_to_cut": {
@@ -105572,10 +105567,10 @@
   "Hanover": {
    "country": "DE",
    "station": "Hannover",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -107994,9 +107989,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 2,
      "nights_full_year": 2,
      "days_to_cut": {
@@ -108024,10 +108019,10 @@
   "Stuttgart": {
    "country": "DE",
    "station": "Stuttgart-Schnarrenberg",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "urban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -109933,9 +109928,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 17,
      "nights_full_year": 17,
      "days_to_cut": {
@@ -109963,10 +109958,10 @@
   "Geneva": {
    "country": "CH",
    "station": "Geneve/Cointrin",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "MeteoSwiss",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -111980,9 +111975,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 3,
      "nights_full_year": 3,
      "days_to_cut": {
@@ -112010,10 +112005,10 @@
   "Leipzig": {
    "country": "DE",
    "station": "Leipzig-Holzhausen",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "suburban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -115968,9 +115963,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 3,
      "nights_full_year": 3,
      "days_to_cut": {
@@ -115998,10 +115993,10 @@
   "Dresden": {
    "country": "DE",
    "station": "Dresden-Klotzsche",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "DWD Climate Data Center",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "airport",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": "This station is at an airport. Its surroundings have changed over the record in ways we have not measured, so part of its long-term warming may be local to the site rather than regional. The rank is true of this thermometer.",
@@ -118177,9 +118172,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 4,
      "nights_full_year": 4,
      "days_to_cut": {
@@ -118207,10 +118202,10 @@
   "Basel": {
    "country": "CH",
    "station": "Basel/Binningen",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "MeteoSwiss",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "suburban",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -122281,9 +122276,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 12,
      "nights_full_year": 12,
      "days_to_cut": {
@@ -122311,10 +122306,10 @@
   "Lugano": {
    "country": "CH",
    "station": "Lugano",
-   "counted_to": "2026-11-15",
-   "last_observation": "2026-11-15",
+   "counted_to": "2026-11-29",
+   "last_observation": "2026-11-29",
    "source": "MeteoSwiss",
-   "cut_at": "11-15",
+   "cut_at": "11-29",
    "station_class": "unverified",
    "station_class_note": "What kind of site this is, which is a DIFFERENT question from whether the station moved. An airport that grew around a thermometer that never budged is clean on station history and is exactly the thing readers challenge. 'unverified' means not yet established, NOT that the site is unremarkable.",
    "station_class_limit": null,
@@ -126758,9 +126753,9 @@
     },
     "2026": {
      "window_days": 123,
-     "full_days": 319,
+     "full_days": 333,
      "usable_to_cut": true,
-     "usable_full_year": false,
+     "usable_full_year": true,
      "nights_to_cut": 52,
      "nights_full_year": 55,
      "days_to_cut": {

@@ -4,7 +4,7 @@
   "midas_files": "committed",
   "history": "1957-2025",
   "baseline_years_1971_2000": 30,
-  "season_2026_days": 319,
+  "season_2026_days": 334,
   "season_source": "Met Office NMLA, Crown Copyright, re-use with acknowledgement",
   "season_provenance": {
    "official_to": "2026-08-10",
@@ -105,9 +105,24 @@
     "2026-11-12",
     "2026-11-13",
     "2026-11-14",
-    "2026-11-15"
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
    ],
-   "overlap_days": 53,
+   "overlap_days": 102,
    "overlap_worst_c": 0.0,
    "hours": {
     "min": "06",
@@ -124,7 +139,7 @@
   "midas_files": "committed",
   "history": "1930-2025",
   "baseline_years_1971_2000": 30,
-  "season_2026_days": 319,
+  "season_2026_days": 334,
   "season_source": "Met Office NMLA, Crown Copyright, re-use with acknowledgement",
   "season_provenance": {
    "official_to": "2026-08-10",
@@ -225,10 +240,25 @@
     "2026-11-12",
     "2026-11-13",
     "2026-11-14",
-    "2026-11-15"
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30"
    ],
-   "overlap_days": 53,
-   "overlap_worst_c": 0.1,
+   "overlap_days": 102,
+   "overlap_worst_c": 0.0,
    "hours": {
     "min": "09",
     "max": "18"
@@ -357,6 +387,7 @@
    "agree": true,
    "wmo_block": "03091",
    "note": "Days after the workbook come from the station's own WMO bulletins, checked against the official series where they overlap. Not applied when they disagree."
-  }
+  },
+  "carried_forward": "This build did not write this city's series, so its previous provenance stands. Held or refused; see the builder status for which."
  }
 }
