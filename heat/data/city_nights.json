@@ -99,10 +99,10 @@
   "baseline": {
    "recomputed": {
     "median_year": 2,
-    "mean_year": 3.44,
+    "mean_year": 3.42,
     "worst_year_on_record": {
      "year": 2003,
-     "cities": 29
+     "cities": 28
     },
     "window": "1990-2025",
     "of_cities": 54
@@ -116,7 +116,7 @@
    }
   },
   "may_say_worst_on_record": false,
-  "may_say_worst_note": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable.",
+  "may_say_worst_note": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable.",
   "may_not_say": "2026 is NOT the worst year on this measure. 2003 produced 12 on the same to-date basis and is inside living memory for this readership.",
   "may_not_say_note": "Curated text, retained. Where it disagrees with may_say_worst_on_record above, the COMPUTED field wins: that one regenerates and this one does not.",
   "the_better_story": "Three of the four worst years on this measure are the last four years. A pattern rather than an event.",
@@ -159,14 +159,14 @@
    "mean_year": 2.72,
    "worst_year_on_record": {
     "year": 2003,
-    "cities": 20
+    "cities": 19
    },
    "window": "1990-2025",
    "of_cities": 54
   },
   "measure": "days at or above this city's own 95th percentile of maxima in its two warmest consecutive months (July-August for every European city), counted to the same cut",
   "may_say_worst_on_record": false,
-  "may_say_worst_note": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+  "may_say_worst_note": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
  },
  "geography": {
   "claim": "The extreme is concentrated in the middle latitudes, not at the hot end.",
@@ -189,11 +189,11 @@
    },
    {
     "city": "Salta",
-    "day_percentile": 8.5
+    "day_percentile": 15.5
    },
    {
     "city": "Santiago del Estero",
-    "day_percentile": 43.7
+    "day_percentile": 38.0
    },
    {
     "city": "Laboulaye",
@@ -570,8 +570,8 @@
      "lat": -24.85,
      "lon": -65.483,
      "coord_source": "GHCN",
-     "day_percentile": 8.5,
-     "night_percentile": 90.1,
+     "day_percentile": 15.5,
+     "night_percentile": 88.7,
      "night_metric_holds": false
     },
     {
@@ -579,8 +579,8 @@
      "lat": -27.767,
      "lon": -64.3,
      "coord_source": "GHCN",
-     "day_percentile": 43.7,
-     "night_percentile": 23.9,
+     "day_percentile": 38.0,
+     "night_percentile": 29.6,
      "night_metric_holds": true
     },
     {
@@ -642,8 +642,8 @@
      "lat": -43.2,
      "lon": -65.266,
      "coord_source": "GHCN",
-     "day_percentile": 84.1,
-     "night_percentile": 1.4,
+     "day_percentile": 81.2,
+     "night_percentile": 92.8,
      "night_metric_holds": false
     },
     {
@@ -961,11 +961,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -981,21 +981,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -1947,11 +1947,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -1967,21 +1967,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -2555,11 +2555,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -2575,21 +2575,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -3163,11 +3163,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -3183,21 +3183,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -3740,11 +3740,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -3760,21 +3760,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -4330,11 +4330,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -4350,21 +4350,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -4896,11 +4896,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -4916,21 +4916,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -5332,11 +5332,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -5352,21 +5352,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -5812,11 +5812,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -5832,21 +5832,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -6380,11 +6380,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -6400,21 +6400,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -6952,11 +6952,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -6972,21 +6972,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -7396,8 +7396,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 1,
-   "counted_to": "2026-11-30",
-   "last_observation": "2026-11-30",
+   "counted_to": "2026-12-07",
+   "last_observation": "2026-12-07",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -7419,7 +7419,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-30",
+    "cut_at": "12-07",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1957": 0,
@@ -7518,11 +7518,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -7538,21 +7538,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -7595,7 +7595,7 @@
      "days_so_far": 20
     },
     "series_to_same_date": {
-     "cut_at": "11-30",
+     "cut_at": "12-07",
      "measured_on": "95",
      "values": {
       "1957": 2,
@@ -7733,7 +7733,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "A second English city outside London.",
-    "days_in_set": 111,
+    "days_in_set": 118,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. A second English city outside London.",
@@ -7941,8 +7941,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 0,
-   "counted_to": "2026-11-30",
-   "last_observation": "2026-11-30",
+   "counted_to": "2026-12-07",
+   "last_observation": "2026-12-07",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 96,
@@ -8058,7 +8058,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-30",
+    "cut_at": "12-07",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1931": 0,
@@ -8184,11 +8184,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -8204,21 +8204,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -8260,7 +8260,7 @@
      "days_so_far": 11
     },
     "series_to_same_date": {
-     "cut_at": "11-30",
+     "cut_at": "12-07",
      "measured_on": "95",
      "values": {
       "1931": 0,
@@ -8425,7 +8425,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "Northern Ireland, uncovered.",
-    "days_in_set": 111,
+    "days_in_set": 118,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. Northern Ireland, uncovered.",
@@ -8876,11 +8876,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -8896,21 +8896,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -9089,7 +9089,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "Scotland, uncovered.",
-    "days_in_set": 111,
+    "days_in_set": 118,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. Scotland, uncovered.",
@@ -9430,11 +9430,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -9450,21 +9450,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -9621,7 +9621,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "Baltic coverage, chosen for the gap.",
-    "days_in_set": 111,
+    "days_in_set": 118,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. Baltic coverage, chosen for the gap.",
@@ -9886,11 +9886,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -9906,21 +9906,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -10078,7 +10078,7 @@
    "joined": {
     "date": "2026-08-12",
     "why": "Cyprus was the only Mediterranean island in range with a long record and no coverage.",
-    "days_in_set": 110,
+    "days_in_set": 117,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-12. Cyprus was the only Mediterranean island in range with a long record and no coverage.",
@@ -10385,11 +10385,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -10405,21 +10405,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -10599,7 +10599,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "Italy was zero cities.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. Italy was zero cities.",
@@ -10994,11 +10994,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -11014,21 +11014,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -11266,7 +11266,7 @@
    "joined": {
     "date": "2026-08-17",
     "why": "As Budapest: the Baltic and eastern gap.",
-    "days_in_set": 105,
+    "days_in_set": 112,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-17. As Budapest: the Baltic and eastern gap.",
@@ -11756,11 +11756,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -11776,21 +11776,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -12043,7 +12043,7 @@
    "joined": {
     "date": "2026-08-17",
     "why": "The Balkans were zero cities. Selected for the gap, before its 2026 figures were looked at.",
-    "days_in_set": 105,
+    "days_in_set": 112,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-17. The Balkans were zero cities. Selected for the gap, before its 2026 figures were looked at.",
@@ -12401,8 +12401,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 27,
-   "counted_to": "2026-11-23",
-   "last_observation": "2026-11-23",
+   "counted_to": "2026-12-01",
+   "last_observation": "2026-12-01",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -12427,7 +12427,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-23",
+    "cut_at": "12-01",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1973": 2,
@@ -12509,11 +12509,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -12529,21 +12529,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -12584,7 +12584,7 @@
      "days_so_far": 15
     },
     "series_to_same_date": {
-     "cut_at": "11-23",
+     "cut_at": "12-01",
      "measured_on": "95",
      "values": {
       "1973": 0,
@@ -12692,7 +12692,7 @@
    "joined": {
     "date": "2026-08-17",
     "why": "Central and eastern Europe was three cities of forty-two. Selected for the gap, before its 2026 figures were looked at.",
-    "days_in_set": 105,
+    "days_in_set": 112,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-17. Central and eastern Europe was three cities of forty-two. Selected for the gap, before its 2026 figures were looked at.",
@@ -12803,27 +12803,23 @@
    "pctl_baseline_is_default": true,
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
-   "nights_2026": 10,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "nights_2026": 13,
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
-    "value": 55,
+    "value": 51,
     "of_years": 71,
-    "percentile": 23.9,
+    "percentile": 29.6,
     "season_open": true,
     "season_not_started_note": null,
     "ties_count_against": true,
     "tied_with": [
-     1958,
-     1963,
-     1964,
-     1971,
+     1976,
      1977,
-     1980,
-     1991,
-     2001,
-     2015
+     2000,
+     2015,
+     2021
     ],
     "beaten_by_excluded_years": [],
     "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one. An incomplete year undercounts, so its count is a floor and it provably was not beaten. They are counted into rank and of_years. A residual limit stands and is not fixed by this: an excluded year counting BELOW this one could still have exceeded it in the days it missed, which is unknowable, so this fires only where the evidence is provable.",
@@ -12835,79 +12831,79 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1956": 5,
-     "1957": 13,
-     "1958": 10,
-     "1959": 7,
-     "1960": 13,
-     "1961": 12,
-     "1962": 14,
+     "1957": 16,
+     "1958": 12,
+     "1959": 11,
+     "1960": 15,
+     "1961": 17,
+     "1962": 18,
      "1963": 10,
-     "1964": 10,
-     "1965": 16,
-     "1966": 19,
-     "1967": 16,
-     "1968": 14,
-     "1969": 17,
+     "1964": 11,
+     "1965": 20,
+     "1966": 23,
+     "1967": 20,
+     "1968": 15,
+     "1969": 20,
      "1970": 7,
-     "1971": 10,
-     "1972": 12,
+     "1971": 11,
+     "1972": 17,
      "1973": 8,
      "1974": 5,
-     "1975": 6,
-     "1976": 9,
-     "1977": 10,
-     "1978": 16,
+     "1975": 8,
+     "1976": 13,
+     "1977": 13,
+     "1978": 19,
      "1979": 7,
-     "1980": 10,
-     "1981": 18,
-     "1982": 8,
-     "1983": 5,
-     "1984": 9,
-     "1985": 14,
-     "1986": 16,
-     "1987": 15,
-     "1988": 15,
-     "1989": 13,
-     "1990": 20,
-     "1991": 10,
-     "1992": 12,
-     "1993": 14,
-     "1994": 12,
-     "1995": 17,
-     "1996": 11,
-     "1997": 21,
-     "1998": 12,
+     "1980": 11,
+     "1981": 19,
+     "1982": 10,
+     "1983": 7,
+     "1984": 12,
+     "1985": 17,
+     "1986": 18,
+     "1987": 19,
+     "1988": 19,
+     "1989": 17,
+     "1990": 23,
+     "1991": 15,
+     "1992": 14,
+     "1993": 19,
+     "1994": 16,
+     "1995": 22,
+     "1996": 15,
+     "1997": 22,
+     "1998": 15,
      "1999": 6,
      "2000": 13,
      "2001": 10,
-     "2002": 21,
-     "2003": 22,
-     "2004": 14,
-     "2005": 18,
-     "2006": 18,
-     "2007": 18,
-     "2008": 15,
-     "2009": 26,
-     "2010": 2,
-     "2011": 15,
-     "2012": 26,
-     "2013": 12,
+     "2002": 26,
+     "2003": 26,
+     "2004": 19,
+     "2005": 20,
+     "2006": 23,
+     "2007": 21,
+     "2008": 16,
+     "2009": 28,
+     "2010": 6,
+     "2011": 17,
+     "2012": 32,
+     "2013": 17,
      "2014": 24,
-     "2015": 10,
-     "2016": 6,
-     "2017": 14,
+     "2015": 13,
+     "2016": 10,
+     "2017": 19,
      "2018": 17,
-     "2019": 22,
+     "2019": 25,
      "2020": 16,
-     "2021": 8,
-     "2022": 9,
-     "2023": 21,
-     "2024": 20,
-     "2025": 19
+     "2021": 13,
+     "2022": 11,
+     "2023": 24,
+     "2024": 21,
+     "2025": 26
     },
     "expected_slots": 71,
     "due_slots": 71,
@@ -12931,16 +12927,16 @@
     ]
    },
    "nights_metric_gated": false,
-   "nights_baseline_per_year": 15.13,
+   "nights_baseline_per_year": 18.07,
    "nights_metric_gated_note": "The 20 C tropical-night count is a Mediterranean instrument. Where the 1991-2020 baseline is near zero, a ratio divides by almost nothing and a record is arithmetic rather than evidence. WHERE THIS IS TRUE THE PAGE MUST NOT QUOTE A NIGHT RATIO, MULTIPLE OR RECORD; use the percentile warm-night series instead. Applied by rule, not by list, so a city added tomorrow is covered without anyone remembering to check.",
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -12956,28 +12952,28 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
     "instruments_agree": true,
     "instruments_agree_note": "Whether the two instruments happen to give the same answer is a fact about this season, not a rule. A page must read each one rather than carrying a caveat across.",
     "banned_words": [],
-    "banned_words_reason": "NO BAN. This city is at the 43.7th percentile of its own record, below the 85th on both instruments, so by its own history this summer is unremarkable and may be described that way. Say it plainly rather than reaching for a softer word: a set in which every city is extreme invites the question of how the set was chosen.",
+    "banned_words_reason": "NO BAN. This city is at the 38th percentile of its own record, below the 85th on both instruments, so by its own history this summer is unremarkable and may be described that way. Say it plainly rather than reaching for a softer word: a set in which every city is extreme invites the question of how the set was chosen.",
     "why_here": "Repeated on every city because a page renders one city and cannot be asked to read the headline object. A constraint the renderer cannot reach is a constraint that does not exist."
    },
    "station_relocations": [],
@@ -12990,24 +12986,24 @@
    "featured": false,
    "days": {
     "rank": {
-     "value": 41,
+     "value": 45,
      "of_years": 71,
-     "percentile": 43.7,
+     "percentile": 38.0,
      "season_open": true,
      "season_not_started_note": null,
      "measured_on": "95",
      "ties_count_against": true,
      "tied_with": [
-      1957,
       1964,
       1966,
+      1978,
       1981,
+      1989,
+      1994,
       1998,
       2001,
-      2004,
       2006,
       2010,
-      2014,
       2017,
       2024
      ],
@@ -13019,19 +13015,19 @@
      "days_so_far": 2
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1956": 0,
-      "1957": 2,
+      "1957": 3,
       "1958": 1,
       "1959": 0,
       "1960": 0,
       "1961": 0,
-      "1962": 5,
+      "1962": 6,
       "1963": 4,
       "1964": 2,
-      "1965": 5,
+      "1965": 6,
       "1966": 2,
       "1967": 5,
       "1968": 3,
@@ -13043,8 +13039,8 @@
       "1974": 0,
       "1975": 3,
       "1976": 0,
-      "1977": 5,
-      "1978": 0,
+      "1977": 6,
+      "1978": 2,
       "1979": 0,
       "1980": 0,
       "1981": 2,
@@ -13053,15 +13049,15 @@
       "1984": 0,
       "1985": 3,
       "1986": 0,
-      "1987": 3,
-      "1988": 3,
-      "1989": 1,
+      "1987": 4,
+      "1988": 4,
+      "1989": 2,
       "1990": 3,
       "1991": 1,
       "1992": 0,
-      "1993": 3,
-      "1994": 1,
-      "1995": 4,
+      "1993": 4,
+      "1994": 2,
+      "1995": 5,
       "1996": 1,
       "1997": 1,
       "1998": 2,
@@ -13070,17 +13066,17 @@
       "2001": 2,
       "2002": 3,
       "2003": 6,
-      "2004": 2,
+      "2004": 4,
       "2005": 4,
       "2006": 2,
-      "2007": 5,
+      "2007": 6,
       "2008": 8,
-      "2009": 9,
+      "2009": 10,
       "2010": 2,
       "2011": 4,
-      "2012": 0,
+      "2012": 1,
       "2013": 3,
-      "2014": 2,
+      "2014": 3,
       "2015": 0,
       "2016": 3,
       "2017": 2,
@@ -13088,7 +13084,7 @@
       "2019": 6,
       "2020": 7,
       "2021": 4,
-      "2022": 1,
+      "2022": 3,
       "2023": 6,
       "2024": 2,
       "2025": 5
@@ -13104,12 +13100,12 @@
     "reported_season_key": 2026,
     "reported_season_key_note": "The key into every per-year series on this city, including series_to_same_date.values and warmest_day_to_cut_c. It is NOT always the current calendar year: a wrapping season is keyed by the year it began, and a city whose season has not opened reports its last complete one.",
     "days_current_season": {
-     "90": 2,
+     "90": 3,
      "95": 2,
      "99": 1
     },
     "days_2026": {
-     "90": 2,
+     "90": 3,
      "95": 2,
      "99": 1
     },
@@ -13135,7 +13131,7 @@
      "recent": "2011-2025",
      "early": "1961-1990"
     },
-    "mean_1961_1990_to_cut": 1.87,
+    "mean_1961_1990_to_cut": 2.13,
     "mean_1961_1990_full_year": 6.53,
     "mean_note": "to_cut is comparable to days_2026 and to the ranked series. full_year is what a reader hears in 'a summer'. A headline using one with a chart showing the other is the error this pair exists to prevent.",
     "multiple_available": true
@@ -13144,22 +13140,22 @@
    "season_status": "in progress",
    "reported_season_key": 2026,
    "days_current_season": {
-    "90": 2,
+    "90": 3,
     "95": 2,
     "99": 1
    },
    "counting_basis": {
     "window_label": "October to January",
-    "window_days": 60,
+    "window_days": 67,
     "cut_clips_the_window": true,
-    "cut_date": "2026-11-29",
+    "cut_date": "2026-12-06",
     "basis": "every year truncated at the same date, so a part-finished season is never set against complete ones",
     "note": "PRINT FROM cut_clips_the_window. When it is false the cut date is not part of the method and naming it asserts a truncation that did not run: the cut falls outside a wrapping season's window entirely and clips nothing. The like-with-like guarantee still holds, but because every season compared is complete rather than because each was trimmed to a common date."
    },
    "joined": {
     "date": "2026-08-30",
     "why": "The southern hemisphere was zero cities. Selected for the gap, months before the summer it will measure.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. The southern hemisphere was zero cities. Selected for the gap, months before the summer it will measure.",
@@ -13244,7 +13240,7 @@
     "1957": 41.8,
     "1958": 41.6,
     "1959": 39.4,
-    "1960": 39.5,
+    "1960": 40.1,
     "1961": 40.3,
     "1962": 46.4,
     "1963": 43.4,
@@ -13261,8 +13257,8 @@
     "1974": 39.0,
     "1975": 42.0,
     "1976": 39.9,
-    "1977": 43.1,
-    "1978": 40.0,
+    "1977": 44.8,
+    "1978": 42.1,
     "1979": 39.3,
     "1980": 39.0,
     "1981": 41.8,
@@ -13273,30 +13269,30 @@
     "1986": 40.2,
     "1987": 43.0,
     "1988": 44.2,
-    "1989": 40.5,
+    "1989": 40.6,
     "1990": 41.3,
     "1991": 41.7,
     "1992": 39.9,
     "1993": 43.3,
-    "1994": 41.0,
+    "1994": 42.5,
     "1995": 43.5,
     "1996": 41.0,
     "1997": 42.5,
     "1998": 41.0,
-    "1999": 38.8,
+    "1999": 39.2,
     "2000": 40.0,
     "2001": 40.7,
     "2002": 41.7,
     "2003": 44.6,
-    "2004": 41.5,
+    "2004": 42.1,
     "2005": 41.6,
     "2006": 42.0,
-    "2007": 42.7,
+    "2007": 42.8,
     "2008": 43.0,
     "2009": 46.5,
     "2010": 41.0,
     "2011": 41.0,
-    "2012": 38.7,
+    "2012": 42.5,
     "2013": 42.6,
     "2014": 44.5,
     "2015": 36.6,
@@ -13370,8 +13366,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 33,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 9,
@@ -13391,7 +13387,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1956": 12,
@@ -13491,11 +13487,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -13511,21 +13507,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -13573,7 +13569,7 @@
      "days_so_far": 0
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1956": 14,
@@ -13711,7 +13707,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero.",
@@ -13917,8 +13913,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 9,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 25,
@@ -13940,7 +13936,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "11-30",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 11,
@@ -14046,11 +14042,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -14066,21 +14062,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -14125,7 +14121,7 @@
      "days_so_far": 3
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "11-30",
      "measured_on": "95",
      "values": {
       "1950": 10,
@@ -14270,7 +14266,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero.",
@@ -14492,8 +14488,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 4,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 24,
@@ -14525,7 +14521,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1956": 0,
@@ -14625,11 +14621,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -14645,21 +14641,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -14699,7 +14695,7 @@
      "days_so_far": 8
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1956": 12,
@@ -14838,7 +14834,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero, and the only coastal station in the Argentine set.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero, and the only coastal station in the Argentine set.",
@@ -15043,9 +15039,9 @@
    "pctl_baseline_is_default": true,
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
-   "nights_2026": 17,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "nights_2026": 16,
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -15065,7 +15061,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1957": 2,
@@ -15165,11 +15161,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -15185,21 +15181,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -15237,7 +15233,7 @@
      "days_so_far": 18
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1957": 7,
@@ -15375,7 +15371,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero, and the northern-Patagonian end of the set.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero, and the northern-Patagonian end of the set.",
@@ -15583,13 +15579,13 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 2,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
-    "value": 8,
+    "value": 9,
     "of_years": 71,
-    "percentile": 90.1,
+    "percentile": 88.7,
     "season_open": true,
     "season_not_started_note": null,
     "ties_count_against": true,
@@ -15598,6 +15594,7 @@
      1997,
      2002,
      2012,
+     2016,
      2023,
      2024
     ],
@@ -15611,7 +15608,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1956": 0,
@@ -15668,22 +15665,22 @@
      "2007": 0,
      "2008": 0,
      "2009": 6,
-     "2010": 0,
+     "2010": 1,
      "2011": 0,
      "2012": 2,
-     "2013": 0,
+     "2013": 1,
      "2014": 0,
      "2015": 0,
-     "2016": 0,
+     "2016": 2,
      "2017": 0,
      "2018": 0,
      "2019": 0,
      "2020": 1,
-     "2021": 0,
+     "2021": 1,
      "2022": 0,
      "2023": 2,
      "2024": 2,
-     "2025": 0
+     "2025": 1
     },
     "expected_slots": 71,
     "due_slots": 71,
@@ -15707,16 +15704,16 @@
     ]
    },
    "nights_metric_gated": true,
-   "nights_baseline_per_year": 0.47,
+   "nights_baseline_per_year": 0.6,
    "nights_metric_gated_note": "The 20 C tropical-night count is a Mediterranean instrument. Where the 1991-2020 baseline is near zero, a ratio divides by almost nothing and a record is arithmetic rather than evidence. WHERE THIS IS TRUE THE PAGE MUST NOT QUOTE A NIGHT RATIO, MULTIPLE OR RECORD; use the percentile warm-night series instead. Applied by rule, not by list, so a city added tomorrow is covered without anyone remembering to check.",
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -15732,21 +15729,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -15755,7 +15752,7 @@
     "banned_words": [
      "ordinary"
     ],
-    "banned_words_reason": "This city is at the 90.1th percentile of its own record, at or above the 85th, so 'ordinary' is false of it. That is the error that turned a 91st-percentile Marseille into 'an ordinary summer'.",
+    "banned_words_reason": "This city is at the 88.7th percentile of its own record, at or above the 85th, so 'ordinary' is false of it. That is the error that turned a 91st-percentile Marseille into 'an ordinary summer'.",
     "why_here": "Repeated on every city because a page renders one city and cannot be asked to read the headline object. A constraint the renderer cannot reach is a constraint that does not exist."
    },
    "station_relocations": [],
@@ -15768,71 +15765,69 @@
    "featured": false,
    "days": {
     "rank": {
-     "value": 66,
+     "value": 61,
      "of_years": 71,
-     "percentile": 8.5,
+     "percentile": 15.5,
      "season_open": true,
      "season_not_started_note": null,
      "measured_on": "95",
      "ties_count_against": true,
      "tied_with": [
-      1964,
-      1981,
-      1984,
-      2001,
-      2024
+      1985,
+      1998,
+      1999
      ],
      "beaten_by_excluded_years": [],
      "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one, counted into rank and of_years. An incomplete year undercounts, so its count is a floor. Where this list is non-empty the city IS NOT AT A RECORD on this instrument, however the rank reads to a reader who only sees the usable years.",
      "requires_series": true,
      "requires_series_note": "Read this rank, never derive it. Same rule as the night rank and the same reason: a strict greater-than promotes ties and manufactures records.",
      "margin_days": null,
-     "days_so_far": 2
+     "days_so_far": 3
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1956": 0,
-      "1957": 5,
+      "1957": 7,
       "1958": 0,
       "1959": 0,
       "1960": 1,
-      "1961": 5,
-      "1962": 6,
+      "1961": 6,
+      "1962": 7,
       "1963": 10,
       "1964": 2,
-      "1965": 10,
-      "1966": 7,
-      "1967": 9,
+      "1965": 12,
+      "1966": 10,
+      "1967": 11,
       "1968": 5,
       "1969": 8,
-      "1970": 4,
+      "1970": 5,
       "1971": 0,
       "1972": 13,
-      "1973": 6,
-      "1974": 5,
+      "1973": 7,
+      "1974": 6,
       "1975": 6,
       "1976": 4,
-      "1977": 8,
+      "1977": 12,
       "1978": 6,
-      "1979": 6,
+      "1979": 8,
       "1980": 5,
       "1981": 2,
-      "1982": 7,
+      "1982": 8,
       "1983": 5,
       "1984": 2,
       "1985": 3,
-      "1986": 5,
+      "1986": 6,
       "1987": 7,
       "1988": 8,
       "1989": 6,
       "1990": 4,
       "1991": 5,
       "1992": 4,
-      "1993": 3,
-      "1994": 3,
-      "1995": 8,
+      "1993": 5,
+      "1994": 5,
+      "1995": 9,
       "1996": 8,
       "1997": 10,
       "1998": 3,
@@ -15841,26 +15836,26 @@
       "2001": 2,
       "2002": 14,
       "2003": 12,
-      "2004": 11,
-      "2005": 17,
-      "2006": 13,
+      "2004": 14,
+      "2005": 18,
+      "2006": 15,
       "2007": 8,
       "2008": 12,
-      "2009": 25,
-      "2010": 5,
+      "2009": 28,
+      "2010": 7,
       "2011": 11,
       "2012": 15,
-      "2013": 11,
-      "2014": 10,
+      "2013": 14,
+      "2014": 11,
       "2015": 11,
       "2016": 5,
       "2017": 11,
       "2018": 8,
-      "2019": 12,
-      "2020": 14,
+      "2019": 14,
+      "2020": 15,
       "2021": 7,
-      "2022": 16,
-      "2023": 21,
+      "2022": 17,
+      "2023": 25,
       "2024": 2,
       "2025": 8
      },
@@ -15875,13 +15870,13 @@
     "reported_season_key": 2026,
     "reported_season_key_note": "The key into every per-year series on this city, including series_to_same_date.values and warmest_day_to_cut_c. It is NOT always the current calendar year: a wrapping season is keyed by the year it began, and a city whose season has not opened reports its last complete one.",
     "days_current_season": {
-     "90": 6,
-     "95": 2,
+     "90": 7,
+     "95": 3,
      "99": 0
     },
     "days_2026": {
-     "90": 6,
-     "95": 2,
+     "90": 7,
+     "95": 3,
      "99": 0
     },
     "days_2026_deprecated": "Use days_current_season. This name says 2026 and holds the reported season, which for a wrapping season is the one that BEGAN in reported_season_key. Kept only so existing consumers do not break.",
@@ -15906,7 +15901,7 @@
      "recent": "2011-2025",
      "early": "1961-1990"
     },
-    "mean_1961_1990_to_cut": 5.8,
+    "mean_1961_1990_to_cut": 6.47,
     "mean_1961_1990_full_year": 11.33,
     "mean_note": "to_cut is comparable to days_2026 and to the ranked series. full_year is what a reader hears in 'a summer'. A headline using one with a chart showing the other is the error this pair exists to prevent.",
     "multiple_available": true
@@ -15915,22 +15910,22 @@
    "season_status": "in progress",
    "reported_season_key": 2026,
    "days_current_season": {
-    "90": 6,
-    "95": 2,
+    "90": 7,
+    "95": 3,
     "99": 0
    },
    "counting_basis": {
     "window_label": "October to January",
-    "window_days": 60,
+    "window_days": 67,
     "cut_clips_the_window": true,
-    "cut_date": "2026-11-29",
+    "cut_date": "2026-12-06",
     "basis": "every year truncated at the same date, so a part-finished season is never set against complete ones",
     "note": "PRINT FROM cut_clips_the_window. When it is false the cut date is not part of the method and naming it asserts a truncation that did not run: the cut falls outside a wrapping season's window entirely and clips nothing. The like-with-like guarantee still holds, but because every season compared is complete rather than because each was trimmed to a common date."
    },
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero.",
@@ -16014,14 +16009,14 @@
     "1956": 32.3,
     "1957": 36.8,
     "1958": null,
-    "1959": null,
+    "1959": 30.6,
     "1960": 33.2,
-    "1961": 35.6,
+    "1961": 36.4,
     "1962": 37.3,
     "1963": 38.7,
     "1964": 33.5,
     "1965": 37.3,
-    "1966": 35.0,
+    "1966": 37.6,
     "1967": 35.8,
     "1968": 36.6,
     "1969": 36.5,
@@ -16032,7 +16027,7 @@
     "1974": 35.7,
     "1975": 38.1,
     "1976": 35.9,
-    "1977": 36.6,
+    "1977": 38.1,
     "1978": 36.2,
     "1979": 35.6,
     "1980": 35.4,
@@ -16081,7 +16076,7 @@
     "2023": 39.5,
     "2024": 37.5,
     "2025": 36.4,
-    "2026": 34.0
+    "2026": 34.5
    },
    "warmest_note": "warmest_day_c is over whole years and carries the full-year completeness bar. warmest_day_to_cut_c is cut to this city's own date and is the one comparable to days_2026 and to the ranked series. They are different facts and must not share an axis.",
    "record_scope": {
@@ -16297,11 +16292,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -16317,21 +16312,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -16524,7 +16519,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "North Africa was zero cities.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. North Africa was zero cities.",
@@ -16749,83 +16744,23 @@
    "pctl_baseline_is_default": true,
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
-   "nights_2026": 0,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "nights_2026": 1,
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
-    "value": 69,
+    "value": 6,
     "of_years": 69,
-    "percentile": 1.4,
+    "percentile": 92.8,
     "season_open": true,
     "season_not_started_note": null,
     "ties_count_against": true,
     "tied_with": [
-     1956,
-     1957,
-     1958,
-     1959,
      1960,
-     1961,
-     1962,
-     1963,
-     1964,
-     1965,
-     1966,
-     1967,
-     1968,
-     1969,
-     1970,
-     1971,
-     1972,
-     1974,
-     1975,
-     1976,
-     1977,
-     1978,
-     1979,
-     1980,
-     1981,
-     1982,
-     1984,
-     1985,
-     1986,
-     1987,
+     1983,
      1988,
-     1989,
-     1990,
-     1991,
-     1992,
-     1993,
-     1994,
-     1995,
-     1996,
-     1997,
-     1998,
-     2000,
-     2001,
-     2002,
-     2003,
-     2004,
-     2005,
-     2006,
-     2007,
-     2008,
-     2010,
-     2011,
-     2013,
-     2014,
-     2015,
-     2016,
-     2017,
-     2018,
-     2019,
-     2020,
-     2021,
-     2022,
-     2023,
-     2024,
-     2025
+     1999,
+     2012
     ],
     "beaten_by_excluded_years": [],
     "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one. An incomplete year undercounts, so its count is a floor and it provably was not beaten. They are counted into rank and of_years. A residual limit stands and is not fixed by this: an excluded year counting BELOW this one could still have exceeded it in the days it missed, which is unknowable, so this fires only where the evidence is provable.",
@@ -16837,14 +16772,14 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1956": 0,
      "1957": 0,
      "1958": 0,
      "1959": 0,
-     "1960": 0,
+     "1960": 1,
      "1961": 0,
      "1962": 0,
      "1963": 0,
@@ -16871,7 +16806,7 @@
      "1985": 0,
      "1986": 0,
      "1987": 0,
-     "1988": 0,
+     "1988": 1,
      "1989": 0,
      "1990": 0,
      "1991": 0,
@@ -16938,11 +16873,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -16958,28 +16893,30 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
     "instruments_agree": true,
     "instruments_agree_note": "Whether the two instruments happen to give the same answer is a fact about this season, not a rule. A page must read each one rather than carrying a caveat across.",
-    "banned_words": [],
-    "banned_words_reason": "NO BAN. This city is at the 84.1th percentile of its own record, below the 85th on both instruments, so by its own history this summer is unremarkable and may be described that way. Say it plainly rather than reaching for a softer word: a set in which every city is extreme invites the question of how the set was chosen.",
+    "banned_words": [
+     "ordinary"
+    ],
+    "banned_words_reason": "This city is at the 92.8th percentile of its own record, at or above the 85th, so 'ordinary' is false of it. That is the error that turned a 91st-percentile Marseille into 'an ordinary summer'.",
     "why_here": "Repeated on every city because a page renders one city and cannot be asked to read the headline object. A constraint the renderer cannot reach is a constraint that does not exist."
    },
    "station_relocations": [],
@@ -16992,9 +16929,9 @@
    "featured": false,
    "days": {
     "rank": {
-     "value": 12,
+     "value": 14,
      "of_years": 69,
-     "percentile": 84.1,
+     "percentile": 81.2,
      "season_open": true,
      "season_not_started_note": null,
      "measured_on": "95",
@@ -17003,7 +16940,9 @@
       1956,
       1979,
       1984,
+      1988,
       1998,
+      2000,
       2001
      ],
      "beaten_by_excluded_years": [],
@@ -17014,7 +16953,7 @@
      "days_so_far": 1
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1956": 1,
@@ -17048,7 +16987,7 @@
       "1985": 0,
       "1986": 0,
       "1987": 0,
-      "1988": 0,
+      "1988": 1,
       "1989": 0,
       "1990": 0,
       "1991": 0,
@@ -17060,7 +16999,7 @@
       "1997": 0,
       "1998": 1,
       "1999": 0,
-      "2000": 0,
+      "2000": 1,
       "2001": 1,
       "2002": 0,
       "2003": 0,
@@ -17068,7 +17007,7 @@
       "2005": 0,
       "2006": 0,
       "2007": 0,
-      "2008": 2,
+      "2008": 3,
       "2010": 0,
       "2011": 0,
       "2012": 0,
@@ -17079,7 +17018,7 @@
       "2017": 0,
       "2018": 0,
       "2019": 0,
-      "2020": 3,
+      "2020": 4,
       "2021": 0,
       "2022": 2,
       "2023": 2,
@@ -17097,12 +17036,12 @@
     "reported_season_key": 2026,
     "reported_season_key_note": "The key into every per-year series on this city, including series_to_same_date.values and warmest_day_to_cut_c. It is NOT always the current calendar year: a wrapping season is keyed by the year it began, and a city whose season has not opened reports its last complete one.",
     "days_current_season": {
-     "90": 1,
+     "90": 2,
      "95": 1,
      "99": 0
     },
     "days_2026": {
-     "90": 1,
+     "90": 2,
      "95": 1,
      "99": 0
     },
@@ -17128,7 +17067,7 @@
      "recent": "2011-2025",
      "early": "1961-1990"
     },
-    "mean_1961_1990_to_cut": 0.14,
+    "mean_1961_1990_to_cut": 0.17,
     "mean_1961_1990_full_year": 4.6,
     "mean_note": "to_cut is comparable to days_2026 and to the ranked series. full_year is what a reader hears in 'a summer'. A headline using one with a chart showing the other is the error this pair exists to prevent.",
     "multiple_available": true
@@ -17137,22 +17076,22 @@
    "season_status": "in progress",
    "reported_season_key": 2026,
    "days_current_season": {
-    "90": 1,
+    "90": 2,
     "95": 1,
     "99": 0
    },
    "counting_basis": {
     "window_label": "November to February",
-    "window_days": 29,
+    "window_days": 36,
     "cut_clips_the_window": true,
-    "cut_date": "2026-11-29",
+    "cut_date": "2026-12-06",
     "basis": "every year truncated at the same date, so a part-finished season is never set against complete ones",
     "note": "PRINT FROM cut_clips_the_window. When it is false the cut date is not part of the method and naming it asserts a truncation that did not run: the cut falls outside a wrapping season's window entirely and clips nothing. The like-with-like guarantee still holds, but because every season compared is complete rather than because each was trimmed to a common date."
    },
    "joined": {
     "date": "2026-08-30",
     "why": "As the other Argentine stations.",
-    "days_in_set": 92,
+    "days_in_set": 99,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As the other Argentine stations.",
@@ -17235,37 +17174,37 @@
     "1957": 34.4,
     "1958": 34.6,
     "1959": 33.0,
-    "1960": 34.4,
-    "1961": 31.6,
+    "1960": 36.0,
+    "1961": 34.6,
     "1962": 34.6,
-    "1963": 32.5,
+    "1963": 34.3,
     "1964": 33.4,
     "1965": 34.0,
     "1966": 33.0,
     "1967": 34.8,
     "1968": 33.2,
-    "1969": 30.5,
-    "1970": 30.2,
+    "1969": 31.6,
+    "1970": 32.1,
     "1971": 35.4,
     "1972": 32.0,
-    "1974": 31.7,
+    "1974": 33.7,
     "1975": 31.5,
     "1976": 34.0,
     "1977": 31.0,
     "1978": 33.0,
     "1979": 38.3,
-    "1980": 33.3,
+    "1980": 36.0,
     "1981": 34.5,
-    "1982": 31.8,
+    "1982": 34.5,
     "1983": 38.1,
     "1984": 36.2,
-    "1985": 33.2,
+    "1985": 33.8,
     "1986": 33.0,
     "1987": 35.2,
-    "1988": 34.0,
+    "1988": 36.5,
     "1989": 33.5,
     "1990": 35.4,
-    "1991": 30.4,
+    "1991": 32.3,
     "1992": 32.4,
     "1993": 34.0,
     "1994": 35.0,
@@ -17273,23 +17212,23 @@
     "1996": 37.5,
     "1997": 29.5,
     "1998": 36.2,
-    "1999": 32.5,
-    "2000": 31.5,
+    "1999": 33.0,
+    "2000": 37.5,
     "2001": 37.3,
-    "2002": 32.4,
+    "2002": 34.2,
     "2003": 34.0,
-    "2004": 34.4,
+    "2004": 34.8,
     "2005": 34.0,
     "2006": 35.0,
     "2007": 32.5,
     "2008": 37.0,
-    "2010": 28.2,
+    "2010": 31.0,
     "2011": 35.5,
     "2012": 36.0,
     "2013": 30.6,
-    "2014": 31.0,
+    "2014": 33.8,
     "2015": 35.0,
-    "2016": 32.2,
+    "2016": 34.2,
     "2017": 34.6,
     "2018": 33.0,
     "2019": 35.7,
@@ -17359,8 +17298,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 22,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -17380,7 +17319,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 0,
@@ -17485,11 +17424,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -17505,21 +17444,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -17557,7 +17496,7 @@
      "days_so_far": 38
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 1,
@@ -18165,8 +18104,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 52,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 4,
@@ -18188,7 +18127,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 21,
@@ -18293,11 +18232,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -18313,21 +18252,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -18365,7 +18304,7 @@
      "days_so_far": 50
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 7,
@@ -18735,8 +18674,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 82,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -18756,7 +18695,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 16,
@@ -18861,11 +18800,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -18881,21 +18820,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -18933,7 +18872,7 @@
      "days_so_far": 55
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 4,
@@ -19303,8 +19242,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 61,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -19324,7 +19263,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 14,
@@ -19429,11 +19368,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -19449,21 +19388,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -19501,7 +19440,7 @@
      "days_so_far": 32
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 4,
@@ -19871,8 +19810,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 46,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -19892,7 +19831,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1975": 0,
@@ -19972,11 +19911,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -19992,21 +19931,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -20044,7 +19983,7 @@
      "days_so_far": 28
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1975": 0,
@@ -20336,8 +20275,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 23,
-   "counted_to": "2026-11-30",
-   "last_observation": "2026-11-30",
+   "counted_to": "2026-12-07",
+   "last_observation": "2026-12-07",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 3,
@@ -20359,7 +20298,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-30",
+    "cut_at": "12-07",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1855": 1,
@@ -20559,11 +20498,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -20579,21 +20518,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -20631,7 +20570,7 @@
      "days_so_far": 32
     },
     "series_to_same_date": {
-     "cut_at": "11-30",
+     "cut_at": "12-07",
      "measured_on": "95",
      "values": {
       "1855": 7,
@@ -21805,8 +21744,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 19,
@@ -21836,7 +21775,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1948": 1,
@@ -21943,11 +21882,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -21963,21 +21902,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -22025,7 +21964,7 @@
      "days_so_far": 12
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1948": 6,
@@ -22401,8 +22340,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 1,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 13,
@@ -22432,7 +22371,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1936": 0,
@@ -22551,11 +22490,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -22571,21 +22510,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -22626,7 +22565,7 @@
      "days_so_far": 11
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1936": 2,
@@ -23038,8 +22977,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 17,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -23059,7 +22998,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1936": 0,
@@ -23182,11 +23121,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -23202,21 +23141,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -23261,7 +23200,7 @@
      "days_so_far": 33
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1936": 0,
@@ -23661,8 +23600,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 8,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -23682,7 +23621,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1955": 0,
@@ -23784,11 +23723,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -23804,21 +23743,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -23863,7 +23802,7 @@
      "days_so_far": 34
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1955": 1,
@@ -24218,8 +24157,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -24241,7 +24180,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1958": 0,
@@ -24340,11 +24279,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -24360,21 +24299,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -24425,7 +24364,7 @@
      "days_so_far": 23
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1958": 0,
@@ -24771,8 +24710,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -24792,7 +24731,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1951": 0,
@@ -24896,11 +24835,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -24916,21 +24855,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -24970,7 +24909,7 @@
      "days_so_far": 11
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1951": 0,
@@ -25337,8 +25276,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 0,
-   "counted_to": "2026-11-30",
-   "last_observation": "2026-11-30",
+   "counted_to": "2026-12-07",
+   "last_observation": "2026-12-07",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 76,
@@ -25428,7 +25367,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-30",
+    "cut_at": "12-07",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1951": 0,
@@ -25532,11 +25471,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -25552,21 +25491,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -25609,7 +25548,7 @@
      "days_so_far": 6
     },
     "series_to_same_date": {
-     "cut_at": "11-30",
+     "cut_at": "12-07",
      "measured_on": "95",
      "values": {
       "1951": 0,
@@ -25976,8 +25915,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 7,
-   "counted_to": "2026-10-31",
-   "last_observation": "2026-10-31",
+   "counted_to": "2026-11-30",
+   "last_observation": "2026-11-30",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -25997,7 +25936,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "10-31",
+    "cut_at": "11-30",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1971": 0,
@@ -26081,11 +26020,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -26101,21 +26040,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -26157,7 +26096,7 @@
      "days_so_far": 18
     },
     "series_to_same_date": {
-     "cut_at": "10-31",
+     "cut_at": "11-30",
      "measured_on": "95",
      "values": {
       "1971": 9,
@@ -26343,7 +26282,8 @@
     "2022": 37.3,
     "2023": 36.8,
     "2024": 34.3,
-    "2025": 36.4
+    "2025": 36.4,
+    "2026": 39.6
    },
    "warmest_day_to_cut_c": {
     "1971": 34.6,
@@ -26461,8 +26401,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 0,
-   "counted_to": "2026-11-30",
-   "last_observation": "2026-11-30",
+   "counted_to": "2026-12-07",
+   "last_observation": "2026-12-07",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 56,
@@ -26523,7 +26463,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-30",
+    "cut_at": "12-07",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1971": 0,
@@ -26607,11 +26547,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -26627,21 +26567,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -26681,7 +26621,7 @@
      "days_so_far": 5
     },
     "series_to_same_date": {
-     "cut_at": "11-30",
+     "cut_at": "12-07",
      "measured_on": "95",
      "values": {
       "1971": 2,
@@ -26986,8 +26926,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 9,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -27009,7 +26949,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1882": 0,
@@ -27184,11 +27124,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -27204,21 +27144,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -27256,7 +27196,7 @@
      "days_so_far": 38
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1882": 2,
@@ -27830,8 +27770,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 31,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -27851,7 +27791,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 1,
@@ -27956,11 +27896,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -27976,21 +27916,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -28028,7 +27968,7 @@
      "days_so_far": 46
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 1,
@@ -28398,8 +28338,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 46,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -28419,7 +28359,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 6,
@@ -28524,11 +28464,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -28544,21 +28484,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -28596,7 +28536,7 @@
      "days_so_far": 38
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 5,
@@ -28966,8 +28906,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 13,
-   "counted_to": "2026-11-28",
-   "last_observation": "2026-11-28",
+   "counted_to": "2026-12-05",
+   "last_observation": "2026-12-05",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -28987,7 +28927,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-28",
+    "cut_at": "12-05",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 1,
@@ -29092,11 +29032,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -29112,21 +29052,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -29164,7 +29104,7 @@
      "days_so_far": 44
     },
     "series_to_same_date": {
-     "cut_at": "11-28",
+     "cut_at": "12-05",
      "measured_on": "95",
      "values": {
       "1950": 5,
@@ -29534,8 +29474,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 2,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 4,
@@ -29558,7 +29498,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1936": 0,
@@ -29682,11 +29622,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -29702,21 +29642,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -29776,7 +29716,7 @@
      "days_so_far": 12
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1936": 1,
@@ -30179,8 +30119,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 17,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -30200,7 +30140,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1958": 0,
@@ -30297,11 +30237,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -30317,21 +30257,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -30369,7 +30309,7 @@
      "days_so_far": 35
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1958": 1,
@@ -30715,8 +30655,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 7,
@@ -30738,7 +30678,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1954": 0,
@@ -30839,11 +30779,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -30859,21 +30799,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -30911,7 +30851,7 @@
      "days_so_far": 37
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1954": 0,
@@ -31269,8 +31209,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 12,
@@ -31296,7 +31236,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1864": 0,
@@ -31478,11 +31418,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -31498,21 +31438,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -31550,7 +31490,7 @@
      "days_so_far": 15
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1864": 0,
@@ -32112,8 +32052,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 4,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 6,
@@ -32136,7 +32076,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1934": 0,
@@ -32248,11 +32188,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -32268,21 +32208,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -32320,7 +32260,7 @@
      "days_so_far": 16
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1934": 3,
@@ -32693,8 +32633,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 12,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -32714,7 +32654,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1866": 0,
@@ -32901,11 +32841,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -32921,21 +32861,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -32973,7 +32913,7 @@
      "days_so_far": 47
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1866": 0,
@@ -33531,8 +33471,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 52,
-   "counted_to": "2026-11-29",
-   "last_observation": "2026-11-29",
+   "counted_to": "2026-12-06",
+   "last_observation": "2026-12-06",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -33552,7 +33492,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "11-29",
+    "cut_at": "12-06",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1865": 4,
@@ -33744,11 +33684,11 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 29 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
-     "reason": "24 cities at a record against 20 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 14). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
+     "reason": "24 cities at a record against 19 in 2003, the worst prior year. It exceeds that on the full set, BUT NOT WITH THE FORECAST-SELECTED CITIES REMOVED (19 against 13). Those six were chosen because 2026 is forecast hot there, so the claim would be true by construction. Unavailable, and not because the arithmetic fails."
     },
     "selection_robustness": {
      "test": "The claim must hold with the forecast-selected cities REMOVED, because those cities were chosen for 2026's heat and would otherwise prove the claim by construction.",
@@ -33764,21 +33704,21 @@
      "nights": {
       "full": [
        17,
-       29
+       28
       ],
       "without_selected": [
        13,
-       24
+       23
       ]
      },
      "days": {
       "full": [
        24,
-       20
+       19
       ],
       "without_selected": [
        19,
-       14
+       13
       ]
      }
     },
@@ -33816,7 +33756,7 @@
      "days_so_far": 55
     },
     "series_to_same_date": {
-     "cut_at": "11-29",
+     "cut_at": "12-06",
      "measured_on": "95",
      "values": {
       "1865": 7,
@@ -34401,59 +34341,59 @@
  },
  "sources_note": "Every published figure comes from a national met service that permits commercial reuse. ECA&D is not read anywhere in this pipeline.",
  "coverage": {
-  "latest_cut": "2026-11-30",
+  "latest_cut": "2026-12-07",
   "cities_at_latest_cut": 5,
   "cities_short_of_it": 49,
   "short_cities": {
    "Aberdeen": "2026-11-15",
    "Algiers": "2026-08-31",
    "Alicante": "2026-11-06",
-   "Amsterdam": "2026-11-28",
+   "Amsterdam": "2026-12-05",
    "Barcelona": "2026-11-06",
-   "Basel": "2026-11-29",
-   "Berlin": "2026-11-29",
+   "Basel": "2026-12-06",
+   "Berlin": "2026-12-06",
    "Bilbao": "2026-11-06",
-   "Bordeaux": "2026-11-28",
-   "Budapest": "2026-11-23",
-   "Cologne": "2026-11-29",
-   "Dresden": "2026-11-29",
-   "Frankfurt": "2026-11-29",
-   "Geneva": "2026-11-29",
-   "Hamburg": "2026-11-29",
-   "Hanover": "2026-11-29",
-   "Laboulaye": "2026-11-29",
+   "Bordeaux": "2026-12-05",
+   "Budapest": "2026-12-01",
+   "Cologne": "2026-12-06",
+   "Dresden": "2026-12-06",
+   "Frankfurt": "2026-12-06",
+   "Geneva": "2026-12-06",
+   "Hamburg": "2026-12-06",
+   "Hanover": "2026-12-06",
+   "Laboulaye": "2026-11-30",
    "Larnaca": "2026-08-31",
-   "Leipzig": "2026-11-29",
+   "Leipzig": "2026-12-06",
    "London": "2026-11-15",
-   "Lugano": "2026-11-29",
-   "Lyon": "2026-11-28",
+   "Lugano": "2026-12-06",
+   "Lyon": "2026-12-05",
    "Madrid": "2026-11-06",
    "Malaga": "2026-11-06",
-   "Mar del Plata": "2026-11-29",
-   "Marseille": "2026-11-28",
-   "Montpellier": "2026-11-28",
-   "Munich": "2026-11-29",
+   "Mar del Plata": "2026-12-06",
+   "Marseille": "2026-12-05",
+   "Montpellier": "2026-12-05",
+   "Munich": "2026-12-06",
    "Murcia": "2026-11-06",
-   "Neuquen": "2026-11-29",
-   "Nice": "2026-11-28",
+   "Neuquen": "2026-12-06",
+   "Nice": "2026-12-05",
    "Palma": "2026-11-06",
-   "Parana": "2026-11-29",
-   "Paris": "2026-11-28",
-   "Prague": "2026-10-31",
+   "Parana": "2026-12-06",
+   "Paris": "2026-12-05",
+   "Prague": "2026-11-30",
    "Rome": "2026-08-31",
-   "Salta": "2026-11-29",
-   "Santiago del Estero": "2026-11-29",
+   "Salta": "2026-12-06",
+   "Santiago del Estero": "2026-12-06",
    "Seville": "2026-11-06",
-   "Strasbourg": "2026-11-28",
-   "Stuttgart": "2026-11-29",
+   "Strasbourg": "2026-12-05",
+   "Stuttgart": "2026-12-06",
    "Tallinn": "2026-07-31",
-   "Toulouse": "2026-11-28",
-   "Trelew": "2026-11-29",
+   "Toulouse": "2026-12-05",
+   "Trelew": "2026-12-06",
    "Valencia": "2026-11-06",
    "Vilnius": "2026-08-31",
    "Zagreb": "2026-08-31",
    "Zaragoza": "2026-11-06",
-   "Zurich": "2026-11-29"
+   "Zurich": "2026-12-06"
   },
   "coverage_complete": false,
   "counts_are_floors": true,
