@@ -197,7 +197,9 @@ def fetch_all() -> dict:
             # filled (2026-10-20); absent on payloads from before then.
             "three_cat_basis": r.payload.get("three_cat_basis"),
             "used_fallback": r.used_fallback,
-            "fallback_note": _fallback_note(r),
+            # The fetcher's own note when IRI's new site was unreachable and
+            # it fell back to the old page's older issue (2026-12-07).
+            "fallback_note": r.payload.get("fallback_note") or _fallback_note(r),
             "fetched_at": r.fetched_at,
         })
 

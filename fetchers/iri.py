@@ -322,8 +322,12 @@ def _three_cat_new_page(page_text: str, labels: list) -> tuple[dict, dict]:
 def fetch() -> FetchResult:
     try:
         soup = page_text = None
+        fallback_note = None
         try:
-            r = http_get(URL, timeout=30)
+            # More patience than the default: on 2026-12-07 the runner could
+            # not reach this page at 08:06 UTC, fell back to the old site and
+            # published IRI's 19 Oct issue a week after the 1 Nov one.
+            r = http_get(URL, timeout=60, retries=5)
             soup = BeautifulSoup(r.text, "lxml")
             page_text = soup.get_text(" ", strip=True)
             m = _ISSUED_RE.search(page_text)
@@ -334,6 +338,8 @@ def fetch() -> FetchResult:
             month_name, year_str = m.group(1), m.group(2)
             issued = date(int(year_str), _MONTH_NAMES[month_name], 1).isoformat()
         else:
+            fallback_note = ("IRI's forecast site (forecast.ccsr.columbia.edu) was "
+                             "unreachable; this is the older issue from the old page")
             r = http_get(OLD_URL, timeout=30)
             soup = BeautifulSoup(r.text, "lxml")
             page_text = soup.get_text(" ", strip=True)
@@ -355,7 +361,7 @@ def fetch() -> FetchResult:
                 return FetchResult(
                     source="iri", ok=True, issued=issued,
                     fetched_at=now_iso(),
-                    payload={"three_cat": table_cats,
+                    payload={"three_cat": table_cats, "fallback_note": fallback_note,
                              "qualitative_summary":
                                  _extract_qualitative_summary(page_text)},
                 )
@@ -408,6 +414,7 @@ def fetch() -> FetchResult:
             payload={
                 "three_cat": three_cat,
                 "three_cat_basis": basis,
+                "fallback_note": fallback_note,
                 "qualitative_summary": qualitative,
             },
         )
