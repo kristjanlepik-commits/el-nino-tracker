@@ -4,102 +4,44 @@
     "area proportional to multiple; see reply_fire_to_design.md",
     "sections 2 and 3 for the centroid basis and the gate."
   ],
-  "window": "12-01..12-07",
+  "window": "12-02..12-08",
   "degraded": null,
   "complete": true,
   "markers": [
     {
       "region": "Indonesia",
-      "lat": -8.02,
-      "lon": 138.84,
-      "multiple": 3.5,
-      "count": 2814,
+      "lat": -8.03,
+      "lon": 138.9,
+      "multiple": 3.1,
+      "count": 2641,
       "rank": "2 of 15",
       "attribution": null,
       "anomalous": true,
       "qualifies_on": [
-        "z",
         "multiple"
       ],
       "strength": {
-        "verdict": "corroborated",
+        "verdict": "multiple_only",
         "signals": [
-          "z",
           "multiple"
         ],
-        "z": 2.54,
-        "multiple": 3.5,
+        "z": 1.8,
+        "multiple": 3.1,
         "rank_in_record": 2
       },
       "pinned": false,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 2.54,
+      "z": 1.8,
       "centroid_basis": "largest_cluster",
       "href": "fires/indonesia/"
     },
     {
-      "region": "United Republic of Tanzania",
-      "lat": -8.24,
-      "lon": 37.11,
-      "multiple": 2.2,
-      "count": 3587,
-      "rank": "2 of 15",
-      "attribution": null,
-      "anomalous": true,
-      "qualifies_on": [
-        "multiple"
-      ],
-      "strength": {
-        "verdict": "multiple_only",
-        "signals": [
-          "multiple"
-        ],
-        "z": 1.31,
-        "multiple": 2.2,
-        "rank_in_record": 2
-      },
-      "pinned": false,
-      "volume_context": false,
-      "multiple_unstable": false,
-      "z": 1.31,
-      "centroid_basis": "weighted",
-      "href": "fires/united-republic-of-tanzania/"
-    },
-    {
-      "region": "Papua New Guinea",
-      "lat": -8.45,
-      "lon": 142.54,
-      "multiple": 2.0,
-      "count": 1342,
-      "rank": "3 of 15",
-      "attribution": null,
-      "anomalous": true,
-      "qualifies_on": [
-        "multiple"
-      ],
-      "strength": {
-        "verdict": "multiple_only",
-        "signals": [
-          "multiple"
-        ],
-        "z": 0.74,
-        "multiple": 2.0,
-        "rank_in_record": 3
-      },
-      "pinned": false,
-      "volume_context": false,
-      "multiple_unstable": false,
-      "z": 0.74,
-      "centroid_basis": "largest_cluster",
-      "href": "fires/papua-new-guinea/"
-    },
-    {
       "region": "Canada",
-      "lat": 53.2,
-      "lon": -108.98,
-      "multiple": 1.5,
-      "count": 1056,
+      "lat": 53.1,
+      "lon": -108.72,
+      "multiple": 1.7,
+      "count": 1180,
       "rank": "3 of 15",
       "attribution": "non_enso",
       "anomalous": false,
@@ -107,71 +49,23 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": 1.02,
-        "multiple": 1.5,
+        "z": 1.36,
+        "multiple": 1.7,
         "rank_in_record": 3
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 1.02,
+      "z": 1.36,
       "centroid_basis": "weighted",
       "href": "fires/canada/"
     },
     {
-      "region": "Brazil",
-      "lat": -4.14,
-      "lon": -48.77,
-      "multiple": 1.2,
-      "count": 25008,
-      "rank": "4 of 15",
-      "attribution": null,
-      "anomalous": false,
-      "qualifies_on": [],
-      "strength": {
-        "verdict": "none",
-        "signals": [],
-        "z": 0.33,
-        "multiple": 1.2,
-        "rank_in_record": 4
-      },
-      "pinned": false,
-      "volume_context": true,
-      "multiple_unstable": false,
-      "z": 0.33,
-      "centroid_basis": "weighted",
-      "href": "fires/brazil/"
-    },
-    {
-      "region": "Spain",
-      "lat": 40.86,
-      "lon": -4.3,
-      "multiple": 1.2,
-      "count": 134,
-      "rank": "4 of 15",
-      "attribution": "non_enso",
-      "anomalous": false,
-      "qualifies_on": [],
-      "strength": {
-        "verdict": "none",
-        "signals": [],
-        "z": 0.19,
-        "multiple": 1.2,
-        "rank_in_record": 4
-      },
-      "pinned": true,
-      "volume_context": false,
-      "multiple_unstable": true,
-      "z": 0.19,
-      "centroid_basis": "weighted",
-      "href": "fires/spain/"
-    },
-    {
       "region": "United States of America",
-      "lat": 37.2,
-      "lon": -102.9,
+      "lat": 37.53,
+      "lon": -103.35,
       "multiple": 1.2,
-      "count": 5776,
+      "count": 5788,
       "rank": "6 of 15",
       "attribution": "non_enso",
       "anomalous": false,
@@ -179,23 +73,23 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": 0.4,
+        "z": 0.43,
         "multiple": 1.2,
         "rank_in_record": 6
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 0.4,
+      "z": 0.43,
       "centroid_basis": "weighted",
       "href": "fires/united-states-of-america/"
     },
     {
       "region": "Australia",
-      "lat": -19.67,
-      "lon": 134.32,
-      "multiple": 1.0,
-      "count": 33204,
+      "lat": -19.89,
+      "lon": 134.42,
+      "multiple": 1.1,
+      "count": 36994,
       "rank": "5 of 15",
       "attribution": "enso",
       "anomalous": false,
@@ -203,23 +97,71 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": 0.05,
-        "multiple": 1.0,
+        "z": 0.18,
+        "multiple": 1.1,
         "rank_in_record": 5
       },
       "pinned": false,
       "volume_context": true,
       "multiple_unstable": false,
-      "z": 0.05,
+      "z": 0.18,
       "centroid_basis": "weighted",
       "href": "fires/australia/"
     },
     {
+      "region": "Brazil",
+      "lat": -4.36,
+      "lon": -48.45,
+      "multiple": 1.1,
+      "count": 22287,
+      "rank": "5 of 15",
+      "attribution": null,
+      "anomalous": false,
+      "qualifies_on": [],
+      "strength": {
+        "verdict": "none",
+        "signals": [],
+        "z": 0.24,
+        "multiple": 1.1,
+        "rank_in_record": 5
+      },
+      "pinned": false,
+      "volume_context": true,
+      "multiple_unstable": false,
+      "z": 0.24,
+      "centroid_basis": "weighted",
+      "href": "fires/brazil/"
+    },
+    {
+      "region": "Spain",
+      "lat": 41.29,
+      "lon": -4.66,
+      "multiple": 1.1,
+      "count": 129,
+      "rank": "4 of 15",
+      "attribution": "non_enso",
+      "anomalous": false,
+      "qualifies_on": [],
+      "strength": {
+        "verdict": "none",
+        "signals": [],
+        "z": 0.11,
+        "multiple": 1.1,
+        "rank_in_record": 4
+      },
+      "pinned": true,
+      "volume_context": false,
+      "multiple_unstable": true,
+      "z": 0.11,
+      "centroid_basis": "weighted",
+      "href": "fires/spain/"
+    },
+    {
       "region": "France",
-      "lat": 43.83,
-      "lon": 4.42,
+      "lat": 43.81,
+      "lon": 4.26,
       "multiple": 0.7,
-      "count": 83,
+      "count": 90,
       "rank": "10 of 15",
       "attribution": "non_enso",
       "anomalous": false,
@@ -227,14 +169,14 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": -0.5,
+        "z": -0.44,
         "multiple": 0.7,
         "rank_in_record": 10
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": true,
-      "z": -0.5,
+      "z": -0.44,
       "centroid_basis": "weighted",
       "href": "fires/france/"
     },
@@ -244,21 +186,21 @@
       "lon": -1.75,
       "multiple": 0.3,
       "count": 19,
-      "rank": "13 of 15",
+      "rank": "14 of 15",
       "attribution": "non_enso",
       "anomalous": false,
       "qualifies_on": [],
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": -1.43,
+        "z": -1.46,
         "multiple": 0.3,
-        "rank_in_record": 13
+        "rank_in_record": 14
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": true,
-      "z": -1.43,
+      "z": -1.46,
       "centroid_basis": "weighted",
       "href": "fires/united-kingdom/"
     }
