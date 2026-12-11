@@ -8,7 +8,7 @@
   "carry its own as_of. Hectares and detections measure",
   "different things and are never converted into each other."
  ],
- "fetched": "2026-12-10T22:04:18Z",
+ "fetched": "2026-12-11T05:22:43Z",
  "year": 2026,
  "effis_cycle": {
   "known": true,
@@ -24,8 +24,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 18808460,
+   "lag_days": 2,
+   "area_ha": 18808633,
    "avg_ha": 34989179.9,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -64,7 +64,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 24900,
    "avg_ha": 27116.4,
    "avg_basis": {
@@ -109,8 +109,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1187151,
+   "lag_days": 2,
+   "area_ha": 1187178,
    "avg_ha": 3880000.9,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -149,8 +149,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 24769626,
+   "lag_days": 2,
+   "area_ha": 24844885,
    "avg_ha": 33097309.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -182,14 +182,14 @@
    "week_step_ha": 979402,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.39,
-   "fires": 36922
+   "fires": 36968
   },
   "AUT": {
    "name": "Austria",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 444,
    "avg_ha": 303.3,
    "avg_basis": {
@@ -222,7 +222,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 3038,
    "avg_ha": 314.4,
    "avg_basis": {
@@ -263,7 +263,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 8849,
    "avg_ha": 13304.0,
    "avg_basis": {
@@ -309,8 +309,8 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 82403,
+   "lag_days": 2,
+   "area_ha": 82437,
    "avg_ha": 33622.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -347,15 +347,15 @@
    "week_step_ha": 314,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.82,
-   "fires": 266
+   "fires": 267
   },
   "BOL": {
    "name": "Bolivia",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1976600,
+   "lag_days": 2,
+   "area_ha": 1978947,
    "avg_ha": 6307117.8,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -387,15 +387,15 @@
    "week_step_ha": 11911,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.12,
-   "fires": 5407
+   "fires": 5415
   },
   "BRA": {
    "name": "Brazil",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 14570633,
+   "lag_days": 2,
+   "area_ha": 14592449,
    "avg_ha": 30389877.5,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -427,15 +427,15 @@
    "week_step_ha": 208934,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.36,
-   "fires": 35109
+   "fires": 35154
   },
   "BWA": {
    "name": "Botswana",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1488136,
+   "lag_days": 2,
+   "area_ha": 1489242,
    "avg_ha": 2005908.9,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -474,8 +474,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 2708956,
+   "lag_days": 2,
+   "area_ha": 2708072,
    "avg_ha": 4225403.2,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -507,14 +507,14 @@
    "week_step_ha": 10735,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.18,
-   "fires": 3858
+   "fires": 3850
   },
   "CHL": {
    "name": "Chile",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 320494,
    "avg_ha": 379052.5,
    "avg_basis": {
@@ -554,8 +554,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 3196635,
+   "lag_days": 2,
+   "area_ha": 3196753,
    "avg_ha": 3036368.6,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -587,15 +587,15 @@
    "week_step_ha": 19107,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.59,
-   "fires": 10923
+   "fires": 10924
   },
   "COD": {
    "name": "Democratic Republic of the Congo",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 22651355,
+   "lag_days": 2,
+   "area_ha": 22664491,
    "avg_ha": 41883454.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -627,14 +627,14 @@
    "week_step_ha": 65604,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.46,
-   "fires": 68401
+   "fires": 68433
   },
   "COG": {
    "name": "Republic of the Congo",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 1063127,
    "avg_ha": 1656785.3,
    "avg_basis": {
@@ -674,8 +674,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1111971,
+   "lag_days": 2,
+   "area_ha": 1112272,
    "avg_ha": 1983103.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -707,15 +707,15 @@
    "week_step_ha": 13963,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.33,
-   "fires": 3337
+   "fires": 3338
   },
   "CUB": {
    "name": "Cuba",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 224989,
+   "lag_days": 2,
+   "area_ha": 224852,
    "avg_ha": 434487.4,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -747,14 +747,14 @@
    "week_step_ha": 276,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.29,
-   "fires": 777
+   "fires": 776
   },
   "CYP": {
    "name": "Cyprus",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 326,
    "avg_ha": 2400.3,
    "avg_basis": {
@@ -800,7 +800,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 41,
    "avg_ha": 175.7,
    "avg_basis": {
@@ -835,7 +835,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 3318,
    "avg_ha": 1403.2,
    "avg_basis": {
@@ -874,7 +874,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 70,
    "avg_ha": 181.6,
    "avg_basis": {
@@ -909,7 +909,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 33605,
    "avg_ha": 56825.8,
    "avg_basis": {
@@ -949,7 +949,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 353698,
    "avg_ha": 67201.8,
    "avg_basis": {
@@ -992,7 +992,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 61980,
    "avg_ha": 200899.8,
    "avg_basis": {
@@ -1032,8 +1032,8 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 302096,
+   "lag_days": 2,
+   "area_ha": 302131,
    "avg_ha": 94711.8,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -1071,14 +1071,14 @@
    "week_step_ha": 0,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.77,
-   "fires": 477
+   "fires": 478
   },
   "EST": {
    "name": "Estonia",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 299,
    "avg_ha": 69.8,
    "avg_basis": {
@@ -1112,7 +1112,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 66,
    "avg_ha": 440.8,
    "avg_basis": {
@@ -1147,7 +1147,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 99092,
    "avg_ha": 14708.2,
    "avg_basis": {
@@ -1193,7 +1193,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 25137,
    "avg_ha": 11783.9,
    "avg_basis": {
@@ -1234,7 +1234,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 13880,
    "avg_ha": 32904.2,
    "avg_basis": {
@@ -1274,7 +1274,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 35454,
    "avg_ha": 50148.2,
    "avg_basis": {
@@ -1320,7 +1320,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 21134,
    "avg_ha": 13168.0,
    "avg_basis": {
@@ -1366,7 +1366,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 6490,
    "avg_ha": 13198.0,
    "avg_basis": {
@@ -1406,7 +1406,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 2198,
    "avg_ha": 772.1,
    "avg_basis": {
@@ -1451,8 +1451,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 9039862,
+   "lag_days": 2,
+   "area_ha": 9041781,
    "avg_ha": 3544791.2,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -1484,15 +1484,15 @@
    "week_step_ha": 23605,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.65,
-   "fires": 33168
+   "fires": 33176
   },
   "IND": {
    "name": "India",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 4383635,
+   "lag_days": 2,
+   "area_ha": 4388832,
    "avg_ha": 6449293.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -1524,14 +1524,14 @@
    "week_step_ha": 23152,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.38,
-   "fires": 14944
+   "fires": 14969
   },
   "IRL": {
    "name": "Ireland",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 2953,
    "avg_ha": 4266.9,
    "avg_basis": {
@@ -1572,7 +1572,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 0,
    "avg_ha": 21.7,
    "avg_basis": {
@@ -1605,7 +1605,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 0,
    "avg_ha": 189.5,
    "avg_basis": {
@@ -1641,7 +1641,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 1680,
    "avg_ha": 2838.0,
    "avg_basis": {
@@ -1684,7 +1684,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 117320,
    "avg_ha": 57196.7,
    "avg_basis": {
@@ -1730,7 +1730,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 6108,
    "avg_ha": 7563.0,
    "avg_basis": {
@@ -1770,7 +1770,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 16016,
    "avg_ha": 11376.4,
    "avg_basis": {
@@ -1810,7 +1810,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 732705,
    "avg_ha": 2400818.0,
    "avg_basis": {
@@ -1850,8 +1850,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1540841,
+   "lag_days": 2,
+   "area_ha": 1541276,
    "avg_ha": 2862082.4,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -1883,14 +1883,14 @@
    "week_step_ha": 5115,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.34,
-   "fires": 5299
+   "fires": 5301
   },
   "KOR": {
    "name": "South Korea",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 3046,
    "avg_ha": 11559.6,
    "avg_basis": {
@@ -1930,7 +1930,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 2646570,
    "avg_ha": 3678425.8,
    "avg_basis": {
@@ -1970,7 +1970,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 6772,
    "avg_ha": 1678.5,
    "avg_basis": {
@@ -2009,7 +2009,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 0,
    "avg_ha": 827.5,
    "avg_basis": {
@@ -2048,7 +2048,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 20210,
    "avg_ha": 42709.6,
    "avg_basis": {
@@ -2088,7 +2088,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 46,
    "avg_ha": 83.4,
    "avg_basis": {
@@ -2121,7 +2121,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 0,
    "avg_ha": null,
    "avg_basis": {
@@ -2144,7 +2144,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 318,
    "avg_ha": 178.9,
    "avg_basis": {
@@ -2188,7 +2188,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 6087,
    "avg_ha": 5607.6,
    "avg_basis": {
@@ -2231,8 +2231,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 2636960,
+   "lag_days": 2,
+   "area_ha": 2637327,
    "avg_ha": 4685819.9,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -2264,15 +2264,15 @@
    "week_step_ha": 12778,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.42,
-   "fires": 10888
+   "fires": 10889
   },
   "MEX": {
    "name": "Mexico",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1361974,
+   "lag_days": 2,
+   "area_ha": 1361990,
    "avg_ha": 4279392.2,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -2304,14 +2304,14 @@
    "week_step_ha": 4546,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.22,
-   "fires": 4485
+   "fires": 4484
   },
   "MKD": {
    "name": "Macedonia",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 25323,
    "avg_ha": 17835.1,
    "avg_basis": {
@@ -2356,7 +2356,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 0,
    "avg_ha": 8.2,
    "avg_basis": {
@@ -2390,8 +2390,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 4339993,
+   "lag_days": 2,
+   "area_ha": 4340919,
    "avg_ha": 6482577.6,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -2423,14 +2423,14 @@
    "week_step_ha": 3768,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.53,
-   "fires": 11733
+   "fires": 11737
   },
   "MNE": {
    "name": "Montenegro",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 43418,
    "avg_ha": 16924.2,
    "avg_basis": {
@@ -2475,7 +2475,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 9436707,
    "avg_ha": 17549714.1,
    "avg_basis": {
@@ -2515,7 +2515,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 351804,
    "avg_ha": 859741.9,
    "avg_basis": {
@@ -2555,8 +2555,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 61390,
+   "lag_days": 2,
+   "area_ha": 61409,
    "avg_ha": 158121.5,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -2595,7 +2595,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 931341,
    "avg_ha": 1717549.7,
    "avg_basis": {
@@ -2635,7 +2635,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 635,
    "avg_ha": 134.9,
    "avg_basis": {
@@ -2676,7 +2676,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 1691,
    "avg_ha": 1063.4,
    "avg_basis": {
@@ -2720,7 +2720,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 160466,
    "avg_ha": 579919.4,
    "avg_basis": {
@@ -2760,7 +2760,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 23215,
    "avg_ha": 35087.9,
    "avg_basis": {
@@ -2800,7 +2800,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 426435,
    "avg_ha": 912221.4,
    "avg_basis": {
@@ -2840,7 +2840,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 253428,
    "avg_ha": 237049.8,
    "avg_basis": {
@@ -2880,8 +2880,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 2538457,
+   "lag_days": 2,
+   "area_ha": 2539652,
    "avg_ha": 539111.6,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -2913,14 +2913,14 @@
    "week_step_ha": 12201,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 1.19,
-   "fires": 6304
+   "fires": 6309
   },
   "POL": {
    "name": "Poland",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 1458,
    "avg_ha": 606.6,
    "avg_basis": {
@@ -2958,8 +2958,8 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 73966,
+   "lag_days": 2,
+   "area_ha": 74081,
    "avg_ha": 105360.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -2997,14 +2997,14 @@
    "week_step_ha": 0,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.13,
-   "fires": 242
+   "fires": 245
   },
   "PRY": {
    "name": "Paraguay",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 836471,
    "avg_ha": 2954436.9,
    "avg_basis": {
@@ -3044,7 +3044,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 29782,
    "avg_ha": 37571.3,
    "avg_basis": {
@@ -3085,8 +3085,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 7796221,
+   "lag_days": 2,
+   "area_ha": 7796448,
    "avg_ha": 14314856.5,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3118,14 +3118,14 @@
    "week_step_ha": 4012,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.31,
-   "fires": 13598
+   "fires": 13600
   },
   "SAU": {
    "name": "Saudi Arabia",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 0,
    "avg_ha": 8556.0,
    "avg_basis": {
@@ -3165,7 +3165,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 37219,
    "avg_ha": 8532.2,
    "avg_basis": {
@@ -3210,7 +3210,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 1164,
    "avg_ha": 146.5,
    "avg_basis": {
@@ -3242,7 +3242,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 354,
    "avg_ha": 318.6,
    "avg_basis": {
@@ -3288,7 +3288,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 185,
    "avg_ha": 2362.7,
    "avg_basis": {
@@ -3332,7 +3332,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 880,
    "avg_ha": 31610.6,
    "avg_basis": {
@@ -3372,8 +3372,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 2678401,
+   "lag_days": 2,
+   "area_ha": 2680678,
    "avg_ha": 2337596.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3405,14 +3405,14 @@
    "week_step_ha": 4247,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.69,
-   "fires": 6953
+   "fires": 6966
   },
   "TKM": {
    "name": "Turkmenistan",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 25172,
    "avg_ha": 81788.6,
    "avg_basis": {
@@ -3452,7 +3452,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 29228,
    "avg_ha": 7795.5,
    "avg_basis": {
@@ -3495,7 +3495,7 @@
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 63487,
    "avg_ha": 53392.1,
    "avg_basis": {
@@ -3541,8 +3541,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 3941138,
+   "lag_days": 2,
+   "area_ha": 3941394,
    "avg_ha": 9140398.2,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3574,15 +3574,15 @@
    "week_step_ha": 9802,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.33,
-   "fires": 13889
+   "fires": 13890
   },
   "UGA": {
    "name": "Uganda",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 723443,
+   "lag_days": 2,
+   "area_ha": 724349,
    "avg_ha": 1558801.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3614,14 +3614,14 @@
    "week_step_ha": 4225,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.3,
-   "fires": 3333
+   "fires": 3336
   },
   "UKR": {
    "name": "Ukraine",
    "source": "EFFIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 439313,
    "avg_ha": 379281.0,
    "avg_basis": {
@@ -3653,7 +3653,7 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 16512,
    "avg_ha": 33066.2,
    "avg_basis": {
@@ -3693,8 +3693,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 3663948,
+   "lag_days": 2,
+   "area_ha": 3658383,
    "avg_ha": 5390563.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3726,15 +3726,15 @@
    "week_step_ha": 30410,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.51,
-   "fires": 8715
+   "fires": 8687
   },
   "VEN": {
    "name": "Venezuela",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 3410956,
+   "lag_days": 2,
+   "area_ha": 3414150,
    "avg_ha": 4280858.8,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3766,15 +3766,15 @@
    "week_step_ha": 58773,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.43,
-   "fires": 9448
+   "fires": 9455
   },
   "VNM": {
    "name": "Vietnam",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 321073,
+   "lag_days": 2,
+   "area_ha": 321312,
    "avg_ha": 784699.1,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3806,15 +3806,15 @@
    "week_step_ha": 1924,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.22,
-   "fires": 1864
+   "fires": 1866
   },
   "ZAF": {
    "name": "South Africa",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1688070,
+   "lag_days": 2,
+   "area_ha": 1689838,
    "avg_ha": 3242842.8,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3846,14 +3846,14 @@
    "week_step_ha": 20514,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.4,
-   "fires": 6478
+   "fires": 6477
   },
   "ZMB": {
    "name": "Zambia",
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
+   "lag_days": 2,
    "area_ha": 10918214,
    "avg_ha": 20435765.9,
    "avg_basis": {
@@ -3893,8 +3893,8 @@
    "source": "GWIS",
    "week": 49,
    "as_of": "2026-12-09",
-   "lag_days": 1,
-   "area_ha": 1040846,
+   "lag_days": 2,
+   "area_ha": 1041247,
    "avg_ha": 2346369.5,
    "avg_basis": {
     "basis": "mean of prior years at this week, leading all-zero years dropped as uncovered rather than quiet",
@@ -3926,7 +3926,7 @@
    "week_step_ha": 1105,
    "week_step_means": "Hectares mapped in this ISO week alone, taken as week N minus week N-1 within THIS file so both sides carry the same revisions. Do NOT compute a weekly step by differencing area_ha against a previously published value: GWIS revises earlier weeks upward, so that difference includes backfill and reports land mapped this week as land burned this week. null means the step could not be computed, not that nothing burned.",
    "vs_max": 0.32,
-   "fires": 3523
+   "fires": 3525
   }
  }
 }
