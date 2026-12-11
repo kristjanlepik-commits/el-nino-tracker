@@ -6609,7 +6609,7 @@
   "USA": {
    "iso": "USA",
    "name": "United States of America",
-   "count": 5319,
+   "count": 5314,
    "sensor": [
     "VIIRS_NOAA20_NRT"
    ],
@@ -6640,24 +6640,24 @@
     "2026-12-07": 763,
     "2026-12-08": 1328,
     "2026-12-09": 861,
-    "2026-12-10": 1055
+    "2026-12-10": 1050
    },
    "daily_expected": 7,
    "daily_due": 7,
    "hist_expected": 14,
    "hist_due": 14,
    "hist_excluded_for_comparability": [],
-   "lat": 36.97,
-   "lon": -104.13,
+   "lat": 36.99,
+   "lon": -104.08,
    "basis": "weighted",
    "cropland": {
     "detections_on_crop_pct": 9.37,
     "country_land_crop_pct": 14.65,
-    "ratio": 0.639,
+    "ratio": 0.64,
     "reading": "depleted",
-    "expected_on_crop": 764.4,
+    "expected_on_crop": 763.7,
     "detections_on_crop": 488.7,
-    "n_detections_sampled": 5218,
+    "n_detections_sampled": 5213,
     "source": "ASAP crop mask v04, 500 m percent cropland, JRC",
     "mask_vintage": {
      "mask": "asap_mask_crop_v04.tif",
@@ -6670,14 +6670,14 @@
     "recur_pct": 3.9,
     "night_pct": 49.3,
     "frp_median": 2.83,
-    "n_detections": 5218,
+    "n_detections": 5213,
     "peak_to_median_day": 1.74,
     "verdict": "fire_like",
     "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
    },
    "reading": {
     "multiple": 1.07,
-    "count": 5319,
+    "count": 5314,
     "publishable": true,
     "withheld_because": null,
     "means": "This week's detections against this country's own mean for the same week in prior years. `publishable` is false when the multiple exists but must not be shown as a fire reading: `persistent_source` means the heat behaves like a flare or fixed industrial source rather than fire, `below_noise_floor` means fewer than 150 detections, which cannot support a ratio, and `no_baseline` means there is no prior-year mean to divide by. Do not compute count/mean yourself; that is this field without its gates."
