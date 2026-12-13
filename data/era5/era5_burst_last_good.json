@@ -1,10 +1,10 @@
 {
   "source": "era5_burst",
   "ok": true,
-  "issued": "2026-11-23",
-  "fetched_at": "2026-11-28T12:10:56+00:00",
+  "issued": "2026-12-08",
+  "fetched_at": "2026-12-13T17:45:56+00:00",
   "payload": {
-    "events_since_mar1": 20,
+    "events_since_mar1": 22,
     "events_detail": [
       {
         "start": "2026-03-01",
@@ -170,19 +170,37 @@
       },
       {
         "start": "2026-11-02",
-        "end": "2026-11-13",
-        "duration_days": 12,
+        "end": "2026-11-12",
+        "duration_days": 11,
         "peak_ms": 22.46,
         "peak_date": "2026-11-07",
         "ongoing": false,
         "provisional_short": false
       },
       {
-        "start": "2026-11-14",
+        "start": "2026-11-13",
         "end": "2026-11-22",
-        "duration_days": 9,
-        "peak_ms": 16.5,
-        "peak_date": "2026-11-19",
+        "duration_days": 10,
+        "peak_ms": 13.7,
+        "peak_date": "2026-11-17",
+        "ongoing": false,
+        "provisional_short": false
+      },
+      {
+        "start": "2026-11-23",
+        "end": "2026-12-02",
+        "duration_days": 10,
+        "peak_ms": 19.48,
+        "peak_date": "2026-11-27",
+        "ongoing": false,
+        "provisional_short": false
+      },
+      {
+        "start": "2026-12-03",
+        "end": "2026-12-07",
+        "duration_days": 5,
+        "peak_ms": 10.98,
+        "peak_date": "2026-12-07",
         "ongoing": true,
         "provisional_short": false
       }
