@@ -52,6 +52,19 @@ jobs:
       - name: Check the token's own expiry
         run: python3 scripts/check_token_expiry.py --strict
 
+      # An open alert must mean a live problem (D-361). Alert #7 stayed open
+      # for weeks after the 2026-12-06 renewal because nothing closed it.
+      - name: Close the token alert once the token is healthy
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          t="Earthdata token needs renewing"
+          for n in $(gh issue list --state open --search "\"$t\" in:title" --json number,title \
+                       --jq ".[] | select(.title == \"$t\") | .number"); do
+            gh issue close "$n" -c "Token healthy: $(python3 scripts/check_token_expiry.py --strict | tail -1). Closed by earthdata_token.yml." || true
+          done
+
       - name: Tell Kristjan the Earthdata token needs renewing
         if: failure()
         env:
