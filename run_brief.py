@@ -3677,6 +3677,78 @@ _MONTHS = ["January", "February", "March", "April", "May", "June", "July",
            "August", "September", "October", "November", "December"]
 
 
+LADDER_RUNGS = (("record_>3.0", "3.0"), ("record_>3.5", "3.5"), ("record_>4.0", "4.0"))
+
+
+def _ladder_change_line(curr: dict, prev: dict) -> str:
+    """Why the ladder moved since the previous issue, from the two snapshots,
+    or "" when no rung moved by a point or more.
+
+    Kristjan, 2026-12-14: "we should also add a commentary if the ladder
+    changes." On 2026-11-09 the +3.5 rung fell 20 points and the page said
+    only "down 20 pp", which reads like a change of method. The ladder is the
+    equal-weight mean of ECMWF SEAS5 and the five NMME models, so a move comes
+    from one of them, from CPC's anchor, or from the method. This names which,
+    with the member shares before and after, and the run's issue date.
+    Generated, never authored (D-124); the numbers are the snapshot's own."""
+    def g(d, *ks):
+        for k in ks:
+            if not isinstance(d, dict):
+                return None
+            d = d.get(k)
+        return d
+
+    moved = []
+    for key, t in LADDER_RUNGS:
+        a = g(prev, "headline_buckets", key, "consensus")
+        b = g(curr, "headline_buckets", key, "consensus")
+        if isinstance(a, (int, float)) and isinstance(b, (int, float)) and abs(b - a) >= 1:
+            moved.append((t, round(a), round(b)))
+    if not moved:
+        return ""
+
+    def fmt_date(iso):
+        try:
+            y, m, d = (int(x) for x in str(iso)[:10].split("-"))
+            return f"{d} {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]}"
+        except Exception:
+            return str(iso)
+
+    def shares(src):
+        out = []
+        for key, t in LADDER_RUNGS:
+            if src == "seas5":
+                a, b = g(prev, "headline_buckets", key, "seas5"), g(curr, "headline_buckets", key, "seas5")
+            else:
+                a = g(prev, "nmme", "ensemble_frac_above", t)
+                b = g(curr, "nmme", "ensemble_frac_above", t)
+            if isinstance(a, (int, float)) and isinstance(b, (int, float)) and abs(b - a) >= 1:
+                out.append(f"above +{t} \u00b0C from {round(a)}% to {round(b)}%")
+        return out
+
+    direction = "fell" if sum(b - a for _, a, b in moved) < 0 else "rose"
+    rungs = "; ".join(f"above +{t} \u00b0C {a}% to {b}%" for t, a, b in moved)
+    parts = [f"The ladder {direction} since the last issue ({rungs})."]
+    causes = []
+    s5, nm = shares("seas5"), shares("nmme")
+    if nm:
+        causes.append(f"NMME's run of {fmt_date(g(curr, 'nmme', 'issued'))} moved its five models' "
+                      f"share of members peaking {', '.join(nm)}")
+    if s5:
+        causes.append(f"ECMWF's run of {fmt_date(g(curr, '_freshness', 'ecmwf_seas5', 'issued'))} "
+                      f"moved its share {', '.join(s5)}")
+    mv_prev, mv_curr = prev.get("methodology_version"), curr.get("methodology_version")
+    if mv_prev and mv_curr and mv_prev != mv_curr:
+        causes.append(f"the method changed, from version {mv_prev} to {mv_curr}")
+    if causes:
+        parts.append("Why: " + "; and ".join(causes) + ".")
+        if not (mv_prev and mv_curr and mv_prev != mv_curr):
+            parts.append("The method did not change.")
+    else:
+        parts.append("Neither model suite issued a new run; CPC's anchor or rounding moved it.")
+    return " ".join(parts)
+
+
 def _ocean_lede(phys):
     """The two sentences that now open /elnino/, computed from the series.
 
