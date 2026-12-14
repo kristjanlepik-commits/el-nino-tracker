@@ -3726,27 +3726,37 @@ def _ladder_change_line(curr: dict, prev: dict) -> str:
                 out.append(f"above +{t} \u00b0C from {round(a)}% to {round(b)}%")
         return out
 
-    direction = "fell" if sum(b - a for _, a, b in moved) < 0 else "rose"
-    rungs = "; ".join(f"above +{t} \u00b0C {a}% to {b}%" for t, a, b in moved)
-    parts = [f"The ladder {direction} since the last issue ({rungs})."]
-    causes = []
-    s5, nm = shares("seas5"), shares("nmme")
-    if nm:
-        causes.append(f"NMME's run of {fmt_date(g(curr, 'nmme', 'issued'))} moved its five models' "
-                      f"share of members peaking {', '.join(nm)}")
-    if s5:
-        causes.append(f"ECMWF's run of {fmt_date(g(curr, '_freshness', 'ecmwf_seas5', 'issued'))} "
-                      f"moved its share {', '.join(s5)}")
+    # Editor's wording (copy/ladder_change.md, 2026-12-14): two sentences,
+    # the biggest move, then the cause; the per-rung and per-model shares
+    # stay off the page because the ladder itself shows every rung.
+    t, a, b = max(moved, key=lambda m: abs(m[2] - m[1]))
+    sign = b - a
+    if any((mb - ma) * sign < 0 for _, ma, mb in moved):
+        verb = "shifted"
+    else:
+        verb = "fell" if sign < 0 else "rose"
+    first = f"The odds {verb} since last week: above +{t} \u00b0C is now {b}%, from {a}%."
+
     mv_prev, mv_curr = prev.get("methodology_version"), curr.get("methodology_version")
     if mv_prev and mv_curr and mv_prev != mv_curr:
-        causes.append(f"the method changed, from version {mv_prev} to {mv_curr}")
-    if causes:
-        parts.append("Why: " + "; and ".join(causes) + ".")
-        if not (mv_prev and mv_curr and mv_prev != mv_curr):
-            parts.append("The method did not change.")
+        return first + " We changed our method this week, so this is not a like-for-like move."
+    new_runs = []
+    nm_new, nm_old = g(curr, "nmme", "issued"), g(prev, "nmme", "issued")
+    if nm_new and nm_new != nm_old and shares("nmme"):
+        new_runs.append(("NMME", nm_new))
+    s5_new = g(curr, "_freshness", "ecmwf_seas5", "issued")
+    s5_old = g(prev, "_freshness", "ecmwf_seas5", "issued")
+    if s5_new and s5_new != s5_old and shares("seas5"):
+        new_runs.append(("ECMWF", s5_new))
+    if len(new_runs) == 2:
+        second = (f"Behind it: new forecasts from NMME ({fmt_date(new_runs[0][1])}) "
+                  f"and ECMWF ({fmt_date(new_runs[1][1])}).")
+    elif new_runs:
+        name, iso = new_runs[0]
+        second = f"Behind it: {name}'s new forecast, issued {fmt_date(iso)}."
     else:
-        parts.append("Neither model suite issued a new run; CPC's anchor or rounding moved it.")
-    return " ".join(parts)
+        second = "No new forecast came out; the move comes from CPC's latest readings."
+    return first + " " + second
 
 
 def _ocean_lede(phys):
