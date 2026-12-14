@@ -669,7 +669,8 @@ def _season_key(label):
 # joined its back, the same shape Fire found in CPC's table a fortnight
 # earlier. Same rule for both: only the oldest season leaving, and only
 # when the table has not shrunk.
-_ROLLING_TABLES = {("cpc_strength", "table"), ("iri", "three_cat")}
+_ROLLING_TABLES = {("cpc_strength", "table"), ("iri", "three_cat"),
+                   ("iri", "three_cat_basis")}
 
 
 def _recovered_or_explained(path, curr):
