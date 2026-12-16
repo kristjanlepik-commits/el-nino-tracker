@@ -398,28 +398,28 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": 0.68,
+        "z": 0.67,
         "multiple": 1.3,
         "rank_in_record": 3
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 0.68,
+      "z": 0.67,
       "land_use": {
-        "cropland_ratio": 0.783,
+        "cropland_ratio": 0.785,
         "reading": "neutral",
-        "detections_on_crop_pct": 11.47,
+        "detections_on_crop_pct": 11.49,
         "country_land_crop_pct": 14.65,
-        "n_detections_sampled": 5910,
+        "n_detections_sampled": 5899,
         "detections_on_crop": 678.0,
         "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
-        "recur_pct": 7.1,
-        "night_pct": 49.2,
+        "recur_pct": 7.0,
+        "night_pct": 49.3,
         "frp_median": 3.12,
-        "n_detections": 5910,
+        "n_detections": 5899,
         "peak_to_median_day": 1.75,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
