@@ -278,6 +278,21 @@ def _parse_three_cat_table(table, issued_year: int, issued_month: int):
     return three_cat if len(three_cat) == 9 else None
 
 
+_MONTHS_RE = ("January|February|March|April|May|June|July|August|September|"
+              "October|November|December")
+_MONTH_INITIAL = "JFMAMJJASOND"
+
+
+def _spelled_seasons_to_trigrams(text: str) -> str:
+    """"June\u2013August" -> "JJA". From the December 2026 issue IRI spells the
+    seasons out; the November issue wrote trigrams. Any dash or hyphen."""
+    def sub(m):
+        i = _MONTH_NAMES[m.group(1)] - 1
+        return "".join(_MONTH_INITIAL[(i + k) % 12] for k in range(3))
+    return re.sub(r"\b(" + _MONTHS_RE + r")\s*[\u2013\u2014-]\s*(?:" + _MONTHS_RE + r")\b",
+                  sub, text)
+
+
 def _three_cat_new_page(page_text: str, labels: list) -> tuple[dict, dict]:
     """Per-season (la, neu, en) from the forecast.ccsr prose, which writes the
     number before the category ("39% for El Nino and 10% for La Nina") as
@@ -290,6 +305,7 @@ def _three_cat_new_page(page_text: str, labels: list) -> tuple[dict, dict]:
     by_tri = {lab.split()[0]: lab for lab in labels}
     tri = "|".join(by_tri)
     out, basis = {}, {}
+    page_text = _spelled_seasons_to_trigrams(page_text)
     for sent in re.split(r"(?<=[.!?])\s+", page_text):
         if "dipole" in sent.lower() or "iod" in sent.lower():
             continue
@@ -311,6 +327,20 @@ def _three_cat_new_page(page_text: str, labels: list) -> tuple[dict, dict]:
             la = la if la is not None else max(0, 100 - neu - en)
             lab = by_tri[seasons[0]]
             out[lab] = (la, neu, en); basis[lab] = "stated: neutral %d%%, El Nino %d%%, La Nina %d%%" % (neu, en, la)
+            continue
+        # "Neutral remains the leading category in JAS (52%) and ASO (45%),
+        # while the chance of La Nina rises to 34% by ASO" (December 2026):
+        # a season gets a triple only when neutral AND La Nina are both stated.
+        neu_by = dict(re.findall(r"\b(" + tri + r")\s*\((\d{1,3})\s*%\)", sent)) \
+            if re.search(r"neutral", sent, re.I) else {}
+        la_by = {t: v for v, t in re.findall(
+            r"La Ni[\u00f1n]a[^%.;]{0,50}?(\d{1,3})\s*%\s*by\s+(" + tri + r")\b", sent)}
+        if neu_by:
+            for t, nv in neu_by.items():
+                if t in la_by:
+                    n_, l_ = int(nv), int(la_by[t])
+                    out[by_tri[t]] = (l_, n_, max(0, 100 - n_ - l_))
+                    basis[by_tri[t]] = "stated: neutral %d%%, La Nina %d%%" % (n_, l_)
             continue
         pairs = re.findall(r"(\d{1,3})\s*%\s*in\s+(" + tri + r")\b", sent)
         if pairs and "probab" in sent.lower():
@@ -395,7 +425,7 @@ def fetch() -> FetchResult:
                 three_cat, basis = _three_cat_by_season(page_text, labels)
         except Exception:
             three_cat, basis = {}, {}
-        if not three_cat:
+        if not three_cat and not new_page:
             for lab in labels:
                 three_cat[lab] = triple
                 basis[lab] = "flat fill: prose maximum, no per-season statement parsed"
