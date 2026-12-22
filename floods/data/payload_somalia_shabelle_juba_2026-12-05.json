@@ -1,0 +1,153 @@
+{
+ "region_id": "somalia_shabelle_juba",
+ "label": "Juba and Shabelle basins",
+ "window": {
+  "start": "2026-11-12",
+  "end": "2026-12-05"
+ },
+ "generated": "2026-12-22",
+ "location": {
+  "lat": 3.75,
+  "lon": 44.25,
+  "kind": "box_centroid",
+  "box": [
+   42.0,
+   46.5,
+   1.0,
+   6.5
+  ],
+  "note": "the centre of the box we measured, NOT a place anything was observed. On a catchment it may sit on high ground with no river beneath it."
+ },
+ "event_corroboration": {
+  "occurred": null,
+  "state": "unknown",
+  "source": "FAO SWALIM FRRIMS river gauge, Jowhar (Shabelle)",
+  "detail": "Jowhar peaked at 3.80 m on 12 Nov and stayed below SWALIM's lowest flood level (5.00 m) for the whole window; no primary report of flooding found as of 22 Dec",
+  "note": "This channel's own instruments measure rainfall and flood extent. Neither establishes that a flood occurred, so this field carries evidence from outside them and is not derived from anything above."
+ },
+ "measured_to": "2026-12-05",
+ "instrument_coverage": {
+  "data_through": "2026-12-05",
+  "days_behind_run_date": 17,
+  "window_truncated": false,
+  "window_closed": true,
+  "note": "the rainfall instrument holds data to 2026-12-05, past the window end of 2026-12-05, so this window is complete"
+ },
+ "methodology_version": "1.4",
+ "authorship": "tls_built",
+ "evidence_basis": "measured",
+ "attribution": "enso_linked",
+ "series": [
+  {
+   "id": "rainfall",
+   "instrument": "GPM IMERG Late Run v07",
+   "measures": "rainfall, NOT flooding",
+   "units": "mm, area mean over the region",
+   "expected_slots": 24,
+   "due_slots": 0,
+   "values_present": 0,
+   "baseline_years": 0,
+   "verdict": "no_baseline",
+   "no_baseline_reason": [
+    "the rainfall baseline file holds no year with a complete window, so there is nothing to compare this period against"
+   ]
+  },
+  {
+   "id": "flood_extent",
+   "instrument": "NASA MODIS MCDWD 3-Day composite",
+   "measures": "standing water outside the reference water mask",
+   "units": "250m pixels",
+   "expected_slots": 24,
+   "due_slots": 24,
+   "values_present": 24,
+   "present_may_exceed_due_because": "due_slots is computed from a conservative 3-day composite latency. When the product publishes sooner, present legitimately exceeds due. A validator asserting present <= due would fail this series for being correct.",
+   "baseline_years": 23,
+   "observability": {
+    "current": 0.9627,
+    "baseline_median": 0.944,
+    "baseline_min": 0.809
+   },
+   "qualification": {
+    "observability_dependence": 0.24,
+    "max_allowed": 0.5,
+    "median_count": 9811,
+    "count_floor": 300,
+    "qualifies": true
+   },
+   "value": 5528,
+   "basis": {
+    "median": 9811,
+    "x_median": 0.56,
+    "rank": 17,
+    "of": 24,
+    "series": {
+     "2003": 2046,
+     "2004": 3922,
+     "2005": 2028,
+     "2006": 57709,
+     "2007": 9689,
+     "2008": 25404,
+     "2009": 3663,
+     "2010": 12304,
+     "2011": 10191,
+     "2012": 1738,
+     "2013": 34900,
+     "2014": 9811,
+     "2015": 12101,
+     "2016": 2569,
+     "2017": 6437,
+     "2018": 7194,
+     "2019": 49715,
+     "2020": 59522,
+     "2021": 11571,
+     "2022": 2046,
+     "2023": 136533,
+     "2024": 53969,
+     "2025": 6901,
+     "2026": 5528
+    },
+    "series_observed_frac": {
+     "2003": 0.8089,
+     "2004": 0.898,
+     "2005": 0.9439,
+     "2006": 0.9556,
+     "2007": 0.9641,
+     "2008": 0.9923,
+     "2009": 0.9615,
+     "2010": 0.9498,
+     "2011": 0.8932,
+     "2012": 0.9408,
+     "2013": 0.9699,
+     "2014": 0.9319,
+     "2015": 0.9719,
+     "2016": 0.8521,
+     "2017": 0.9794,
+     "2018": 0.9007,
+     "2019": 0.8398,
+     "2020": 0.9684,
+     "2021": 0.9132,
+     "2022": 0.9277,
+     "2023": 0.9133,
+     "2024": 0.9464,
+     "2025": 0.9916,
+     "2026": 0.9627
+    },
+    "value_definition": "flooded 250 m pixels, summed over the 24 days of the window (MODIS MCDWD 3-day composite, values 2 and 3); a pixel flooded on several days counts once per day, so this is pixel-days, not area"
+   },
+   "finding": {
+    "rank": 17,
+    "of": 24,
+    "tied_with_n": 0,
+    "ordinal_safe": true,
+    "ratio_safe": true,
+    "claim": "normal",
+    "guards": []
+   },
+   "verdict": "measured"
+  }
+ ],
+ "notes": [
+  "Rainfall is not ranked here: satellite rainfall may only point where to look (D-322), and no same-window rainfall baseline exists for this region.",
+  "Attribution: ENSO-loaded window, per the science desk's ruling of 23 Oct 2026 (October to December short rains; IRI El Nino rainfall composites). The tag claims the season's odds, not this flood."
+ ]
+}

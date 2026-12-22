@@ -246,14 +246,21 @@ def top_day_share(vals):
     return (max(vals) / t) if t > 0 else None
 
 
-def flood_series(base_path, window_days):
+def flood_series(base_path, window_days, days=None):
+    """Per-year flood pixel-days over the window. With `days` (a set of "MM-DD"), every year is
+    restricted to exactly those calendar days, the way rainfall_series uses the current year's days:
+    a current window missing two days must not be summed against full 21-day baseline years (Somalia
+    22 Oct-11 Nov, 22 Dec: 19 of 21 days would have read as an undercount by construction)."""
     recs = load_many(base_path)
     by = collections.defaultdict(list)
     for r in recs:
+        if days is not None and r["date"][5:] not in days:
+            continue
         by[r["year"]].append(r)
+    need = len(days) if days is not None else window_days
     out = {}
     for y, v in by.items():
-        if len(v) != window_days:
+        if len(v) != need:
             continue
         fl = sum(int(x["flood_hist"].get("2", 0)) + int(x["flood_hist"].get("3", 0))
                  for x in v)
@@ -756,7 +763,9 @@ def main():
     # rendered as cannot_say: cannot_say is a MEASURED claim about the
     # instrument, earned from 20+ years of observability, and borrowing it
     # for "we did not fetch it" would launder an absence into a finding.
-    fl = flood_series(args.flood_baseline, expected) if args.flood_baseline else {}
+    _cur_days = ({r["date"][5:] for r in load_jsonl(args.flood_current)}
+                 if args.flood_current else None)
+    fl = flood_series(args.flood_baseline, expected, days=_cur_days) if args.flood_baseline else {}
     if not args.flood_baseline:
         payload["series"].append({
             "id": "flood_extent",
