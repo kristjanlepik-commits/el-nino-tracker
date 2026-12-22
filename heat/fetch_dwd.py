@@ -107,15 +107,32 @@ def fetch(city):
 
 
 def main() -> int:
+    # ONE CITY NEVER STOPS THE REST. On 21 Dec DWD's listing briefly had no
+    # historical file for Leipzig, fetch() raised, and the eight German
+    # cities after it in the loop were never fetched. A failed city keeps
+    # its previous series and is named; the script fails only if every
+    # city failed, which is systemic rather than one missing file.
     SRC.mkdir(parents=True, exist_ok=True)
-    for city in (sys.argv[1:] or CITIES):
-        rows = fetch(city)
-        write_series(SRC / f"dwd_{city}.json", [[d, mn, mx] for d, mn, mx in rows], label=city)
+    cities = sys.argv[1:] or list(CITIES)
+    failed = []
+    for city in cities:
+        try:
+            rows = fetch(city)
+            write_series(SRC / f"dwd_{city}.json",
+                         [[d, mn, mx] for d, mn, mx in rows], label=city)
+        except Exception as e:  # noqa: BLE001
+            failed.append(city)
+            print(f"  {city:10s} FAILED, previous series kept: {e}",
+                  file=sys.stderr)
+            continue
         n26 = sum(1 for d, mn, _ in rows
                   if d.startswith("2026") and mn is not None and mn >= 20.0)
         print(f"  {city:10s} {len(rows):6d} days  {rows[0][0]} to {rows[-1][0]}"
               f"  2026 tropical nights: {n26}")
-    return 0
+    if failed:
+        print(f"  {len(failed)} of {len(cities)} DWD cities failed: {failed}",
+              file=sys.stderr)
+    return 1 if len(failed) == len(cities) else 0
 
 
 if __name__ == "__main__":
