@@ -487,6 +487,34 @@ STAMP_ID = "lastassessed"
 ARCHIVE_OUT = os.path.join(REPO, "fires", "data", "country_archive.json")
 
 
+_MONTHS = {m: i for i, m in enumerate(
+    ["January", "February", "March", "April", "May", "June", "July",
+     "August", "September", "October", "November", "December"], 1)}
+_PAGE_WINDOW = re.compile(
+    r"This week &middot;\s*(\d{1,2})(?:\s+([A-Z][a-z]+))?\s+to\s+"
+    r"(\d{1,2})\s+([A-Z][a-z]+)")
+
+
+def _page_window_end(page: str, window_end: str | None) -> str | None:
+    """ISO end date of the window a rendered page's figures come from.
+
+    The template prints it without a year (window_pretty), so the year
+    is the run's, stepped back one if that would put the page after the
+    run: a page showing 28 December read on a January run is last year's.
+    """
+    try:
+        m = _PAGE_WINDOW.search(open(page, encoding="utf-8").read())
+    except OSError:
+        return None
+    if not m or m.group(4) not in _MONTHS:
+        return None
+    ref = date.fromisoformat(window_end) if window_end else date.today()
+    end = date(ref.year, _MONTHS[m.group(4)], int(m.group(3)))
+    if end > ref:
+        end = end.replace(year=end.year - 1)
+    return end.isoformat()
+
+
 def emit_archive(live_slugs, window, window_end=None) -> str:
     """Every country page that exists, with whether it is current.
 
@@ -575,7 +603,18 @@ def emit_archive(live_slugs, window, window_end=None) -> str:
             # ones, so a consumer had to handle two shapes in one field.
             # Design is rendering this; mixed formats are how a table
             # ends up with two kinds of row that mean the same thing.
-            last = (window_end if current else prev_seen.get(slug))
+            # READ FROM THE PAGE, 2026-12-22. The carry-forward above
+            # only works if every run's archive survives to the next, and
+            # it did not: CI's publish commit adds docs/ only, so from 10
+            # November each rewrite was discarded and 47 of 48 archived
+            # rows drifted from their own pages (Albania said 22 August
+            # while its page showed 2 to 8 October). The page header has
+            # since come to carry the figures window ("This week &middot;
+            # 2 to 8 October"), so the date a reader sees is now the date
+            # this row gives. prev_seen stays only as the fallback for a
+            # page with no window, which is Ethiopia, never assessed.
+            last = window_end if current else (
+                _page_window_end(page, window_end) or prev_seen.get(slug))
             # NAME, because a slug is not a name. Design was right to
             # refuse rather than title-case: 48 of 49 slugs invert
             # cleanly, WHICH IS EXACTLY WHAT MAKES THAT JOIN LOOK SAFE,
