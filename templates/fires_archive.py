@@ -224,7 +224,8 @@ readers and search results still follow.</p>
 <title>Countries assessed | Fires | The Long Swell</title>
 <style>
 %s
-:root {{ {vars} }}
+:root { {vars} }
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Spectral',Georgia,serif}
 </style>
 </head>
 <body>

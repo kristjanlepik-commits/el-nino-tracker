@@ -278,17 +278,45 @@ def readings():
         else:
             row["fires"] = {"state": "pend"}
 
-        # Heat covers zero of these 24: every city on that channel is
-        # European. Whether a tropical station could EVER qualify is heat's
-        # ruling and they have not given it, so the whole continent is
-        # ground 2 rather than ground 3. VD proposed splitting it and said
-        # themselves it was not their call.
+        # Heat is by city, so no country is shaded, but "not measured" is
+        # false where it has cities. This said every city was European and
+        # stayed that way after seven Argentine ones went live in September.
+        _hc = heat_cities().get(n) or []
         row["heat"] = {"state": "pend"}
+        if _hc:
+            row["heat"]["read"] = ("%d %s measured, too few to shade a "
+                                   "country" % (len(_hc), "city"
+                                   if len(_hc) == 1 else "cities"))
         # Floods publishes by catchment. One LatAm basin exists, the Lima
         # coast, and a basin is not a country, so no national figure can be
         # honest here.
         row["floods"] = {"state": "pend"}
         out[n] = row
+    return out
+
+
+# Heat's payload carries ISO-2 country codes. Only the ones it uses for
+# this region: any other code is a country outside it.
+_HEAT_CC = {"AR": "Argentina", "BO": "Bolivia", "BR": "Brazil",
+            "CL": "Chile", "CO": "Colombia", "CR": "Costa Rica",
+            "CU": "Cuba", "DO": "Dominican Republic", "EC": "Ecuador",
+            "GT": "Guatemala", "GY": "Guyana", "HN": "Honduras",
+            "HT": "Haiti", "JM": "Jamaica", "MX": "Mexico",
+            "NI": "Nicaragua", "PA": "Panama", "PE": "Peru",
+            "PY": "Paraguay", "SR": "Suriname", "SV": "El Salvador",
+            "UY": "Uruguay", "VE": "Venezuela", "BZ": "Belize"}
+
+
+def heat_cities():
+    """Country name to the heat cities published in it, from heat's own
+    payload, counting only a city whose page exists."""
+    d = json.loads((ROOT / "heat/data/published/city_nights.json").read_text())
+    out = {}
+    for city, c in d["cities"].items():
+        n = _HEAT_CC.get(c.get("country"))
+        slug = city.lower().replace(" ", "-")
+        if n and (ROOT / "docs/heat" / (slug + ".html")).exists():
+            out.setdefault(n, []).append(city)
     return out
 
 

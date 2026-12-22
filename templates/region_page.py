@@ -410,6 +410,33 @@ def _amazon_2015():
     abs_low = sorted(complete, key=lambda y: at[y])
     an_abs = abs_low.index(an) + 1
 
+    # THE 2015 COMPARISON IS A MID-SEASON ARGUMENT AND EXPIRES. It says a
+    # slow start still finished high, which is worth saying while most of
+    # the season is ahead. By December every past year has at least nine
+    # tenths of its area behind it, "slow start" is false, and the plain
+    # position is the finding.
+    if min(share.values()) >= 90:
+        place = ("the least of any of the %d years in this record" % len(at)
+                 if rank == len(at) else
+                 "the most of any of the %d years in this record" % len(at)
+                 if rank == 1 else
+                 "rank %d of the %d years in this record, 1 being the most"
+                 % (rank, len(at)))
+        return (
+            '<p class="rgsec" style="margin-top:40px">Brazil&rsquo;s burnt '
+            'area this year, against every other year</p>'
+            '<p class="rgnote" style="margin-top:12px"><b>By Copernicus week '
+            '%d, Brazil had burned %.1f million hectares in %s, %s at the '
+            'same week.</b> In every earlier year at least %d%% of the '
+            'year&rsquo;s total had burned by now.</p>'
+            '<div class="amwrap">%s</div>'
+            '<p class="rgnote">Cumulative burnt area, not detections. The two '
+            'measure different things and are never converted into each '
+            'other, so no figure here is a fire count. Recent weeks are '
+            'usually revised upward.</p>'
+            % (wk, at[cur] / 1e6, cur, place, int(min(share.values())),
+               "\n".join(bars).replace("am-an", "am-o")))
+
     return (
         '<p class="rgsec" style="margin-top:40px">Brazil against its own '
         'slowest year, at the same week</p>'
@@ -436,6 +463,11 @@ def _amazon_2015():
            wk, cur, at[cur] / 1e6, an, at[an] / 1e6, ratio, rank, len(at),
            an, share[slow[1]],
            "\n".join(bars), cur, an))
+
+
+def _join(xs):
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 
 
 def _nth_word(n):
@@ -534,21 +566,36 @@ def _coverage_notes(crops, fires, names, worst):
     tot = len(names)
     fm = [n for n in names if fires[n]["state"] == "measured"]
     cm = [n for n in names if crops[n]["state"] == "measured"]
-    out = ['<p class="rgnote"><b>Heat is not measured anywhere in Latin '
-           'America.</b> All 45 cities on that channel are European. This '
-           'row is empty because the instrument does not reach here, not '
-           'because the nights are ordinary.</p>']
+    # A FOURTH TYPED CLAIM, and it went stale like the three above: "not
+    # measured anywhere in Latin America" outlived seven Argentine cities.
+    from templates.region_map import heat_cities
+    hc = heat_cities()
+    if hc:
+        n_c = sum(len(v) for v in hc.values())
+        out = ['<p class="rgnote"><b>Heat measures %d %s here, in %s, and '
+               'nowhere else in the region.</b> It is counted city by city, '
+               'on <a href="../heat/">the heat page</a>, so no country has a '
+               'figure in this table. An empty row means we do not measure '
+               'there, not that the nights are ordinary.</p>'
+               % (n_c, "city" if n_c == 1 else "cities",
+                  _join(sorted(hc)))]
+    else:
+        out = ['<p class="rgnote"><b>Heat is not measured anywhere in Latin '
+               'America.</b> This column is empty because the instrument does '
+               'not reach here, not because the nights are ordinary.</p>']
 
     blind = [n for n in worst if fires[n]["state"] != "measured"]
     fire_note = ("<b>Fires reaches %d of these %d countries.</b> "
                  % (len(fm), tot))
     if blind:
         fire_note += (
-            "%d of the %d countries in the run above %s outside it, so "
+            "%s in the run above %s outside it, so "
             "some of the worst crop stress on this page sits where the "
             "fire instrument cannot see. That is a limit of our coverage "
             "and not a finding about those countries."
-            % (len(blind), len(worst), "is" if len(blind) == 1 else "are"))
+            % ("Every country" if len(blind) == len(worst) else
+               "%d of the %d countries" % (len(blind), len(worst)),
+               "is" if len(blind) in (1, len(worst)) else "are"))
     else:
         fire_note += ("Every country in the run above is inside it, so the "
                       "two instruments can be read against each other "
@@ -632,15 +679,38 @@ def render(root_prefix="../"):
         if len(run) > len(worst):
             worst = run
         run = []
-    quiet = [n for n in names
-             if fires[n]["state"] == "measured" and fires[n]["mult"] < 0.5]
+    # THE FIRE HALF NAMES COUNTRIES, NOT A REGION. It said "the southern
+    # half of the continent is having an unusually QUIET fire week" over a
+    # derived list, and by December the list was Argentina alone. A shape is
+    # a finding about one week; the furthest above and below are true of any.
+    fm = sorted((n for n in names if fires[n]["state"] == "measured"),
+                key=lambda n: -fires[n]["mult"])
+    above = [n for n in fm if fires[n]["mult"] >= 1.5][:3]
+    below = [n for n in reversed(fm) if fires[n]["mult"] <= 0.67][:3]
+    _x = lambda n: "%s at %.1f times" % (n, fires[n]["mult"])
+    fire_say = []
+    if above:
+        fire_say.append("furthest above their normal for this week of the "
+                        "year: " + _join([_x(n) for n in above]))
+    if below:
+        fire_say.append("furthest below: " + _join([_x(n) for n in below]))
+    fire_say = ("On fires, " + "; ".join(fire_say) + ". " if fire_say else
+                "On fires, every country we can place is near its normal for "
+                "this week of the year. ")
+    also = [n for n in names if _deep(n) and n not in worst]
 
+    from templates.region_map import heat_cities
+    hc = heat_cities()
     rows = []
     for iso, n in LATAM:
+        k = len(hc.get(n) or [])
         rows.append(
             "<tr><td class=\"cty\">%s</td>%s%s"
-            "<td class=\"n na\">not measured</td></tr>"
-            % (n, _cell(crops[n], "crops"), _cell(fires[n], "fires")))
+            "<td class=\"n na\">%s</td></tr>"
+            % (n, _cell(crops[n], "crops"), _cell(fires[n], "fires"),
+               "not measured" if not k else
+               "%d %s, no national figure" % (k, "city" if k == 1
+                                              else "cities")))
 
     _W = ("no", "One", "Two", "Three", "Four", "Five", "Six", "Seven",
           "Eight", "Nine", "Ten", "Eleven", "Twelve")
@@ -648,23 +718,15 @@ def render(root_prefix="../"):
             "worst crop years in 26."
             % (_W[len(worst)] if len(worst) < len(_W) else len(worst)))
     stand = (
-        "They run from %s to %s without a gap: %s. Each is "
-        "measured only against its own record. At the same moment the "
-        "southern half of the continent is having an unusually QUIET fire "
-        "week: %s %s below half their normal for this week of the "
-        "year. Both are findings. Neither is visible on a channel page, "
-        "which shows only what qualified, or on a country page, which "
-        "shows one place."
-        % (worst[0], worst[-1],
-           ", ".join(worst[:-1]) + " and " + worst[-1],
-           (", ".join(quiet[:-1]) + " and " + quiet[-1]) if len(quiet) > 1
-           else quiet[0],
-           "all sit" if len(quiet) > 2 else
-           ("both sit" if len(quiet) == 2 else "sits")))
+        "They run from %s to %s without a gap: %s. %sEach is "
+        "measured only against its own record. %s"
+        % (worst[0], worst[-1], _join(worst),
+           ("%s %s too. " % (_join(also), "is" if len(also) == 1 else "are"))
+           if also else "", fire_say))
 
     from templates.region_map import block as map_block, CSS as MAP_CSS
     body = """
-<p class="rgsec">Four instruments, one region, one week</p>
+<p class="rgsec">Four instruments, one region</p>
 __MAPS__
 __AMAZON__
 __FIRES_LIMIT__
@@ -687,7 +749,11 @@ __FLOOD_NOTE__
     body = body.replace("__AMAZON__", _amazon_2015())
     body = body.replace("__MAPS__", map_block(root_prefix))
 
-    css = (CSS.replace("__D__", T.FONT_DATA)
+    # No body rule and a :root with doubled braces: from August to December
+    # this page ran without its colours, its paper or its text face.
+    css = ("body{margin:0;background:var(--paper);color:var(--ink);"
+           "font-family:'%s',Georgia,serif}\n" % T.FONT_PROSE
+           + CSS.replace("__D__", T.FONT_DATA)
            + MAP_CSS.replace("__D__", T.FONT_DATA) + sub_css()
            + SITE_MASTHEAD_CSS)
     return """<!doctype html>
@@ -700,7 +766,7 @@ __FLOOD_NOTE__
 <title>Latin America | The Long Swell</title>
 <style>
 %s
-:root {{ {vars} }}
+:root { {vars} }
 </style>
 </head>
 <body>

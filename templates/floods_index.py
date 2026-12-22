@@ -287,7 +287,8 @@ carries its own reading of how concentrated its fortnight was.</p>
 <title>Floods | The Long Swell</title>
 <style>
 %s
-:root {{ {vars} }}
+:root { {vars} }
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Spectral',Georgia,serif}
 </style>
 </head>
 <body>
