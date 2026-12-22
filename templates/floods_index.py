@@ -218,11 +218,13 @@ def render(root_prefix="../", today="2026-08-30"):
     # page that would rot silently, because a new piece changes it and
     # nothing would fail.
     n = len(pieces)
+    # BASINS, NOT PIECES: Juba and Shabelle has three windows.
+    nb = len({p["region"] for p in pieces})
     _W = ("no", "One", "Two", "Three", "Four", "Five", "Six", "Seven",
           "Eight", "Nine", "Ten")
-    word = _W[n] if n < len(_W) else str(n)
+    word = _W[nb] if nb < len(_W) else str(nb)
     lede = ("%s river basin%s measured against %s own record."
-            % (word, "" if n == 1 else "s", "its" if n == 1 else "their"))
+            % (word, "" if nb == 1 else "s", "its" if nb == 1 else "their"))
 
     assessed = sum(1 for p in pieces
                    if _extent_state(p) not in ("not assessed", ""))

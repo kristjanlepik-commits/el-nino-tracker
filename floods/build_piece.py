@@ -78,6 +78,8 @@ def _window_words(w):
     if a[:7] == b[:7]:
         return "%d to %d %s %s" % (int(a[8:10]), int(b[8:10]),
                                    MONTHS[int(b[5:7]) - 1], b[:4])
+    if a[:4] == b[:4]:
+        return "%s to %s" % (_pretty(a)[:-5], _pretty(b))
     return "%s to %s" % (_pretty(a), _pretty(b))
 
 
@@ -680,7 +682,18 @@ def _extent_piece(payload, rain, extent, today):
     definition = basis.get("value_definition") or basis.get("value_means") or ""
     unit = "flooded pixel-days" if "pixel-days" in definition else "value"
 
-    if ratio and ordinal:
+    # BELOW THE MEDIAN HAS ITS OWN HEADLINE (FLO, 22 Dec: 0.83x and 0.56x).
+    # The sentences below were written for October's 2.07x, and would have
+    # printed "0.6 times the usual standing water, the 17th most in 24 years",
+    # which reads as a lot. The last one said "more than usual" whatever the
+    # value was.
+    below = x < 1
+    if below:
+        claim = ("Satellites saw less standing water than usual across the "
+                 "%s from %s%s."
+                 % (lab, window, ": %d%% of the median for the same %d days"
+                    % (round(x * 100), ndays) if ratio else ""))
+    elif ratio and ordinal:
         claim = ("Satellites saw %.1f times the usual standing water across "
                  "the %s from %s, the %s most in %s years of the same %d days."
                  % (x, lab, window, _nth(rank), of, ndays))
@@ -695,13 +708,23 @@ def _extent_piece(payload, rain, extent, today):
              % (window, ndays, first)]
     if ratio and ordinal:
         stand.append("That is %.2f times the median and the %s highest of the "
-                     "%s years compared." % (x, _nth(rank), of))
+                     "%s years compared%s."
+                     % (x, _nth(rank), of,
+                        # FLO's classification, never inferred from the rank.
+                        ", which is within the normal range"
+                        if find.get("claim") == "normal" else ""))
     if unit == "flooded pixel-days":
         stand.append("The measure is flooded pixel-days: each 250 m square "
                      "counts once for every day it shows water, so it combines "
                      "how much water there was and how long it stayed.")
-    stand.append("This measures water seen from orbit, not flood damage, and "
-                 "cloud hid part of the region at the peak.")
+    # WHAT THE SATELLITE SAW COMES FROM THE PAYLOAD. "Cloud hid part of the
+    # region at the peak" was typed for 1 to 21 October and is false for the
+    # two windows after it. The share is true of every window; where cloud
+    # fell on a peak, FLO's own note says so and leads the body.
+    seen = (extent.get("observability") or {}).get("current")
+    stand.append("This measures water seen from orbit, not flood damage."
+                 + (" On average the satellite could see %d%% of the region."
+                    % round(seen * 100) if seen is not None else ""))
 
     rows = [{
         "name": "Flood extent",
@@ -723,13 +746,20 @@ def _extent_piece(payload, rain, extent, today):
         "region": lab,
         "window": window,
         "measured": "published " + _pretty(today),
+        # "This event has closed" asserts an event. Extent pieces report a
+        # window, and two of the first three found less water than usual.
         "staleness": _staleness(payload["window"], today).replace(
-            "The rain fell", "The water was measured"),
+            "This event has closed. The rain fell",
+            "This window has closed. The water was measured").replace(
+            "a record of what happened", "a record of those weeks"),
+        # Below the median there is no "this water" to ask about, so the
+        # gauge reading stands on its own.
         "corroboration": (
+            "" if state != "unknown" else
+            _full_stop(corr.get("detail", "")) if below else
             "Whether this water is a flood has not been established. %s "
             "Our own instruments measure rainfall and flood extent, and "
-            "neither can answer it." % _full_stop(corr.get("detail", ""))
-            if state == "unknown" else ""),
+            "neither can answer it." % _full_stop(corr.get("detail", ""))),
         "path": "/floods/%s-%s/" % (payload["region_id"],
                                     payload["window"]["end"]),
         "claim": claim,
