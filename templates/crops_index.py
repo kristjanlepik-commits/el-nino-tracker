@@ -1042,10 +1042,19 @@ def _freshness(doc) -> str:
     # moves; the number is the fact a reader can check. A range alone is a
     # bare rank with no series behind it.
     #
-    # The 9 and the 18 are typed here and should not stay that way. They
-    # are a property of the source rather than of a season, so they belong
-    # in the crops payload; asked, and this carries them until CRO answers.
+    # The range is Crops' (publication_cadence.age_days). It was typed here
+    # as 9 to 18, stated as always true, and was false from the day ASAP
+    # went offline in December (tls-internal#53): "normally", and past the
+    # top of the range the page says so.
     age = _days_since(newest)
+    rng = (doc.get("publication_cadence") or {}).get("age_days") or {}
+    lo, hi = rng.get("floor"), rng.get("peak")
+    normal = ("" if lo is None or hi is None else
+              f", which normally puts it {lo} to {hi} days back depending "
+              f"where the cycle sits")
+    late = (" It is further back than that now, because nothing newer has "
+            "reached us from the source."
+            if hi is not None and age is not None and age > hi else "")
     age_txt = ("" if age is None else
                ", today" if age == 0 else ", yesterday" if age == 1 else
                f", {age} days ago")
@@ -1053,8 +1062,7 @@ def _freshness(doc) -> str:
             f'{h(_dekad_end(newest))}{age_txt}.{behind}</p>'
             f'<p class="fresh"><strong>Crops is the confirming '
             f'instrument.</strong> It is never more than one publication '
-            f'behind its source, which puts it 9 to 18 days back depending '
-            f'where the cycle sits. It answers how a season compares with '
+            f'behind its source{normal}.{late} It answers how a season compares with '
             f'twenty-six others, not what happened yesterday.</p>')
 
 
