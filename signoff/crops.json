@@ -1,10 +1,10 @@
 {
   "channel": "crops",
-  "approved_hash": "927be0a102a66cc12396c099f42ce6ae24986608d19e65fff3dd5c69bd30a85f",
-  "approved_commit": "ab64dc3ec027de89cd6772221ff8977937978f5d",
-  "approved_at": "2026-11-12T02:04:26+00:00",
+  "approved_hash": "0f3679be37dcaf31683194ed7732dab28f54e70ce7e132f184a655c953cc6918",
+  "approved_commit": "5a56a8aaff484619e8eb730daeeb67d37191b8ac",
+  "approved_at": "2026-12-22T14:42:59+00:00",
   "approved_by": "TLS Crops",
-  "note": "Reviewed ab64dc3e on unchanged templates (crops_index a8d308cd, crops_country c414d55b): dekad 2026-10-21 rebuilt on ASAP's revised values, payload and history from one pull. Index lead now Sudan 'Twelve of Sudan's 18... Seven in all. A typical year has three.'; Burundi page and timeline agree at 10 of 18 through October. Approved as it stands. Separately reported to design, not a condition: crops_country.py:360 says the dekads were 'picked rather than derived', which the history file has declared false since the window became the calendar year.",
+  "note": "Reviewed the 2026-11-21 build at 5a56a8aa (templates incl. design's 75a42a4d, payload cd152d32 with bound 45 at cdca4560, D-393). All 165 country pages built; old 'highest in any previous year' wording on none; all 56 record claims state the payload's all-time prior_max and year, same as the index. Approved as it stands. Separate, not a condition: tls-internal#53.",
   "inputs": [
     "crops/build_country_pages.py",
     "crops/build_page.py",
