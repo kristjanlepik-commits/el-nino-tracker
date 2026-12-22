@@ -2352,7 +2352,14 @@ def build_stress(catalogue: dict, allow_mixed: bool = False) -> dict:
         # It fires on a missed ASAP cycle and on a source running late,
         # which is correct: being level with a slow publisher is not a
         # defence.
-        "max_data_age_days": 30,
+        #
+        # TEMPORARILY 45, D-393 (2026-12-22). ASAP went offline (503 on
+        # every endpoint) after publishing 2026-11-21, and the 30-day
+        # bound then withheld that dekad while the D-028 rollback kept
+        # readers on 2026-10-21, which is older. Kristjan: "get all data
+        # up to date". 45 from the 11-21 label runs to 5 January 2027.
+        # Return this to 30 on the first new dekad after ASAP is back.
+        "max_data_age_days": 45,
         "max_data_age_measured_from": "the dekad label. 21 days of "
                                       "reader relevance past the window "
                                       "close, plus the 9 days from label "
