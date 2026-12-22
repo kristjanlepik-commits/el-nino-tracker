@@ -357,11 +357,16 @@ def _sequence_block(p):
         '<span><i class="sqsw thin"></i>too few regions reporting to say</span>'
         '<span><i class="sqsw none"></i>not reported</span></div>'
         '%s'
-        '<p class="note">These %d dekads were picked rather than derived. A '
-        'shorter window changes which peak looks like the first, and a '
-        'sequence visible inside a window may not exist outside it.</p>'
+        # The history file's own _window: every dekad of the calendar year up
+        # to the published one, bounded at the left by the year boundary. It
+        # was a picked window of 12 once, and this line outlived that. Both
+        # ends are named from the file: it can lag the page's own dekad.
+        '<p class="note">These %d dekads are every one from %s '
+        'to %s. A season that began last year is cut at the '
+        'left, and a sequence visible inside a window may not exist outside '
+        'it.</p>'
         % (" dense" if len(deks) > 14 else "",
-           body, scale, drvblock, len(deks)))
+           body, scale, drvblock, len(deks), _when(deks[0]), _when(deks[-1])))
 
 
 def _region_counts_block(p):
@@ -1044,10 +1049,21 @@ def render(country: dict, root_prefix: str = "../../") -> str:
                  if units == 1 else
                  f"{len(lows)} of {units} crop regions in {name} are at "
                  f"their worst on record for this point in the season.")
-        if cb.get("recent_max") is not None:
-            stand += (f" Its highest in any previous year was "
-                      f"{cb['recent_max']}, on a recent average of "
-                      f"{cb['recent_mean']:g}.")
+        # THE INDEX'S OWN SENTENCE, not a second one (tls-internal#52). This
+        # printed chance_baseline.recent_max, the worst of 2014-2025, as "its
+        # highest in any previous year", and understated the record on 118 of
+        # 165 countries: Sudan's page said 1 while the index said two, in
+        # 2009. The index had been fixed on 28 Oct and this copy had not, so
+        # there is now one sentence and it cannot be fixed in one place only.
+        # Not on a single-region country, where a count of regions past its
+        # worst can only be nought or one and says nothing.
+        if units != 1 and (cb.get("prior_max") is not None
+                           or cb.get("recent_max") is not None):
+            from templates.crops_index import _previous_worst
+            stand += " " + _previous_worst(cb)
+            if cb.get("prior_max") and cb.get("recent_mean") is not None:
+                stand += (f" The average over the last twelve years is "
+                          f"{cb['recent_mean']:g}.")
     else:
         lead = []
         # The adjusted rank where the control says the raw one is inflated,
