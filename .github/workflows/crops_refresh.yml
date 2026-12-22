@@ -52,11 +52,19 @@ jobs:
     # the job after the fix, at the finish line, discarding a completed
     # download: the same failure the fires job had in July, where a 60
     # minute cap sat under a 63 minute worst case.
-    timeout-minutes: 120
+    timeout-minutes: 150   # pulls have taken 105; the timelines add up to ~10
     permissions:
       contents: write
+      issues: write      # the pipeline alert (open_alert_issue.sh)
     steps:
+      # Full history, and check_pipeline.py below depends on it: it reads the
+      # payload at the APPROVED commit from git. On the default one-commit
+      # checkout that lookup fails, the check skips it silently, and it
+      # prints "up to date" (reproduced 2026-12-22, with readers 40 days
+      # behind the payload).
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -193,3 +201,49 @@ jobs:
             echo "dekad that moves a country's figures. CRO and product may"
             echo "want one."
           } >> "$GITHUB_STEP_SUMMARY"
+
+      # Country-page timelines (tls-internal#51). Nothing ran this, so they
+      # froze at 2026-10-21. AFTER the payload commit on purpose: it is slow
+      # and reads the same cache, and a failure or timeout here must not
+      # discard a payload that took over an hour to pull.
+      - name: Rebuild the country timelines
+        id: history
+        if: steps.probe.outputs.pull == 'true'
+        timeout-minutes: 25
+        run: |
+          set -e
+          python crops/build_history.py
+          git add crops/data/regions_at_record_history.json
+          if git diff --cached --quiet; then
+            echo "Timelines unchanged."
+          else
+            git commit crops/data/regions_at_record_history.json \
+              -m "crops: country timelines to ${{ steps.probe.outputs.newest }}"
+            bash scripts/push_retry.sh main
+          fi
+
+      # Is the page keeping up with the payload, and the payload with ASAP?
+      # Daily, and always(): the days with no new dekad are when a held
+      # sign-off goes unnoticed. qa.yml also runs this script, but red there
+      # reaches nobody (tls-internal#51, five weeks unnoticed). A finding
+      # opens one alert issue, later days comment on it, and a clean day
+      # closes it (D-361: an open alert is a live problem).
+      - name: Check the crops pipeline and route the finding
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Crops pages are behind their data"
+          set +e
+          out=$(python crops/check_pipeline.py 2>&1); code=$?
+          set -e
+          echo "$out"
+          if [ $code -ne 0 ]; then
+            bash scripts/open_alert_issue.sh "$title" \
+              "$(echo "$out" | sed 's/^::error:://' | tail -3 | tr '\n' ' ') Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          else
+            for n in $(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+                         --jq ".[] | select(.title == \"$title\") | .number"); do
+              gh issue close "$n" -c "$(echo "$out" | tail -1) Closed by crops_refresh."
+            done
+          fi
