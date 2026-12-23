@@ -202,7 +202,9 @@ jobs:
       - name: Commit the published pages
         if: always() && steps.publish.outcome != 'skipped'
         run: |
-          git add docs/
+          # country_archive.json is rewritten by publish_all with the pages
+          # it lists; adding docs/ alone dropped it every run (Fires).
+          git add docs/ fires/data/country_archive.json
           if ! git diff --cached --quiet; then
             git commit -m "site: publish after weekly brief $(date -u +'%Y-%m-%d')"
             bash scripts/push_retry.sh main
