@@ -76,6 +76,7 @@ sentence: vegetation here usually tracks water availability.
 """
 from __future__ import annotations
 
+import json
 import math
 import sys
 from collections import Counter
@@ -978,6 +979,15 @@ def _trajectory(cb: dict, place: str) -> str:
             f'each year since {years[0]}">' + "".join(out) + "</svg>")
 
 
+def _newest_published():
+    """The newest dekad our daily probe has seen published, or None."""
+    try:
+        return json.loads((ROOT / "crops" / "data" / "publication_log.json")
+                          .read_text()).get("newest_published")
+    except (OSError, ValueError):
+        return None
+
+
 def _freshness(doc) -> str:
     """What the page is actually looking at, and how old it is.
 
@@ -1053,9 +1063,14 @@ def _freshness(doc) -> str:
     lo, hi = rng.get("floor"), rng.get("peak")
     normal = ("" if lo is None or hi is None else
               f" It normally runs {lo} to {hi} days behind.")
-    late = (" It is further back now: nothing newer has reached us from the "
-            "source."
-            if hi is not None and age is not None and age > hi else "")
+    # WHY it is late has two answers. Until 22 December three newer dekads had
+    # arrived and were waiting on our own sign-off, and "nothing newer has
+    # reached us" would have blamed the source. The probe log says which.
+    late = ""
+    if hi is not None and age is not None and age > hi:
+        late = (" It is further back now: nothing newer has reached us from "
+                "the source." if _newest_published() == newest else
+                " It is further back now.")
     age_txt = ("" if age is None else
                ", today" if age == 0 else ", yesterday" if age == 1 else
                f", {age} days ago")
