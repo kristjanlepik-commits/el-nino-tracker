@@ -97,6 +97,10 @@ STEPS = [
     ("heat channel", [PY, "design/make_heat_index.py"]),
     ("heat city pages", [PY, "design/make_city_pages.py"]),
     ("fires country pages", [PY, "fires/build_country_pages.py"]),
+    # Straight after: it lists the pages in country_archive.json, which the
+    # step above rewrites. No step until 2026-12-23, so /fires/countries/
+    # stood at 29 August (design).
+    ("fires country list", [PY, "templates/fires_archive.py"]),
     # MISSING UNTIL 2026-08-09, and the omission was invisible because a
     # page that is never rebuilt looks exactly like a page that does not
     # need rebuilding. Every other channel's country pages were here; the
@@ -131,6 +135,9 @@ CHANNEL_OF_STEP = {
     "shell": "shell",
     "fires index": "fires",
     "fires country pages": "fires",
+    # Its own scope: a crash in one list page must not roll back the
+    # daily fires pages (D-289).
+    "fires country list": "fires list",
     "crops index": "crops",
     "crops country pages": "crops",
     "heat channel": "heat",
@@ -148,6 +155,7 @@ CHANNEL_OF_STEP = {
 # country pages were once missing from restore entirely, D-028).
 CHANNEL_PATH_PREFIXES = {
     "fires": "docs/fires/",
+    "fires list": "docs/fires/countries/",
     "crops": "docs/crops/",
     "heat": "docs/heat/",
     "notes": "docs/notes/",
