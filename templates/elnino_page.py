@@ -29,6 +29,7 @@ on each of the three occasions it shipped.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -179,6 +180,38 @@ def _rung_rows(headline):
                 f'{_bar(mid)}<span class="v">{mid}<span class="u">%</span></span>'
                 f'<span class="note">{h(note)}</span></div>')
     return out
+
+
+def _ladder_change(brief_date, headline):
+    """Why the ladder moved since last week's issue, or "" when it did not.
+
+    Kristjan, 2026-12-14: "we should also add a commentary if the ladder
+    changes." The sentences are run_brief._ladder_change_line's, in Editor's
+    wording (copy/ladder_change.md). It says "since last week", so it reads
+    the snapshot exactly seven days back and stays silent if there is none.
+    It also stays silent if the ladder on this page shows another figure for
+    the rung it names, and an error here never takes the page down.
+    """
+    try:
+        from datetime import timedelta
+        import run_brief as _R
+        prev, curr = (json.loads((ROOT / "snapshots" / f"{d.isoformat()}.json")
+                                 .read_text())
+                      for d in (brief_date - timedelta(days=7), brief_date))
+        line = _R._ladder_change_line(curr, prev)
+        m = re.search(r"above \+([\d.]+) \u00b0C is now (\d+)%", line)
+        if not m:
+            return ""
+        shown = {f"{_threshold_of(k):.1f}": _clamp(b.get("mid"))
+                 for k, b in (headline or {}).items()
+                 if _threshold_of(k) is not None and not _is_retired(k, b)}
+        if str(shown.get(m[1])) != m[2]:
+            return ""
+        line = h(line).replace(" \u00b0C", "&nbsp;\u00b0C")
+        return f'<p class="lede moved">{line}</p>'
+    except Exception as e:                                    # noqa: BLE001
+        print(f"  elnino: ladder change line left out ({e!r})")
+        return ""
 
 
 # "Three rungs." was typed; the ladder now counts itself (Science,
@@ -699,6 +732,7 @@ h1{{font-weight:400;font-size:40px;line-height:1.1;letter-spacing:-.018em;
  letter-spacing:.22em;text-transform:uppercase;color:var(--ink);
  margin:0;font-weight:500}}
 .lede{{margin:12px 0 18px;max-width:62ch;text-wrap:pretty}}
+.lede.moved{{color:var(--ink)}}
 .aside{{font-family:"{T.FONT_DATA}",monospace;font-size:12px;
  color:var(--ink-faint);margin:14px 0 0}}
 .tag:not(.issue-full *){{font-family:"{T.FONT_DATA}",monospace;font-size:9.5px;
@@ -841,7 +875,7 @@ figure:not(.issue-full *) img{{width:100%;height:auto;display:block}}
 <div class="sec"><h2>02 &middot; Outlook</h2>
 <p class="lede">{_RUNG_WORDS.get(outlook.count('class="r wide"'), "The")} rungs. A rung retires when it reaches the display
 bound rather than when someone edits this page.</p>
-{outlook}</div>
+{_ladder_change(brief_date, headline)}{outlook}</div>
 
 <div class="sec"><h2>03 &middot; Trajectory</h2>
 <p class="lede">Every event year against this one, with the forecast fan
