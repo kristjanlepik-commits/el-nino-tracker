@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# research/: push after every commit, and fail LOUDLY.
+# 63 commits from every chat sat unpushed from 12 to 26 November 2026:
+# big pushes failed with "RPC failed; HTTP 400" and quiet push commands hid
+# it. Approved by Kristjan 2026-12-23. Never blocks the commit itself.
+# INSTALL (in research/): git config core.hooksPath ../scripts/githooks_research
+unset GIT_DIR GIT_INDEX_FILE GIT_WORK_TREE GIT_PREFIX
+root="$(git rev-parse --show-toplevel 2>/dev/null)" && cd "$root" || exit 0
+[ "$(git symbolic-ref --short HEAD 2>/dev/null)" = main ] || exit 0
+gd="$(git rev-parse --absolute-git-dir)"
+for m in rebase-merge rebase-apply MERGE_HEAD CHERRY_PICK_HEAD; do [ -e "$gd/$m" ] && exit 0; done
+here="$(cd "$(dirname "$0")" && pwd)"
+for i in 1 2 3; do
+  why=$(bash "$here/../sync_tree.sh" "$root" 2>&1)
+  err=$(git push origin main 2>&1) && exit 0
+done
+{
+  echo "!!! research/ PUSH FAILED: $(git rev-list --count origin/main..HEAD) commit(s) are on this laptop only."
+  echo "!!! No other chat can see them. ${why:+$why. }$(echo "$err" | grep -v '^hint' | tail -1)"
+} >&2
+exit 0
