@@ -330,7 +330,7 @@ def _three_cat_new_page(page_text: str, labels: list) -> tuple[dict, dict]:
             continue
         # "Neutral remains the leading category in JAS (52%) and ASO (45%),
         # while the chance of La Nina rises to 34% by ASO" (December 2026):
-        # a season gets a triple only when neutral AND La Nina are both stated.
+        # El Nino is the remainder only when neutral AND La Nina are both stated.
         neu_by = dict(re.findall(r"\b(" + tri + r")\s*\((\d{1,3})\s*%\)", sent)) \
             if re.search(r"neutral", sent, re.I) else {}
         la_by = {t: v for v, t in re.findall(
@@ -341,6 +341,12 @@ def _three_cat_new_page(page_text: str, labels: list) -> tuple[dict, dict]:
                     n_, l_ = int(nv), int(la_by[t])
                     out[by_tri[t]] = (l_, n_, max(0, 100 - n_ - l_))
                     basis[by_tri[t]] = "stated: neutral %d%%, La Nina %d%%" % (n_, l_)
+                else:
+                    # Only neutral is stated: keep it and leave the other two
+                    # as None, never guessed. Dropping the season instead
+                    # reads as lost data to qa_check (2026-12-24).
+                    out[by_tri[t]] = (None, int(nv), None)
+                    basis[by_tri[t]] = "stated: neutral %d%% only" % int(nv)
             continue
         pairs = re.findall(r"(\d{1,3})\s*%\s*in\s+(" + tri + r")\b", sent)
         if pairs and "probab" in sent.lower():
