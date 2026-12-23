@@ -1381,6 +1381,64 @@ def rate_count_baseline(panels: list, doy: int, cur_year: int) -> dict:
     return out
 
 
+# A dekad first seen more than one full cycle after its window closed is a
+# stall, not the cycle: normal publication has run 3 to 9 days.
+STALL_AFTER_DAYS = 10
+
+
+def measured_age_days(log=None) -> dict:
+    """How old the newest observation normally is, from publication_log.json.
+
+    TYPED AS 9 TO 19 UNTIL 2026-12-23, AND WRONG. That was one July
+    dekad's lag of 9 plus a ten-day cycle, and it stayed typed while the
+    probe log collected the real answer: 3 to 15 across the next twelve
+    dekads. The crops page quoted it to readers throughout.
+
+    The age is at its floor the day a dekad is first seen and at its peak
+    the day before the next one is. Stalls are left out by rule, so the
+    December 2026 outage does not turn "normally" into a month.
+    """
+    if log is None:
+        log = json.loads((HERE / "data" / "publication_log.json").read_text())
+    seen = []
+    for key, e in sorted(log["dekads"].items()):
+        if not e.get("published") or e.get("backfilled"):
+            continue
+        label = pd.Timestamp(key)
+        close = (label + pd.offsets.MonthEnd(0) if label.day == 21
+                 else label + pd.Timedelta(days=9))
+        first = pd.Timestamp(e["first_seen"][:10])
+        seen.append((label, close, first, (first - close).days))
+    floors, peaks, stalls = [], [], 0
+    for i, (label, close, first, lag) in enumerate(seen):
+        if lag > STALL_AFTER_DAYS:
+            stalls += 1
+            continue
+        floors.append(lag)
+        # Only the very next dekad ends this one's turn as the newest.
+        if (i + 1 < len(seen) and seen[i + 1][0] == close + pd.Timedelta(days=1)
+                and seen[i + 1][3] <= STALL_AFTER_DAYS):
+            peaks.append((seen[i + 1][2] - close).days - 1)
+    if not floors or not peaks:
+        return {}
+    return {"age_days": {
+        "floor": min(floors), "peak": max(peaks),
+        "median_floor": float(np.median(floors)),
+        "median_peak": float(np.median(peaks)),
+        "n_dekads": len(floors), "n_stalls_excluded": stalls,
+        "basis": "measured, from first_seen in crops/data/publication_log"
+                 ".json. first_seen is when our daily probe first saw a "
+                 "dekad, so the floor can read up to a day high.",
+        "means": "the age of the newest observation CYCLES. It is at the "
+                 "floor the day a dekad publishes and grows by one each "
+                 "day until the next lands, roughly ten days later. "
+                 "Quoting the floor as the property is the error "
+                 "corrected in D-148.",
+        "is_not": "how old a reader's page is. A dekad waits for sign-off "
+                  "after it lands, and that wait is ours, not ASAP's.",
+    }}
+
+
 def build_stress(catalogue: dict, allow_mixed: bool = False) -> dict:
     # Loaded once. crop_areas() reads a 131 MB zip's attribute table, so
     # doing it per country would read it 168 times.
@@ -2488,22 +2546,7 @@ def build_stress(catalogue: dict, allow_mixed: bool = False) -> dict:
             "publications_per_year": 36,
             "publishes_on": "the 1st, 11th and 21st of each month",
             "window_days": "10, except the 21st which runs to month end",
-            "observed_lag_days": {
-                "2026-07-21": {"value": 9, "basis": "measured: window "
-                               "closed 31 July, first seen published "
-                               "2026-08-09 by crops/probe_asap.py"},
-                "2026-07-11": {"value": 8, "basis": "UPPER BOUND, not a "
-                               "measurement: present in a cache pull "
-                               "dated 28 July, so published by then"},
-            },
-            "age_days": {
-                "floor": 9, "peak": 19,
-                "means": "the age of the newest observation CYCLES. It "
-                         "is at the floor the day a dekad publishes and "
-                         "grows by one each day until the next lands, "
-                         "roughly ten days later. Quoting the floor as "
-                         "the property is the error corrected in D-148.",
-            },
+            **measured_age_days(),
             "_render": "the CURRENT age must be computed at render from "
                        "`dekad` against today, never stored. A stored "
                        "age is wrong the day after it is written.",

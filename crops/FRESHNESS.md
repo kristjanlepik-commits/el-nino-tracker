@@ -237,6 +237,12 @@ Added 2026-08-11, after product ratified D-145 on the reading that ASAP
 "now delivers at 9 days" and Kristjan re-decided it as D-148 once the
 range was measured.
 
+**CORRECTED 2026-12-23: the range is 3 to 15 days, not 9 to 18.** The table
+below projects from one July dekad that took 9 days to publish. Thirteen
+dekads timed since give a floor of 3 to 5 (9 only that once) and a peak of
+12 to 15. `measured_age_days()` in `build_data.py` now computes it from
+`publication_log.json`; quote the payload, not this table.
+
 **The age of the newest observation is not a number, it is a range.** A
 dekad stays newest for ten days until the next publishes, so:
 
