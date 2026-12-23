@@ -28,7 +28,8 @@ active editor, because editing does not advance the dekad.
 
 Exit codes follow the repo convention:
     0  up to date, or behind for fewer than GRACE_DAYS
-    1  a newer dekad has been published and not taken for too long
+    1  a newer dekad has been published and not taken for too long, or
+       the source has not answered for too long to know
 """
 import datetime as dt
 import json
@@ -45,6 +46,14 @@ LOG = HERE / "data" / "publication_log.json"
 # and far tighter than the 20-day publication-stall rule, which is about
 # the SOURCE stopping rather than us failing to collect.
 GRACE_DAYS = 3
+
+# LAST DAY of an outage the source has ANNOUNCED, or None. Inside it an
+# unanswered probe is reported and is not an error, because an alert
+# nobody can act on teaches people to ignore alerts. After it, silence is
+# an error again on the next run. JRC's notice, read 2026-12-23:
+# "temporarily unavailable until 3 January (inclusive)",
+# joint-research-centre.ec.europa.eu/temporary-unavailability-services_en
+ANNOUNCED_OUTAGE_UNTIL = dt.date(2027, 1, 3)
 
 
 SIGNOFF = HERE.parent / "signoff" / "crops.json"
@@ -110,6 +119,25 @@ def main() -> int:
     if not newest:
         print("crops pipeline: publication log records nothing published")
         return 0
+    # SILENCE IS NOT "NOTHING NEW". From 2026-12-09 every probe failed and
+    # this printed "up to date" for two weeks, because newest_published is
+    # the last thing ASAP told us and says nothing about when. A day's
+    # failure is ordinary, so it only bites past GRACE_DAYS.
+    if newest <= held and log.get("last_answered"):
+        last = dt.datetime.fromisoformat(log["last_answered"]).date()
+        silent = (dt.date.today() - last).days
+        if silent > GRACE_DAYS:
+            msg = (f"crops pipeline: CANNOT TELL whether {held} is the newest "
+                   f"dekad. ASAP last answered on {last}, {silent} days ago")
+            if (ANNOUNCED_OUTAGE_UNTIL
+                    and dt.date.today() <= ANNOUNCED_OUTAGE_UNTIL):
+                print(f"::warning::{msg}. Announced outage, until "
+                      f"{ANNOUNCED_OUTAGE_UNTIL} inclusive.")
+                return 0
+            print(f"::error::{msg}, and no announced outage covers today. "
+                  f"Open the ASAP site and read what it says. Owner CROPS.")
+            return 1
+
     if newest <= held:
         print(f"crops pipeline: up to date, holding {held}, "
               f"newest published {newest}")

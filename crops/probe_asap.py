@@ -121,7 +121,7 @@ def main() -> int:
             "them. Ages are meaningful only for dekads first seen after "
             "this run.")
 
-    newest, failures = None, 0
+    newest, failures, answered = None, 0, False
     for d in dekads_around(today, back=args.back):
         key = f"{d:%Y-%m-%d}"
         if seen.get(key, {}).get("published"):
@@ -132,6 +132,7 @@ def main() -> int:
             failures += 1
             print(f"  {key}  PROBE FAILED (not recorded as unpublished)")
             continue
+        answered = True
         if ok:
             # first_seen is only written once, ever.
             seen.setdefault(key, {})
@@ -168,6 +169,12 @@ def main() -> int:
 
     log["dekads"] = seen
     log["last_probed"] = now
+    # WHEN THE SOURCE LAST ANSWERED, which last_probed does not say. ASAP
+    # went silent on 2026-12-09 and last_probed advanced every day after
+    # it, so "newest published 2026-11-21" read as a fact about ASAP when
+    # it was only the last thing we had heard. check_pipeline reads this.
+    if answered:
+        log["last_answered"] = now
     log["newest_published"] = newest
 
     if newest:
