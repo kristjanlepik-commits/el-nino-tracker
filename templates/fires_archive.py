@@ -255,3 +255,17 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def main():
+    """Write docs/fires/countries/index.html. Does not fetch. Must run AFTER
+    fires/build_country_pages.py, which rewrites country_archive.json: this
+    page had no step in publish_all.py and stood at 29 August until 23 Dec."""
+    out = ROOT / "docs" / "fires" / "countries" / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(render(root_prefix="../../"))
+    print("wrote %s" % out.relative_to(ROOT))
+
+
+if __name__ == "__main__":
+    main()
