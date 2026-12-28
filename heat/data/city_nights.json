@@ -23,14 +23,14 @@
    "of_cities": 54,
    "not_elevated": [
     "Parana",
+    "Laboulaye",
     "Salta",
-    "Santiago del Estero",
-    "Laboulaye"
+    "Helsinki"
    ],
    "framing_rule": "NEVER phrase this as a universal. No 'none', 'not one', 'every' or 'all'. Two such claims have already gone false here as the set grew, and both read as verified while being wrong. State the count and let the reader see the table.",
    "why_counts": "A count is checkable against the cities listed beside it and survives the set changing. A universal claim is a slogan that has to be re-proved every time a city is added, and nothing in the pipeline re-proves it."
   },
-  "records": 17,
+  "records": 18,
   "of_cities": 54,
   "record_cities": [
    "Algiers",
@@ -46,6 +46,7 @@
    "Munich",
    "Paris",
    "Rome",
+   "Salta",
    "Strasbourg",
    "Stuttgart",
    "Toulouse",
@@ -98,8 +99,8 @@
   "headline_requires_baseline": true,
   "baseline": {
    "recomputed": {
-    "median_year": 1,
-    "mean_year": 3.36,
+    "median_year": 2,
+    "mean_year": 3.42,
     "worst_year_on_record": {
      "year": 2003,
      "cities": 28
@@ -116,7 +117,7 @@
    }
   },
   "may_say_worst_on_record": false,
-  "may_say_worst_note": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable.",
+  "may_say_worst_note": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable.",
   "may_not_say": "2026 is NOT the worst year on this measure. 2003 produced 12 on the same to-date basis and is inside living memory for this readership.",
   "may_not_say_note": "Curated text, retained. Where it disagrees with may_say_worst_on_record above, the COMPUTED field wins: that one regenerates and this one does not.",
   "the_better_story": "Three of the four worst years on this measure are the last four years. A pattern rather than an event.",
@@ -156,7 +157,7 @@
   "headline_requires_baseline": true,
   "baseline": {
    "median_year": 1,
-   "mean_year": 2.72,
+   "mean_year": 2.78,
    "worst_year_on_record": {
     "year": 2003,
     "cities": 19
@@ -188,16 +189,16 @@
     "day_percentile": 1.4
    },
    {
-    "city": "Salta",
-    "day_percentile": 19.7
-   },
-   {
-    "city": "Santiago del Estero",
-    "day_percentile": 33.8
-   },
-   {
     "city": "Laboulaye",
     "day_percentile": 44.7
+   },
+   {
+    "city": "Salta",
+    "day_percentile": 47.9
+   },
+   {
+    "city": "Helsinki",
+    "day_percentile": 48.2
    }
   ],
   "mechanism": null,
@@ -570,8 +571,8 @@
      "lat": -24.85,
      "lon": -65.483,
      "coord_source": "GHCN",
-     "day_percentile": 19.7,
-     "night_percentile": 97.2,
+     "day_percentile": 47.9,
+     "night_percentile": 100.0,
      "night_metric_holds": false
     },
     {
@@ -579,8 +580,8 @@
      "lat": -27.767,
      "lon": -64.3,
      "coord_source": "GHCN",
-     "day_percentile": 33.8,
-     "night_percentile": 29.6,
+     "day_percentile": 60.6,
+     "night_percentile": 43.7,
      "night_metric_holds": true
     },
     {
@@ -961,7 +962,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -980,11 +981,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -1947,7 +1948,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -1966,11 +1967,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -2555,7 +2556,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -2574,11 +2575,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -3163,7 +3164,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -3182,11 +3183,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -3740,7 +3741,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -3759,11 +3760,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -4330,7 +4331,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -4349,11 +4350,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -4896,7 +4897,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -4915,11 +4916,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -5332,7 +5333,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -5351,11 +5352,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -5812,7 +5813,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -5831,11 +5832,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -6380,7 +6381,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -6399,11 +6400,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -6825,8 +6826,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 6,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -6846,7 +6847,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1949": 0,
@@ -6952,7 +6953,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -6971,11 +6972,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -7024,7 +7025,7 @@
      "days_so_far": 35
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1949": 4,
@@ -7519,7 +7520,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -7538,11 +7539,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -7734,7 +7735,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "A second English city outside London.",
-    "days_in_set": 132,
+    "days_in_set": 138,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. A second English city outside London.",
@@ -8185,7 +8186,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -8204,11 +8205,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -8426,7 +8427,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "Northern Ireland, uncovered.",
-    "days_in_set": 132,
+    "days_in_set": 138,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. Northern Ireland, uncovered.",
@@ -8877,7 +8878,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -8896,11 +8897,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -9090,7 +9091,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "Scotland, uncovered.",
-    "days_in_set": 132,
+    "days_in_set": 138,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. Scotland, uncovered.",
@@ -9431,7 +9432,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -9450,11 +9451,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -9622,7 +9623,7 @@
    "joined": {
     "date": "2026-08-11",
     "why": "Baltic coverage, chosen for the gap.",
-    "days_in_set": 132,
+    "days_in_set": 138,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-11. Baltic coverage, chosen for the gap.",
@@ -9887,7 +9888,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -9906,11 +9907,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -10079,7 +10080,7 @@
    "joined": {
     "date": "2026-08-12",
     "why": "Cyprus was the only Mediterranean island in range with a long record and no coverage.",
-    "days_in_set": 131,
+    "days_in_set": 137,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-12. Cyprus was the only Mediterranean island in range with a long record and no coverage.",
@@ -10386,7 +10387,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -10405,11 +10406,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -10600,7 +10601,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "Italy was zero cities.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. Italy was zero cities.",
@@ -10995,7 +10996,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -11014,11 +11015,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -11267,7 +11268,7 @@
    "joined": {
     "date": "2026-08-17",
     "why": "As Budapest: the Baltic and eastern gap.",
-    "days_in_set": 126,
+    "days_in_set": 132,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-17. As Budapest: the Baltic and eastern gap.",
@@ -11757,7 +11758,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -11776,11 +11777,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -12044,7 +12045,7 @@
    "joined": {
     "date": "2026-08-17",
     "why": "The Balkans were zero cities. Selected for the gap, before its 2026 figures were looked at.",
-    "days_in_set": 126,
+    "days_in_set": 132,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-17. The Balkans were zero cities. Selected for the gap, before its 2026 figures were looked at.",
@@ -12402,8 +12403,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 27,
-   "counted_to": "2026-12-16",
-   "last_observation": "2026-12-16",
+   "counted_to": "2026-12-23",
+   "last_observation": "2026-12-23",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -12428,7 +12429,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-16",
+    "cut_at": "12-23",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1973": 2,
@@ -12510,7 +12511,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -12529,11 +12530,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -12585,7 +12586,7 @@
      "days_so_far": 15
     },
     "series_to_same_date": {
-     "cut_at": "12-16",
+     "cut_at": "12-23",
      "measured_on": "95",
      "values": {
       "1973": 0,
@@ -12693,7 +12694,7 @@
    "joined": {
     "date": "2026-08-17",
     "why": "Central and eastern Europe was three cities of forty-two. Selected for the gap, before its 2026 figures were looked at.",
-    "days_in_set": 126,
+    "days_in_set": 132,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-17. Central and eastern Europe was three cities of forty-two. Selected for the gap, before its 2026 figures were looked at.",
@@ -12804,18 +12805,22 @@
    "pctl_baseline_is_default": true,
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
-   "nights_2026": 16,
-   "counted_to": "2026-12-14",
-   "last_observation": "2026-12-13",
+   "nights_2026": 26,
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
-    "value": 51,
+    "value": 41,
     "of_years": 71,
-    "percentile": 29.6,
+    "percentile": 43.7,
     "season_open": true,
     "season_not_started_note": null,
     "ties_count_against": true,
-    "tied_with": [],
+    "tied_with": [
+     1965,
+     1969,
+     1992
+    ],
     "beaten_by_excluded_years": [],
     "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one. An incomplete year undercounts, so its count is a floor and it provably was not beaten. They are counted into rank and of_years. A residual limit stands and is not fixed by this: an excluded year counting BELOW this one could still have exceeded it in the days it missed, which is unknowable, so this fires only where the evidence is provable.",
     "tie_note": "A TIE IS NOT A RECORD. rank counts prior years at or above 2026, so a tied year keeps 2026 off first place. Recomputing with a strict greater-than gives a different and more alarming answer; do not recompute.",
@@ -12826,79 +12831,79 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-14",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
-     "1956": 6,
-     "1957": 20,
-     "1958": 15,
-     "1959": 12,
-     "1960": 21,
-     "1961": 20,
-     "1962": 24,
-     "1963": 14,
-     "1964": 15,
-     "1965": 23,
-     "1966": 29,
-     "1967": 25,
-     "1968": 19,
-     "1969": 21,
-     "1970": 15,
-     "1971": 18,
-     "1972": 19,
-     "1973": 10,
-     "1974": 8,
-     "1975": 11,
-     "1976": 17,
-     "1977": 15,
-     "1978": 21,
-     "1979": 13,
-     "1980": 15,
-     "1981": 25,
-     "1982": 11,
-     "1983": 9,
-     "1984": 12,
-     "1985": 22,
-     "1986": 26,
-     "1987": 21,
-     "1988": 25,
-     "1989": 25,
-     "1990": 27,
-     "1991": 18,
-     "1992": 17,
-     "1993": 27,
-     "1994": 24,
-     "1995": 25,
-     "1996": 15,
-     "1997": 28,
-     "1998": 18,
-     "1999": 6,
-     "2000": 20,
-     "2001": 13,
-     "2002": 27,
-     "2003": 29,
-     "2004": 23,
-     "2005": 22,
-     "2006": 25,
-     "2007": 26,
-     "2008": 22,
-     "2009": 29,
-     "2010": 9,
-     "2011": 19,
-     "2012": 38,
-     "2013": 24,
-     "2014": 27,
-     "2015": 17,
-     "2016": 11,
-     "2017": 25,
-     "2018": 22,
-     "2019": 31,
-     "2020": 20,
-     "2021": 19,
-     "2022": 17,
-     "2023": 28,
-     "2024": 23,
-     "2025": 29
+     "1956": 10,
+     "1957": 30,
+     "1958": 20,
+     "1959": 22,
+     "1960": 24,
+     "1961": 27,
+     "1962": 32,
+     "1963": 20,
+     "1964": 23,
+     "1965": 26,
+     "1966": 31,
+     "1967": 34,
+     "1968": 25,
+     "1969": 26,
+     "1970": 25,
+     "1971": 24,
+     "1972": 25,
+     "1973": 11,
+     "1974": 16,
+     "1975": 17,
+     "1976": 22,
+     "1977": 24,
+     "1978": 29,
+     "1979": 15,
+     "1980": 20,
+     "1981": 32,
+     "1982": 13,
+     "1983": 18,
+     "1984": 14,
+     "1985": 28,
+     "1986": 38,
+     "1987": 27,
+     "1988": 37,
+     "1989": 30,
+     "1990": 37,
+     "1991": 27,
+     "1992": 26,
+     "1993": 35,
+     "1994": 35,
+     "1995": 35,
+     "1996": 25,
+     "1997": 38,
+     "1998": 22,
+     "1999": 14,
+     "2000": 24,
+     "2001": 15,
+     "2002": 34,
+     "2003": 35,
+     "2004": 27,
+     "2005": 32,
+     "2006": 34,
+     "2007": 28,
+     "2008": 32,
+     "2009": 40,
+     "2010": 15,
+     "2011": 23,
+     "2012": 49,
+     "2013": 37,
+     "2014": 30,
+     "2015": 24,
+     "2016": 18,
+     "2017": 31,
+     "2018": 31,
+     "2019": 37,
+     "2020": 30,
+     "2021": 30,
+     "2022": 22,
+     "2023": 34,
+     "2024": 27,
+     "2025": 36
     },
     "expected_slots": 71,
     "due_slots": 71,
@@ -12922,12 +12927,12 @@
     ]
    },
    "nights_metric_gated": false,
-   "nights_baseline_per_year": 21.9,
+   "nights_baseline_per_year": 29.43,
    "nights_metric_gated_note": "The 20 C tropical-night count is a Mediterranean instrument. Where the 1991-2020 baseline is near zero, a ratio divides by almost nothing and a record is arithmetic rather than evidence. WHERE THIS IS TRUE THE PAGE MUST NOT QUOTE A NIGHT RATIO, MULTIPLE OR RECORD; use the percentile warm-night series instead. Applied by rule, not by list, so a city added tomorrow is covered without anyone remembering to check.",
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -12946,11 +12951,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -12968,7 +12973,7 @@
     "instruments_agree": true,
     "instruments_agree_note": "Whether the two instruments happen to give the same answer is a fact about this season, not a rule. A page must read each one rather than carrying a caveat across.",
     "banned_words": [],
-    "banned_words_reason": "NO BAN. This city is at the 33.8th percentile of its own record, below the 85th on both instruments, so by its own history this summer is unremarkable and may be described that way. Say it plainly rather than reaching for a softer word: a set in which every city is extreme invites the question of how the set was chosen.",
+    "banned_words_reason": "NO BAN. This city is at the 60.6th percentile of its own record, below the 85th on both instruments, so by its own history this summer is unremarkable and may be described that way. Say it plainly rather than reaching for a softer word: a set in which every city is extreme invites the question of how the set was chosen.",
     "why_here": "Repeated on every city because a page renders one city and cannot be asked to read the headline object. A constraint the renderer cannot reach is a constraint that does not exist."
    },
    "station_relocations": [],
@@ -12981,31 +12986,27 @@
    "featured": false,
    "days": {
     "rank": {
-     "value": 48,
+     "value": 29,
      "of_years": 71,
-     "percentile": 33.8,
+     "percentile": 60.6,
      "season_open": true,
      "season_not_started_note": null,
      "measured_on": "95",
      "ties_count_against": true,
      "tied_with": [
-      1978,
-      1981,
-      1989,
-      1998,
-      2001,
-      2006,
-      2024
+      1990,
+      2004,
+      2005
      ],
      "beaten_by_excluded_years": [],
      "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one, counted into rank and of_years. An incomplete year undercounts, so its count is a floor. Where this list is non-empty the city IS NOT AT A RECORD on this instrument, however the rank reads to a reader who only sees the usable years.",
      "requires_series": true,
      "requires_series_note": "Read this rank, never derive it. Same rule as the night rank and the same reason: a strict greater-than promotes ties and manufactures records.",
      "margin_days": null,
-     "days_so_far": 2
+     "days_so_far": 5
     },
     "series_to_same_date": {
-     "cut_at": "12-14",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1956": 0,
@@ -13013,21 +13014,21 @@
       "1958": 1,
       "1959": 0,
       "1960": 1,
-      "1961": 0,
+      "1961": 2,
       "1962": 7,
       "1963": 4,
-      "1964": 3,
+      "1964": 4,
       "1965": 6,
       "1966": 4,
-      "1967": 5,
-      "1968": 6,
+      "1967": 10,
+      "1968": 7,
       "1969": 1,
-      "1970": 1,
-      "1971": 3,
+      "1970": 3,
+      "1971": 7,
       "1972": 1,
       "1973": 1,
       "1974": 0,
-      "1975": 3,
+      "1975": 4,
       "1976": 3,
       "1977": 8,
       "1978": 2,
@@ -13035,49 +13036,49 @@
       "1980": 0,
       "1981": 2,
       "1982": 1,
-      "1983": 3,
+      "1983": 4,
       "1984": 0,
       "1985": 3,
-      "1986": 1,
+      "1986": 2,
       "1987": 4,
-      "1988": 5,
+      "1988": 6,
       "1989": 2,
-      "1990": 3,
+      "1990": 5,
       "1991": 1,
       "1992": 0,
-      "1993": 5,
-      "1994": 5,
-      "1995": 5,
+      "1993": 7,
+      "1994": 6,
+      "1995": 9,
       "1996": 1,
-      "1997": 1,
-      "1998": 2,
-      "1999": 0,
+      "1997": 2,
+      "1998": 4,
+      "1999": 3,
       "2000": 0,
       "2001": 2,
       "2002": 3,
-      "2003": 6,
-      "2004": 4,
-      "2005": 4,
-      "2006": 2,
-      "2007": 8,
-      "2008": 10,
+      "2003": 7,
+      "2004": 5,
+      "2005": 5,
+      "2006": 3,
+      "2007": 11,
+      "2008": 12,
       "2009": 10,
-      "2010": 4,
-      "2011": 4,
-      "2012": 3,
-      "2013": 3,
+      "2010": 6,
+      "2011": 9,
+      "2012": 8,
+      "2013": 9,
       "2014": 4,
-      "2015": 0,
-      "2016": 3,
-      "2017": 6,
-      "2018": 0,
-      "2019": 8,
-      "2020": 9,
+      "2015": 1,
+      "2016": 7,
+      "2017": 8,
+      "2018": 1,
+      "2019": 11,
+      "2020": 10,
       "2021": 4,
-      "2022": 9,
-      "2023": 7,
+      "2022": 13,
+      "2023": 8,
       "2024": 2,
-      "2025": 5
+      "2025": 6
      },
      "note": "Days at or above this city's own 95th percentile threshold, counted to the same cut as every other year. The 90 and 99 thresholds are emitted above but only the 95 series is ranked."
     },
@@ -13090,14 +13091,14 @@
     "reported_season_key": 2026,
     "reported_season_key_note": "The key into every per-year series on this city, including series_to_same_date.values and warmest_day_to_cut_c. It is NOT always the current calendar year: a wrapping season is keyed by the year it began, and a city whose season has not opened reports its last complete one.",
     "days_current_season": {
-     "90": 3,
-     "95": 2,
-     "99": 1
+     "90": 7,
+     "95": 5,
+     "99": 3
     },
     "days_2026": {
-     "90": 3,
-     "95": 2,
-     "99": 1
+     "90": 7,
+     "95": 5,
+     "99": 3
     },
     "days_2026_deprecated": "Use days_current_season. This name says 2026 and holds the reported season, which for a wrapping season is the one that BEGAN in reported_season_key. Kept only so existing consumers do not break.",
     "season_label": "2026\u201327",
@@ -13121,7 +13122,7 @@
      "recent": "2011-2025",
      "early": "1961-1990"
     },
-    "mean_1961_1990_to_cut": 2.73,
+    "mean_1961_1990_to_cut": 3.43,
     "mean_1961_1990_full_year": 6.53,
     "mean_note": "to_cut is comparable to days_2026 and to the ranked series. full_year is what a reader hears in 'a summer'. A headline using one with a chart showing the other is the error this pair exists to prevent.",
     "multiple_available": true
@@ -13130,22 +13131,22 @@
    "season_status": "in progress",
    "reported_season_key": 2026,
    "days_current_season": {
-    "90": 3,
-    "95": 2,
-    "99": 1
+    "90": 7,
+    "95": 5,
+    "99": 3
    },
    "counting_basis": {
     "window_label": "October to January",
-    "window_days": 74,
+    "window_days": 88,
     "cut_clips_the_window": true,
-    "cut_date": "2026-12-14",
+    "cut_date": "2026-12-27",
     "basis": "every year truncated at the same date, so a part-finished season is never set against complete ones",
     "note": "PRINT FROM cut_clips_the_window. When it is false the cut date is not part of the method and naming it asserts a truncation that did not run: the cut falls outside a wrapping season's window entirely and clips nothing. The like-with-like guarantee still holds, but because every season compared is complete rather than because each was trimmed to a common date."
    },
    "joined": {
     "date": "2026-08-30",
     "why": "The southern hemisphere was zero cities. Selected for the gap, months before the summer it will measure.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. The southern hemisphere was zero cities. Selected for the gap, months before the summer it will measure.",
@@ -13231,7 +13232,7 @@
     "1958": 41.6,
     "1959": 39.7,
     "1960": 41.6,
-    "1961": 40.3,
+    "1961": 43.6,
     "1962": 46.4,
     "1963": 43.4,
     "1964": 41.2,
@@ -13241,10 +13242,10 @@
     "1968": 43.0,
     "1969": 41.6,
     "1970": 43.6,
-    "1971": 42.0,
+    "1971": 43.6,
     "1972": 41.0,
     "1973": 42.0,
-    "1974": 39.0,
+    "1974": 39.7,
     "1975": 42.0,
     "1976": 43.6,
     "1977": 44.8,
@@ -13256,11 +13257,11 @@
     "1983": 41.6,
     "1984": 40.0,
     "1985": 41.7,
-    "1986": 41.0,
+    "1986": 42.2,
     "1987": 43.0,
     "1988": 45.2,
     "1989": 40.6,
-    "1990": 41.3,
+    "1990": 44.5,
     "1991": 41.7,
     "1992": 39.9,
     "1993": 43.3,
@@ -13268,27 +13269,27 @@
     "1995": 43.5,
     "1996": 41.0,
     "1997": 42.5,
-    "1998": 41.0,
-    "1999": 39.2,
+    "1998": 43.8,
+    "1999": 43.0,
     "2000": 40.0,
     "2001": 40.7,
     "2002": 41.7,
     "2003": 44.6,
-    "2004": 42.1,
-    "2005": 41.6,
+    "2004": 42.8,
+    "2005": 42.6,
     "2006": 42.0,
     "2007": 42.8,
     "2008": 43.0,
     "2009": 46.5,
     "2010": 41.5,
-    "2011": 41.0,
+    "2011": 44.2,
     "2012": 42.5,
-    "2013": 42.6,
+    "2013": 45.0,
     "2014": 44.5,
-    "2015": 40.0,
-    "2016": 41.2,
+    "2015": 40.5,
+    "2016": 42.2,
     "2017": 44.5,
-    "2018": 39.5,
+    "2018": 42.5,
     "2019": 43.0,
     "2020": 42.5,
     "2021": 41.5,
@@ -13296,7 +13297,7 @@
     "2023": 44.9,
     "2024": 43.0,
     "2025": 43.2,
-    "2026": 43.7
+    "2026": 44.2
    },
    "warmest_note": "warmest_day_c is over whole years and carries the full-year completeness bar. warmest_day_to_cut_c is cut to this city's own date and is the one comparable to days_2026 and to the ranked series. They are different facts and must not share an axis.",
    "record_scope": {
@@ -13477,7 +13478,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -13496,11 +13497,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -13697,7 +13698,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero.",
@@ -14032,7 +14033,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -14051,11 +14052,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -14256,7 +14257,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero.",
@@ -14611,7 +14612,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -14630,11 +14631,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -14824,7 +14825,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero, and the only coastal station in the Argentine set.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero, and the only coastal station in the Argentine set.",
@@ -15151,7 +15152,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -15170,11 +15171,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -15361,7 +15362,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero, and the northern-Patagonian end of the set.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero, and the northern-Patagonian end of the set.",
@@ -15568,21 +15569,18 @@
    "pctl_baseline_is_default": true,
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
-   "nights_2026": 6,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-20",
+   "nights_2026": 11,
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
-    "value": 3,
+    "value": 1,
     "of_years": 71,
-    "percentile": 97.2,
+    "percentile": 100.0,
     "season_open": true,
     "season_not_started_note": null,
     "ties_count_against": true,
-    "tied_with": [
-     1997,
-     2009
-    ],
+    "tied_with": [],
     "beaten_by_excluded_years": [],
     "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one. An incomplete year undercounts, so its count is a floor and it provably was not beaten. They are counted into rank and of_years. A residual limit stands and is not fixed by this: an excluded year counting BELOW this one could still have exceeded it in the days it missed, which is unknowable, so this fires only where the evidence is provable.",
     "tie_note": "A TIE IS NOT A RECORD. rank counts prior years at or above 2026, so a tied year keeps 2026 off first place. Recomputing with a strict greater-than gives a different and more alarming answer; do not recompute.",
@@ -15593,7 +15591,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1956": 0,
@@ -15601,8 +15599,8 @@
      "1958": 2,
      "1959": 0,
      "1960": 0,
-     "1961": 1,
-     "1962": 0,
+     "1961": 2,
+     "1962": 1,
      "1963": 0,
      "1964": 0,
      "1965": 1,
@@ -15614,7 +15612,7 @@
      "1971": 1,
      "1972": 1,
      "1973": 0,
-     "1974": 0,
+     "1974": 1,
      "1975": 0,
      "1976": 0,
      "1977": 0,
@@ -15649,7 +15647,7 @@
      "2006": 2,
      "2007": 0,
      "2008": 0,
-     "2009": 6,
+     "2009": 8,
      "2010": 3,
      "2011": 0,
      "2012": 2,
@@ -15663,7 +15661,7 @@
      "2020": 1,
      "2021": 2,
      "2022": 2,
-     "2023": 5,
+     "2023": 7,
      "2024": 2,
      "2025": 1
     },
@@ -15689,12 +15687,12 @@
     ]
    },
    "nights_metric_gated": true,
-   "nights_baseline_per_year": 1.0,
+   "nights_baseline_per_year": 1.07,
    "nights_metric_gated_note": "The 20 C tropical-night count is a Mediterranean instrument. Where the 1991-2020 baseline is near zero, a ratio divides by almost nothing and a record is arithmetic rather than evidence. WHERE THIS IS TRUE THE PAGE MUST NOT QUOTE A NIGHT RATIO, MULTIPLE OR RECORD; use the percentile warm-night series instead. Applied by rule, not by list, so a city added tomorrow is covered without anyone remembering to check.",
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -15713,11 +15711,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -15737,7 +15735,7 @@
     "banned_words": [
      "ordinary"
     ],
-    "banned_words_reason": "This city is at the 97.2th percentile of its own record, at or above the 85th, so 'ordinary' is false of it. That is the error that turned a 91st-percentile Marseille into 'an ordinary summer'.",
+    "banned_words_reason": "This city is at the 100th percentile of its own record, at or above the 85th, so 'ordinary' is false of it. That is the error that turned a 91st-percentile Marseille into 'an ordinary summer'.",
     "why_here": "Repeated on every city because a page renders one city and cannot be asked to read the headline object. A constraint the renderer cannot reach is a constraint that does not exist."
    },
    "station_relocations": [],
@@ -15746,33 +15744,31 @@
    "station_disclosure": "Station history not yet checked.",
    "station_disclosure_note": "Kristjan's ruling 2026-08-07: show the state per city rather than verify quietly or hedge across the set. THREE DIFFERENT FACTS and the reader gets whichever is true. Generated from the fields, never typed. When a city moves from unchecked to checked-and-clean the page improves with no copy change.",
    "station_note": "Documented moves inside the period we publish, from the met service's own station history. WHERE THIS IS NON-EMPTY the record is not a single continuous site, so 'Nth of M years' overstates comparability and any baseline spanning the move is computed across two sites. Empty list means checked and clean; station_history_checked false means NOT CHECKED, which is not the same thing.",
-   "record_margin_nights": null,
+   "record_margin_nights": 3,
    "featured": false,
    "days": {
     "rank": {
-     "value": 58,
+     "value": 38,
      "of_years": 71,
-     "percentile": 19.7,
+     "percentile": 47.9,
      "season_open": true,
      "season_not_started_note": null,
      "measured_on": "95",
      "ties_count_against": true,
      "tied_with": [
-      1968,
-      1990,
-      1992,
-      1993,
-      2016
+      1961,
+      1973,
+      2021
      ],
      "beaten_by_excluded_years": [],
      "beaten_by_excluded_years_note": "Years too incomplete to rank whose count ALREADY matches or beats this one, counted into rank and of_years. An incomplete year undercounts, so its count is a floor. Where this list is non-empty the city IS NOT AT A RECORD on this instrument, however the rank reads to a reader who only sees the usable years.",
      "requires_series": true,
      "requires_series_note": "Read this rank, never derive it. Same rule as the night rank and the same reason: a strict greater-than promotes ties and manufactures records.",
      "margin_days": null,
-     "days_so_far": 5
+     "days_so_far": 9
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1956": 1,
@@ -15786,14 +15782,14 @@
       "1964": 3,
       "1965": 12,
       "1966": 15,
-      "1967": 12,
+      "1967": 13,
       "1968": 5,
       "1969": 8,
-      "1970": 9,
+      "1970": 10,
       "1971": 3,
       "1972": 13,
       "1973": 9,
-      "1974": 6,
+      "1974": 8,
       "1975": 8,
       "1976": 7,
       "1977": 13,
@@ -15809,39 +15805,39 @@
       "1987": 7,
       "1988": 11,
       "1989": 6,
-      "1990": 5,
-      "1991": 6,
-      "1992": 5,
+      "1990": 6,
+      "1991": 7,
+      "1992": 6,
       "1993": 5,
       "1994": 8,
-      "1995": 14,
+      "1995": 15,
       "1996": 11,
-      "1997": 16,
-      "1998": 3,
-      "1999": 6,
-      "2000": 4,
+      "1997": 18,
+      "1998": 5,
+      "1999": 7,
+      "2000": 5,
       "2001": 2,
-      "2002": 15,
+      "2002": 16,
       "2003": 14,
       "2004": 18,
       "2005": 18,
-      "2006": 18,
+      "2006": 20,
       "2007": 11,
       "2008": 14,
-      "2009": 28,
+      "2009": 30,
       "2010": 15,
-      "2011": 12,
-      "2012": 19,
-      "2013": 15,
+      "2011": 14,
+      "2012": 20,
+      "2013": 18,
       "2014": 13,
-      "2015": 17,
+      "2015": 20,
       "2016": 5,
       "2017": 14,
       "2018": 12,
       "2019": 16,
       "2020": 19,
       "2021": 9,
-      "2022": 24,
+      "2022": 27,
       "2023": 31,
       "2024": 2,
       "2025": 11
@@ -15857,14 +15853,14 @@
     "reported_season_key": 2026,
     "reported_season_key_note": "The key into every per-year series on this city, including series_to_same_date.values and warmest_day_to_cut_c. It is NOT always the current calendar year: a wrapping season is keyed by the year it began, and a city whose season has not opened reports its last complete one.",
     "days_current_season": {
-     "90": 11,
-     "95": 5,
-     "99": 0
+     "90": 15,
+     "95": 9,
+     "99": 4
     },
     "days_2026": {
-     "90": 11,
-     "95": 5,
-     "99": 0
+     "90": 15,
+     "95": 9,
+     "99": 4
     },
     "days_2026_deprecated": "Use days_current_season. This name says 2026 and holds the reported season, which for a wrapping season is the one that BEGAN in reported_season_key. Kept only so existing consumers do not break.",
     "season_label": "2026\u201327",
@@ -15888,7 +15884,7 @@
      "recent": "2011-2025",
      "early": "1961-1990"
     },
-    "mean_1961_1990_to_cut": 7.8,
+    "mean_1961_1990_to_cut": 7.97,
     "mean_1961_1990_full_year": 11.33,
     "mean_note": "to_cut is comparable to days_2026 and to the ranked series. full_year is what a reader hears in 'a summer'. A headline using one with a chart showing the other is the error this pair exists to prevent.",
     "multiple_available": true
@@ -15897,22 +15893,22 @@
    "season_status": "in progress",
    "reported_season_key": 2026,
    "days_current_season": {
-    "90": 11,
-    "95": 5,
-    "99": 0
+    "90": 15,
+    "95": 9,
+    "99": 4
    },
    "counting_basis": {
     "window_label": "October to January",
-    "window_days": 81,
+    "window_days": 88,
     "cut_clips_the_window": true,
-    "cut_date": "2026-12-21",
+    "cut_date": "2026-12-27",
     "basis": "every year truncated at the same date, so a part-finished season is never set against complete ones",
     "note": "PRINT FROM cut_clips_the_window. When it is false the cut date is not part of the method and naming it asserts a truncation that did not run: the cut falls outside a wrapping season's window entirely and clips nothing. The like-with-like guarantee still holds, but because every season compared is complete rather than because each was trimmed to a common date."
    },
    "joined": {
     "date": "2026-08-30",
     "why": "As Santiago del Estero.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As Santiago del Estero.",
@@ -15996,7 +15992,7 @@
     "1956": 33.2,
     "1957": 36.8,
     "1958": null,
-    "1959": 30.6,
+    "1959": 30.8,
     "1960": 33.2,
     "1961": 36.4,
     "1962": 37.3,
@@ -16037,7 +16033,7 @@
     "1997": 37.2,
     "1998": 36.4,
     "1999": 35.9,
-    "2000": 34.4,
+    "2000": 35.8,
     "2001": 36.8,
     "2002": 37.0,
     "2003": 37.7,
@@ -16063,7 +16059,7 @@
     "2023": 39.6,
     "2024": 37.5,
     "2025": 36.4,
-    "2026": 34.5
+    "2026": 40.2
    },
    "warmest_note": "warmest_day_c is over whole years and carries the full-year completeness bar. warmest_day_to_cut_c is cut to this city's own date and is the one comparable to days_2026 and to the ranked series. They are different facts and must not share an axis.",
    "record_scope": {
@@ -16279,7 +16275,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -16298,11 +16294,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -16506,7 +16502,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "North Africa was zero cities.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. North Africa was zero cities.",
@@ -16872,7 +16868,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -16891,11 +16887,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -17100,7 +17096,7 @@
    "joined": {
     "date": "2026-08-30",
     "why": "As the other Argentine stations.",
-    "days_in_set": 113,
+    "days_in_set": 119,
     "is_recent": false,
     "caveat_required": false,
     "caveat": "Added to the set on 2026-08-30. As the other Argentine stations.",
@@ -17308,8 +17304,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 22,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -17329,7 +17325,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 0,
@@ -17434,7 +17430,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -17453,11 +17449,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -17506,7 +17502,7 @@
      "days_so_far": 38
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 1,
@@ -18114,8 +18110,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 52,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 4,
@@ -18137,7 +18133,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 21,
@@ -18242,7 +18238,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -18261,11 +18257,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -18314,7 +18310,7 @@
      "days_so_far": 50
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 7,
@@ -18684,8 +18680,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 82,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -18705,7 +18701,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 16,
@@ -18810,7 +18806,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -18829,11 +18825,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -18882,7 +18878,7 @@
      "days_so_far": 55
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 4,
@@ -19252,8 +19248,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 61,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -19273,7 +19269,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 14,
@@ -19378,7 +19374,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -19397,11 +19393,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -19450,7 +19446,7 @@
      "days_so_far": 32
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 4,
@@ -19820,8 +19816,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 46,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -19841,7 +19837,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1975": 0,
@@ -19921,7 +19917,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -19940,11 +19936,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -19993,7 +19989,7 @@
      "days_so_far": 28
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1975": 0,
@@ -20285,8 +20281,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 23,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 3,
@@ -20308,7 +20304,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1855": 1,
@@ -20508,7 +20504,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -20527,11 +20523,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -20580,7 +20576,7 @@
      "days_so_far": 32
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1855": 7,
@@ -21754,8 +21750,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 19,
@@ -21785,7 +21781,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1948": 1,
@@ -21892,7 +21888,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -21911,11 +21907,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -21974,7 +21970,7 @@
      "days_so_far": 12
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1948": 6,
@@ -22350,8 +22346,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 1,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 13,
@@ -22381,7 +22377,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1936": 0,
@@ -22500,7 +22496,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -22519,11 +22515,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -22575,7 +22571,7 @@
      "days_so_far": 11
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1936": 2,
@@ -22987,8 +22983,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 17,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -23008,7 +23004,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1936": 0,
@@ -23131,7 +23127,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -23150,11 +23146,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -23210,7 +23206,7 @@
      "days_so_far": 33
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1936": 0,
@@ -23610,8 +23606,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 8,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -23631,7 +23627,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1955": 0,
@@ -23733,7 +23729,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -23752,11 +23748,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -23812,7 +23808,7 @@
      "days_so_far": 34
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1955": 1,
@@ -24167,8 +24163,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -24190,7 +24186,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1958": 0,
@@ -24289,7 +24285,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -24308,11 +24304,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -24374,7 +24370,7 @@
      "days_so_far": 23
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1958": 0,
@@ -24720,8 +24716,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -24741,7 +24737,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1951": 0,
@@ -24845,7 +24841,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -24864,11 +24860,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -24919,7 +24915,7 @@
      "days_so_far": 11
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1951": 0,
@@ -25286,8 +25282,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 0,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 76,
@@ -25377,7 +25373,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1951": 0,
@@ -25481,7 +25477,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -25500,11 +25496,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -25558,7 +25554,7 @@
      "days_so_far": 6
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1951": 0,
@@ -26030,7 +26026,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -26049,11 +26045,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -26411,8 +26407,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 0,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 56,
@@ -26473,7 +26469,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1971": 0,
@@ -26557,7 +26553,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -26576,11 +26572,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -26631,7 +26627,7 @@
      "days_so_far": 5
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1971": 2,
@@ -26936,8 +26932,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 9,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 2,
@@ -26959,7 +26955,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1882": 0,
@@ -27134,7 +27130,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -27153,11 +27149,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -27206,7 +27202,7 @@
      "days_so_far": 38
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1882": 2,
@@ -27780,8 +27776,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 31,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -27801,7 +27797,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 1,
@@ -27906,7 +27902,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -27925,11 +27921,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -27978,7 +27974,7 @@
      "days_so_far": 46
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 1,
@@ -28348,8 +28344,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 46,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -28369,7 +28365,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 6,
@@ -28474,7 +28470,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -28493,11 +28489,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -28546,7 +28542,7 @@
      "days_so_far": 38
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 5,
@@ -28916,8 +28912,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 13,
-   "counted_to": "2026-12-20",
-   "last_observation": "2026-12-20",
+   "counted_to": "2026-12-26",
+   "last_observation": "2026-12-26",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -28937,7 +28933,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-20",
+    "cut_at": "12-26",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1950": 1,
@@ -29042,7 +29038,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -29061,11 +29057,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -29114,7 +29110,7 @@
      "days_so_far": 44
     },
     "series_to_same_date": {
-     "cut_at": "12-20",
+     "cut_at": "12-26",
      "measured_on": "95",
      "values": {
       "1950": 5,
@@ -29484,8 +29480,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 2,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 4,
@@ -29508,7 +29504,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1936": 0,
@@ -29632,7 +29628,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -29651,11 +29647,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -29726,7 +29722,7 @@
      "days_so_far": 12
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1936": 1,
@@ -30129,8 +30125,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 17,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -30150,7 +30146,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1958": 0,
@@ -30247,7 +30243,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -30266,11 +30262,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -30319,7 +30315,7 @@
      "days_so_far": 35
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1958": 1,
@@ -30665,8 +30661,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 7,
@@ -30688,7 +30684,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1954": 0,
@@ -30789,7 +30785,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -30808,11 +30804,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -30861,7 +30857,7 @@
      "days_so_far": 37
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1954": 0,
@@ -31219,8 +31215,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 3,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 12,
@@ -31246,7 +31242,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1864": 0,
@@ -31428,7 +31424,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -31447,11 +31443,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -31500,7 +31496,7 @@
      "days_so_far": 15
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1864": 0,
@@ -32062,8 +32058,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 4,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 6,
@@ -32086,7 +32082,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1934": 0,
@@ -32198,7 +32194,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -32217,11 +32213,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -32270,7 +32266,7 @@
      "days_so_far": 16
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1934": 3,
@@ -32643,8 +32639,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 12,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -32664,7 +32660,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1866": 0,
@@ -32851,7 +32847,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -32870,11 +32866,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -32923,7 +32919,7 @@
      "days_so_far": 47
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1866": 0,
@@ -33481,8 +33477,8 @@
    "pctl_baseline_note": "the percentile thresholds on this page are computed over this period. Where it is not the default 1971-2000, the city's record does not cover that window and a complete later WMO normal is used instead, which yields a HIGHER threshold and so understates rather than overstates.",
    "record_from_note": "THE STATION'S RAW START, NOT OUR RANKING WINDOW. A partial first year appears here and is excluded from the ranked series, so this is one to two years earlier than record_scope.from_year in nine cities. ANY PROSE ABOUT HOW FAR BACK THE RECORD GOES MUST USE record_scope.from_year: it is the window the ranks are computed on and the one the charts are drawn on. Use this field only to say when the thermometer began reporting.",
    "nights_2026": 52,
-   "counted_to": "2026-12-21",
-   "last_observation": "2026-12-21",
+   "counted_to": "2026-12-27",
+   "last_observation": "2026-12-27",
    "date_note": "counted_to is the cut every year in the series is measured to. last_observation is how far the source now reaches. Advancing the cut is a substantive change, not a refresh.",
    "rank": {
     "value": 1,
@@ -33502,7 +33498,7 @@
     "matched_to_same_date": true
    },
    "series_to_same_date": {
-    "cut_at": "12-21",
+    "cut_at": "12-27",
     "cut_note": "Every year counted to this calendar day. NOT comparable to a figure cut at a different day, and cities from different countries have different cuts because the publication lag differs, so a cross-city ranking cannot use a single one.",
     "values": {
      "1865": 4,
@@ -33694,7 +33690,7 @@
    "page_constraints": {
     "nights": {
      "may_say_worst_on_record": false,
-     "reason": "17 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
+     "reason": "18 cities at a record against 28 in 2003, the worst prior year. It does not exceed that, so the claim is unavailable."
     },
     "days": {
      "may_say_worst_on_record": false,
@@ -33713,11 +33709,11 @@
      "cross_year_comparison": "NOT COMPUTED. A cross-year record count requires a city set chosen without reference to the years being compared. This set was assembled during 2026 with knowledge of 2026, so no recomputation repairs it, including on a fixed set. Per-city ranks are unaffected: selection cannot bias a comparison a city makes with itself.",
      "nights": {
       "full": [
-       17,
+       18,
        28
       ],
       "without_selected": [
-       13,
+       14,
        23
       ]
      },
@@ -33766,7 +33762,7 @@
      "days_so_far": 55
     },
     "series_to_same_date": {
-     "cut_at": "12-21",
+     "cut_at": "12-27",
      "measured_on": "95",
      "values": {
       "1865": 7,
@@ -34351,37 +34347,41 @@
  },
  "sources_note": "Every published figure comes from a national met service that permits commercial reuse. ECA&D is not read anywhere in this pipeline.",
  "coverage": {
-  "latest_cut": "2026-12-21",
-  "cities_at_latest_cut": 23,
-  "cities_short_of_it": 31,
+  "latest_cut": "2026-12-27",
+  "cities_at_latest_cut": 19,
+  "cities_short_of_it": 35,
   "short_cities": {
    "Aberdeen": "2026-11-15",
    "Algiers": "2026-08-31",
    "Alicante": "2026-11-06",
-   "Amsterdam": "2026-12-20",
+   "Amsterdam": "2026-12-26",
    "Barcelona": "2026-11-06",
+   "Belfast": "2026-12-21",
    "Bilbao": "2026-11-06",
-   "Bordeaux": "2026-12-20",
-   "Budapest": "2026-12-16",
+   "Bordeaux": "2026-12-26",
+   "Budapest": "2026-12-23",
    "Laboulaye": "2026-11-30",
    "Larnaca": "2026-08-31",
-   "Lyon": "2026-12-20",
+   "Lyon": "2026-12-26",
    "Madrid": "2026-11-06",
    "Malaga": "2026-11-06",
-   "Marseille": "2026-12-20",
-   "Montpellier": "2026-12-20",
+   "Mar del Plata": "2026-12-21",
+   "Marseille": "2026-12-26",
+   "Montpellier": "2026-12-26",
    "Murcia": "2026-11-06",
-   "Nice": "2026-12-20",
+   "Neuquen": "2026-12-21",
+   "Nice": "2026-12-26",
    "Nottingham": "2026-12-14",
    "Palma": "2026-11-06",
-   "Paris": "2026-12-20",
+   "Parana": "2026-12-21",
+   "Paris": "2026-12-26",
    "Prague": "2026-11-30",
    "Rome": "2026-08-31",
-   "Santiago del Estero": "2026-12-14",
    "Seville": "2026-11-06",
-   "Strasbourg": "2026-12-20",
+   "Strasbourg": "2026-12-26",
    "Tallinn": "2026-07-31",
-   "Toulouse": "2026-12-20",
+   "Toulouse": "2026-12-26",
+   "Trelew": "2026-12-21",
    "Valencia": "2026-11-06",
    "Vilnius": "2026-08-31",
    "Zagreb": "2026-08-31",

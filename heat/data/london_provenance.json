@@ -143,7 +143,13 @@
    "2026-12-18",
    "2026-12-19",
    "2026-12-20",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
   ],
   "overlap_days": 9,
   "overlap_worst_c": 0.1,
@@ -158,9 +164,9 @@
   "subject_to_qc_revision": "Met Office state values may change under quality control for up to twelve months from capture.",
   "hours": "06Z minimum, 18Z maximum",
   "validated": "against MIDAS 2024 and 2025, 100% of days within 0.5 C, worst 0.1 on maxima",
-  "days_with_both": 355,
+  "days_with_both": 361,
   "first": "2026-01-01",
-  "last": "2026-12-21"
+  "last": "2026-12-27"
  },
  "same_thermometer": true,
  "why_not_a_splice": "one instrument, two transports, same 12-hour climatological day. Not the cross-instrument join that produced the Murcia error."
