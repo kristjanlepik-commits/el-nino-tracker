@@ -54,5 +54,4 @@ verify absence per store, because one store's silence is not the set.
 
 ## lede
 
-**Paris has had 15 times more hot days this summer than its 1961-1990
-average.**
+**This is the hottest El Niño on record.**
