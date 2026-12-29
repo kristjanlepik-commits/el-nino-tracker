@@ -6,11 +6,12 @@
 The map is an approved snapshot (D-408). Only the text inside two tags in
 its static HTML may change; every other byte stays:
 
-    <time data-weekly-issue datetime="2026-12-28">28 December</time>
-    <b data-weekly-nino34>+3.6&nbsp;&deg;C</b>
+    <time id="weekof" datetime="2026-12-28">28 December</time>
+    <b id="nino34">3.6</b>
 
-Any tag name, class or surrounding words are the page's own. The figure is
-the snapshot's nino34_weekly_traditional, the one the front page prints.
+The words and the unit around them are the page's own, and they say "above
+normal", so a figure at or below zero is refused. The figure is the
+snapshot's nino34_weekly_traditional, the one the front page prints.
 Runs in every publish_all, so it also repairs itself. If it cannot do the
 job it writes nothing and prints a WARNING, which weekly_brief.yml turns
 into an alert. It always exits 0: this line must not stop the issue.
@@ -27,7 +28,7 @@ PAGE = ROOT / "docs" / "elnino" / "index.html"
 
 
 def tag(attr):
-    return re.compile(r"(<(\w+)\b[^>]*\s%s(?=[\s>=])[^>]*>)([^<]*)(</\2>)" % attr)
+    return re.compile(r'(<(\w+)\b[^>]*\sid="%s"[^>]*>)([^<]*)(</\2>)' % attr)
 
 
 def updated(html, issue, nino34):
@@ -35,15 +36,17 @@ def updated(html, issue, nino34):
     d = dt.date.fromisoformat(issue)
     if not isinstance(nino34, (int, float)):
         raise ValueError(f"the {issue} snapshot has no Nino 3.4 figure")
-    for attr, text in (("data-weekly-issue", f"{d.day} {d:%B}"),
-                       ("data-weekly-nino34", f"{nino34:+.1f}&nbsp;&deg;C")):
+    if round(nino34, 1) <= 0:
+        raise ValueError(f"Nino 3.4 is {nino34:+.1f}, and the line says above normal")
+    for attr, text in (("weekof", f"{d.day} {d:%B}"),
+                       ("nino34", f"{nino34:.1f}")):
         n = len(tag(attr).findall(html))
-        if n != 1 or html.count(attr) != 1:
-            raise ValueError(f"expected one {attr} tag, found {n}")
+        if n != 1 or html.count(f'id="{attr}"') != 1:
+            raise ValueError(f"expected one #{attr} tag, found {n}")
 
         def put(m, attr=attr, text=text):
             opening = m.group(1)
-            if attr == "data-weekly-issue":
+            if attr == "weekof":
                 old = re.search(r'datetime="([^"]*)"', opening)
                 if not old:
                     raise ValueError("the date tag has no datetime attribute")
