@@ -9,8 +9,10 @@ its static HTML may change; every other byte stays:
     <time id="weekof" datetime="2026-12-28">28 December</time>
     <b id="nino34">3.6</b>
 
-The words and the unit around them are the page's own, and they say "above
-normal", so a figure at or below zero is refused. The figure is the
+(data-weekly-issue and data-weekly-nino34 work too.) The date is the
+report's Monday, for a line that says "Report of"; the week measured is the
+snapshot's physical_state.issued. The words, sign and unit are the page's
+own, and they say "above normal", so a figure at or below zero is refused. The figure is the
 snapshot's nino34_weekly_traditional, the one the front page prints.
 Runs in every publish_all, so it also repairs itself. If it cannot do the
 job it writes nothing and prints a WARNING, which weekly_brief.yml turns
@@ -27,8 +29,18 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGE = ROOT / "docs" / "elnino" / "index.html"
 
 
-def tag(attr):
-    return re.compile(r'(<(\w+)\b[^>]*\sid="%s"[^>]*>)([^<]*)(</\2>)' % attr)
+# Two spellings were agreed on 2026-12-29 and crossed; either works.
+DATE = r'(?:id="weekof"|data-weekly-issue)'
+FIGURE = r'(?:id="nino34"|data-weekly-nino34)'
+
+
+def fill(html, what, marker, put):
+    """html with put(match) in place of the one tag carrying the marker."""
+    rx = re.compile(r"(<(\w+)\b[^>]*\s%s(?=[\s>])[^>]*>)([^<]*)(</\2>)" % marker)
+    n = len(rx.findall(html))
+    if n != 1 or len(re.findall(marker, html)) != 1:
+        raise ValueError(f"expected one {what} tag, found {n}")
+    return rx.sub(put, html)
 
 
 def updated(html, issue, nino34):
@@ -38,25 +50,25 @@ def updated(html, issue, nino34):
         raise ValueError(f"the {issue} snapshot has no Nino 3.4 figure")
     if round(nino34, 1) <= 0:
         raise ValueError(f"Nino 3.4 is {nino34:+.1f}, and the line says above normal")
-    for attr, text in (("weekof", f"{d.day} {d:%B}"),
-                       ("nino34", f"{nino34:.1f}")):
-        n = len(tag(attr).findall(html))
-        if n != 1 or html.count(f'id="{attr}"') != 1:
-            raise ValueError(f"expected one #{attr} tag, found {n}")
 
-        def put(m, attr=attr, text=text):
-            opening = m.group(1)
-            if attr == "weekof":
-                old = re.search(r'datetime="([^"]*)"', opening)
-                if not old:
-                    raise ValueError("the date tag has no datetime attribute")
-                if old.group(1) > issue:
-                    raise ValueError(f"the page already names {old.group(1)}, "
-                                     f"newer than issue {issue}")
-                opening = opening.replace(old.group(0), f'datetime="{issue}"')
-            return opening + text + m.group(4)
-        html = tag(attr).sub(put, html)
-    return html
+    def date(m):
+        old = re.search(r'datetime="([^"]*)"', m.group(1))
+        if not old:
+            raise ValueError("the date tag has no datetime attribute")
+        if old.group(1) > issue:
+            raise ValueError(f"the page already names {old.group(1)}, "
+                             f"newer than issue {issue}")
+        return (m.group(1).replace(old.group(0), f'datetime="{issue}"')
+                + f"{d.day} {d:%B}" + m.group(4))
+
+    def figure(m):
+        # Only the digits: a sign or unit inside the tag is the page's own.
+        text, n = re.subn(r"\d+\.\d", f"{nino34:.1f}", m.group(3))
+        if n != 1:
+            raise ValueError(f"the figure tag holds {m.group(3)!r}, not one number")
+        return m.group(1) + text + m.group(4)
+
+    return fill(fill(html, "date", DATE, date), "figure", FIGURE, figure)
 
 
 def main():
