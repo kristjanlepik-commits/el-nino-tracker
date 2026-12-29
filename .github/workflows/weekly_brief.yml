@@ -238,7 +238,7 @@ jobs:
           # line, which print WARNING and let the page render (1d29a508).
           # A degraded week is still a week someone should look at.
           f=/tmp/tls_render_failures.txt
-          w=$(grep -hE "WARNING: (issue section|front page|FRONT PAGE DEGRADED|/elnino/ full issue)" \
+          w=$(grep -hE "WARNING: (issue section|front page|FRONT PAGE DEGRADED|/elnino/ full issue|/elnino/ map line)" \
                 /tmp/run_brief.log /tmp/publish.log 2>/dev/null | sed 's/^ *//' | sort -u | head -12)
           if [ ! -s "$f" ] && [ -z "$w" ]; then echo "every section rendered"; exit 0; fi
           what=$( { [ -s "$f" ] && cat "$f"; [ -n "$w" ] && echo "$w"; } | tr '\n' ';')

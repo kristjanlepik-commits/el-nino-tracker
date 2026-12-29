@@ -209,7 +209,8 @@ def main() -> None:
     # gets, and its order follows that question rather than April's.
     from templates.elnino_page import render as _render_elnino
     # D-408, 2027-01-05: the weekly report lives at /elnino/weekly/. The map
-    # at /elnino/ is a hand-published snapshot; nothing here may write it.
+    # at /elnino/ is a hand-published snapshot: only update_map_weekly_line.py
+    # changes it, and only inside its two marked tags.
     (ROOT / "docs" / "elnino" / "weekly").mkdir(parents=True, exist_ok=True)
     pages["elnino/weekly/index.html"] = _render_elnino(
         fetched, meta, R.S.BRIEF_DATE if hasattr(R, "S") else None,
