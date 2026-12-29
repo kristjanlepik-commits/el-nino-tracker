@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Put the newest issue's date and Nino 3.4 figure into the map at /elnino/.
+"""Put the newest issue's week and Nino 3.4 figure into the map at /elnino/.
 
     python3 scripts/update_map_weekly_line.py
 
 The map is an approved snapshot (D-408). Only the text inside two tags in
 its static HTML may change; every other byte stays:
 
-    <time id="weekof" datetime="2026-12-28">28 December</time>
+    <time id="weekof" datetime="2026-12-23">23 December</time>
     <b id="nino34">3.6</b>
 
-(data-weekly-issue and data-weekly-nino34 work too.) The date is the
-report's Monday, for a line that says "Report of"; the week measured is the
-snapshot's physical_state.issued. The words, sign and unit are the page's
+(data-weekly-issue and data-weekly-nino34 work too.) The line says "Week
+of", so the date is the week NOAA measured, the snapshot's
+physical_state.issued, not the report's Monday (editor, 2026-12-29). The words, sign and unit are the page's
 own, and they say "above normal", so a figure at or below zero is refused. The figure is the
 snapshot's nino34_weekly_traditional, the one the front page prints.
 Runs in every publish_all, so it also repairs itself. If it cannot do the
@@ -43,9 +43,13 @@ def fill(html, what, marker, put):
     return rx.sub(put, html)
 
 
-def updated(html, issue, nino34):
+def updated(html, issue, week, nino34):
     """The page with both values set, or ValueError saying why not."""
-    d = dt.date.fromisoformat(issue)
+    if not week:
+        raise ValueError(f"the {issue} snapshot has no measured week")
+    d = dt.date.fromisoformat(week)
+    if week > issue:
+        raise ValueError(f"measured week {week} is after issue {issue}")
     if not isinstance(nino34, (int, float)):
         raise ValueError(f"the {issue} snapshot has no Nino 3.4 figure")
     if round(nino34, 1) <= 0:
@@ -58,7 +62,7 @@ def updated(html, issue, nino34):
         if old.group(1) > issue:
             raise ValueError(f"the page already names {old.group(1)}, "
                              f"newer than issue {issue}")
-        return (m.group(1).replace(old.group(0), f'datetime="{issue}"')
+        return (m.group(1).replace(old.group(0), f'datetime="{week}"')
                 + f"{d.day} {d:%B}" + m.group(4))
 
     def figure(m):
@@ -76,19 +80,20 @@ def main():
         issue = max(p.parent.name for p in
                     (ROOT / "docs" / "briefs").glob("20*/index.html"))
         snap = json.loads((ROOT / "snapshots" / f"{issue}.json").read_text())
-        nino34 = (snap.get("physical_state") or {}).get("nino34_weekly_traditional")
+        state = snap.get("physical_state") or {}
+        week, nino34 = state.get("issued"), state.get("nino34_weekly_traditional")
         old = PAGE.read_bytes().decode("utf-8")
-        new = updated(old, issue, nino34)
+        new = updated(old, issue, week, nino34)
     except Exception as exc:
         print(f"WARNING: /elnino/ map line not updated: {exc}")
         return 0
     if new == old:
-        print(f"map weekly line already at {issue}")
+        print(f"map weekly line already at the week of {week}")
         return 0
     tmp = PAGE.with_suffix(".tmp")
     tmp.write_bytes(new.encode("utf-8"))
     os.replace(tmp, PAGE)
-    print(f"map weekly line set to {issue}, {nino34:+.1f} C")
+    print(f"map weekly line set to the week of {week}, {nino34:+.1f} C")
     return 0
 
 
