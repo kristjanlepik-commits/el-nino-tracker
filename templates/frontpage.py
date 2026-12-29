@@ -54,8 +54,34 @@ MAP_LINK_TITLE = "Where El Ni\u00f1o effects will surface"
 MAP_LINK_LINE = "Find your country, month by month"
 
 
+MAP_LINK_CSS = """/* The map's own paper and ink, not tokens: the band is a piece of that page,
+   so it does not change with this page's dark mode. */
+.maplink{display:grid;grid-template-columns:1fr 300px;align-items:center;
+ margin:26px 0 0;min-height:146px;overflow:hidden;background:#86a7b1;
+ color:#0d1a24;text-decoration:none}
+.maplink .x{padding:18px 24px}
+.maplink .t{display:block;font:500 30px/1.15 "%s",Georgia,serif}
+.maplink .d{display:block;margin-top:6px;
+ font:400 18px/1.35 "%s",Georgia,serif}
+.maplink img{display:block;width:300px;height:146px;
+ -webkit-mask-image:linear-gradient(90deg,#0000,#000 14%%);
+ mask-image:linear-gradient(90deg,#0000,#000 14%%)}
+.maplink:hover .t{text-decoration:underline;text-decoration-thickness:1px;
+ text-underline-offset:4px}
+.maplink:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:640px){
+ .maplink{grid-template-columns:1fr;margin-top:18px}
+ .maplink .x{order:2;padding:4px 16px 14px}
+ .maplink .t{font-size:23px}
+ .maplink .d{font-size:17px;margin-top:3px}
+ .maplink img{width:100%%;height:auto;-webkit-mask-image:none;mask-image:none}
+}
+"""
+
+
 def map_link(root_prefix):
-    """The band that leads to the map at /elnino/, or nothing.
+    """The band that leads to the map at /elnino/ and its styles, or nothing:
+    until launch this page comes out byte for byte as it did without it.
 
     IT SWITCHES ITSELF ON. D-408 puts the map at /elnino/ on launch day and
     the link must not appear before, while this page is republished by
@@ -66,13 +92,13 @@ def map_link(root_prefix):
     page_ = ROOT / "docs" / "elnino" / "index.html"
     if not (page_.exists() and (ROOT / "docs" / "front-map.jpg").exists()
             and 'id="gl"' in page_.read_text(encoding="utf-8")):
-        return ""
-    return ('<a class="maplink" href="%selnino/"><span class="x">'
+        return "", ""
+    return ('\n<a class="maplink" href="%selnino/"><span class="x">'
             '<span class="t">%s <span aria-hidden="true">&rarr;</span></span>'
             '<span class="d">%s</span></span>'
             '<img src="%sfront-map.jpg" width="1170" height="570" alt="">'
             '</a>' % (root_prefix, h(MAP_LINK_TITLE), h(MAP_LINK_LINE),
-                      root_prefix))
+                      root_prefix)), MAP_LINK_CSS % ((T.FONT_PROSE,) * 2)
 
 
 def load(issue):
@@ -815,6 +841,7 @@ def _crops_record_clause(d, n_marks):
 
 
 def page(d, canonical, og_image_url, root_prefix, desc, brief_date_iso):
+    _link, _link_css = map_link(root_prefix)
     # The map and the lede are isolated too: a failure in either leaves the
     # readings and the issue standing. A failed map draws no counts line,
     # since zeros there would state "0 drawn" as a finding.
@@ -904,29 +931,7 @@ body{{margin:0;background:var(--paper);color:var(--ink-soft);
 h1{{margin:14px 0 0;font-weight:400;font-size:31px;line-height:1.3;
  letter-spacing:-.012em;color:var(--ink-soft);max-width:46ch;text-wrap:pretty}}
 h1 b{{font-weight:500;color:var(--ink)}}
-/* The map's own paper and ink, not tokens: the band is a piece of that page,
-   so it does not change with this page's dark mode. */
-.maplink{{display:grid;grid-template-columns:1fr 300px;align-items:center;
- margin:26px 0 0;min-height:146px;overflow:hidden;background:#86a7b1;
- color:#0d1a24;text-decoration:none}}
-.maplink .x{{padding:18px 24px}}
-.maplink .t{{display:block;font:500 30px/1.15 "{prose}",Georgia,serif}}
-.maplink .d{{display:block;margin-top:6px;
- font:400 18px/1.35 "{prose}",Georgia,serif}}
-.maplink img{{display:block;width:300px;height:146px;
- -webkit-mask-image:linear-gradient(90deg,#0000,#000 14%);
- mask-image:linear-gradient(90deg,#0000,#000 14%)}}
-.maplink:hover .t{{text-decoration:underline;text-decoration-thickness:1px;
- text-underline-offset:4px}}
-.maplink:focus-visible{{outline:3px solid var(--ink);outline-offset:2px}}
-@media (max-width:640px){{
- .maplink{{grid-template-columns:1fr;margin-top:18px}}
- .maplink .x{{order:2;padding:4px 16px 14px}}
- .maplink .t{{font-size:23px}}
- .maplink .d{{font-size:17px;margin-top:3px}}
- .maplink img{{width:100%;height:auto;-webkit-mask-image:none;mask-image:none}}
-}}
-.stand{{margin:15px 0 0;font-size:17px;line-height:1.62;max-width:58ch;
+{map_css}.stand{{margin:15px 0 0;font-size:17px;line-height:1.62;max-width:58ch;
  color:var(--ink-faint);text-wrap:pretty}}
 .seclab{{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;
  border-bottom:1px solid var(--rule);padding-bottom:9px;margin-top:36px;
@@ -1103,8 +1108,7 @@ svg .mln{{font-family:"{prose}",Georgia,serif;font-size:12px;fill:var(--ink);
 <div class="asof"><span style="color:var(--ink)">Updated {updated}</span></div>
 
 <p class="standing">{standing}</p>
-<h1>{lede}</h1>
-{map_link}
+<h1>{lede}</h1>{map_link}
 <div class="seclab">Where, this week
 <span class="r">{mb_state}{mb_sst}</span></div>
 {mb_svg}
@@ -1243,7 +1247,7 @@ averaged</span></div>
                   + _safe_crops_clause(d, _mb["n_crops_rec"])) if map_ok else "",
         mb_sst=(" &middot; ocean field observed 7 days to %s"
                 % _mb["sst_date"]) if _mb.get("sst_date") else "",
-        map_link=map_link(root_prefix),
+        map_link=_link, map_css=_link_css,
         script=_mb["script"],
         form=email_capture_form(label="Subscribe"),
         promise=h(EMAIL_CAPTURE_PROMISE), ecss=EMAIL_FORM_CSS,
