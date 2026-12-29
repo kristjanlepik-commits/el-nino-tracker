@@ -77,6 +77,7 @@ TARGETS = [
     "docs/about.html",
     "docs/methodology.html",
     "docs/elnino/index.html",
+    "docs/elnino/weekly/index.html",
     "docs/briefs/index.html",
     "docs/fires/index.html",
     "docs/crops/index.html",
@@ -173,6 +174,7 @@ SHELL_TARGETS = {
     "docs/about.html",
     "docs/methodology.html",
     "docs/elnino/index.html",
+    "docs/elnino/weekly/index.html",
     "docs/briefs/index.html",
     # Same reasoning as the pages above: the capture surface must not be
     # taken down by a channel build failing.
