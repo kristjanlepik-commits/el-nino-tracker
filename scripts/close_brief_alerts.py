@@ -8,7 +8,7 @@ on a real outage.
 
 Closed only on what a reader sees, never on a run going green:
   - the issue's Monday archive, /briefs/<monday>/, returns 200, AND
-  - /elnino/, where readers land, links that issue or a later one, AND
+  - /elnino/weekly/, the weekly report, links that issue or a later one, AND
   - for a section-render alert, the front page names that issue or later.
 
 Alert titles carry the date the RUN failed (a Tuesday re-run, say), so each
@@ -51,7 +51,7 @@ def main():
     if out.returncode != 0:
         print("could not list issues:", out.stderr.strip()[:200])
         return
-    _, elnino = fetch("/elnino/")
+    _, elnino = fetch("/elnino/weekly/")
     linked = latest_issue_linked(elnino)
     _, front = fetch("/")
     for issue in json.loads(out.stdout or "[]"):
@@ -68,10 +68,10 @@ def main():
                                  or monday in front)
             if not live:
                 print(f"#{issue['number']} stays open: {monday} archive {code}, "
-                      f"/elnino/ links {linked or 'nothing'}")
+                      f"/elnino/weekly/ links {linked or 'nothing'}")
                 continue
             msg = (f"Resolved on the live site: the {monday} issue is live "
-                   f"(archive 200, /elnino/ links {linked}). Closed by "
+                   f"(archive 200, /elnino/weekly/ links {linked}). Closed by "
                    f"close_brief_alerts.py, which judges the page a reader "
                    f"sees, not a run going green.")
             subprocess.run(["gh", "issue", "close", str(issue["number"]), "-R",

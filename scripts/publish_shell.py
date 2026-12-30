@@ -208,9 +208,13 @@ def main() -> None:
     # impact outlook and numbered caveats. This page answers how big it
     # gets, and its order follows that question rather than April's.
     from templates.elnino_page import render as _render_elnino
-    pages["elnino/index.html"] = _render_elnino(
+    # D-408, 2027-01-05: the weekly report lives at /elnino/weekly/. The map
+    # at /elnino/ is a hand-published snapshot: only update_map_weekly_line.py
+    # changes it, and only inside its two marked tags.
+    (ROOT / "docs" / "elnino" / "weekly").mkdir(parents=True, exist_ok=True)
+    pages["elnino/weekly/index.html"] = _render_elnino(
         fetched, meta, R.S.BRIEF_DATE if hasattr(R, "S") else None,
-        root_prefix="../", briefs_href="../briefs/", asset_prefix="../")
+        root_prefix="../../", briefs_href="../../briefs/", asset_prefix="../../")
     # THE OLD build_public_html CALL FOR /elnino/ WAS HERE AND IS GONE.
     # It was assigned to _unused_elnino and read by nothing: a full page
     # rendered and discarded on every publish, left behind when the

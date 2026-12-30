@@ -580,14 +580,14 @@ def _full_issue(fetched, meta, brief_date, briefs_href):
             fetched["oni_history"] = {"by_year": by_year}
         html_text = R.build_public_html(
             fetched, fetched.get("_freshness") or {}, meta["headline_buckets"],
-            methodology_href="../methodology.html", brief_date_iso=di,
-            canonical_url=f"{PAGES_BASE_URL}/elnino/",
+            methodology_href="../../methodology.html", brief_date_iso=di,
+            canonical_url=f"{PAGES_BASE_URL}/elnino/weekly/",
             og_image_url=f"{PAGES_BASE_URL}/card.png",
-            world_map_href="../world-map.svg",
+            world_map_href="../../world-map.svg",
             prev_headline=R._load_prev_headline_smoothed(brief_date),
             prev_snapshot=_snap.load_prior_snapshot(before=brief_date),
             prev_headline_month=R._load_month_prior_headline_smoothed(brief_date),
-            briefs_href=briefs_href, root_prefix="../", is_front=False,
+            briefs_href=briefs_href, root_prefix="../../", is_front=False,
             asset_prefix=f"{briefs_href}{di}/")
         a = html_text.index(R.ISSUE_BODY_START) + len(R.ISSUE_BODY_START)
         b = html_text.index(R.ISSUE_BODY_END)
@@ -600,8 +600,8 @@ def _full_issue(fetched, meta, brief_date, briefs_href):
         return "", "", ""
 
 
-def render(fetched, meta, brief_date, root_prefix="../",
-           briefs_href="../briefs/", asset_prefix="../", is_archive=False):
+def render(fetched, meta, brief_date, root_prefix="../../",
+           briefs_href="../../briefs/", asset_prefix="../../", is_archive=False):
     phys = fetched.get("physical_state") or {}
     # THE ARCHIVE PAGE IS THE PUBLISHED VERSION and must not link to
     # itself. Found by rendering at archive depth rather than reasoning
@@ -707,7 +707,7 @@ def render(fetched, meta, brief_date, root_prefix="../",
      The description is the page's own generated finding with its markup
      stripped, so a crawler reads the sentence the reader reads and it
      regenerates with the data rather than being written once. -->
-{head_meta(title=_og_title, description=_og_desc, path="/elnino/")}
+{head_meta(title=_og_title, description=_og_desc, path="/elnino/weekly/")}
 <title>El Ni&ntilde;o 2026-27 &middot; {h(SITE_NAME)}</title>
 <style>{_BAND_CSS}
 {T.font_faces_css(root_prefix + "fonts/")}

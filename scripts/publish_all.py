@@ -77,6 +77,7 @@ TARGETS = [
     "docs/about.html",
     "docs/methodology.html",
     "docs/elnino/index.html",
+    "docs/elnino/weekly/index.html",
     "docs/briefs/index.html",
     "docs/fires/index.html",
     "docs/crops/index.html",
@@ -124,6 +125,8 @@ STEPS = [
     # would publish a sitemap describing the PREVIOUS run. Generated
     # rather than hand-written for the same reason the masthead is: a
     # list of 184 URLs maintained by hand is a list that is wrong.
+    # Two values in the hand-published map, from the newest issue.
+    ("map weekly line", [PY, "scripts/update_map_weekly_line.py"]),
     ("sitemap", [PY, "scripts/build_sitemap.py"]),
 ]
 
@@ -144,6 +147,7 @@ CHANNEL_OF_STEP = {
     "heat city pages": "heat",
     "notes": "notes",
     "youth pages": "youth",
+    "map weekly line": "elnino map",
     "sitemap": "shell",
 }
 
@@ -160,6 +164,7 @@ CHANNEL_PATH_PREFIXES = {
     "heat": "docs/heat/",
     "notes": "docs/notes/",
     "youth": "docs/youth/",
+    "elnino map": "docs/elnino/index.html",
 }
 
 # The ENSO shell. Invariant 1 in CLAUDE.md: the weekly brief always
@@ -173,6 +178,7 @@ SHELL_TARGETS = {
     "docs/about.html",
     "docs/methodology.html",
     "docs/elnino/index.html",
+    "docs/elnino/weekly/index.html",
     "docs/briefs/index.html",
     # Same reasoning as the pages above: the capture surface must not be
     # taken down by a channel build failing.
