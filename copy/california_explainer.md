@@ -14,11 +14,11 @@ next-2 and next-3 move with each forecast run. Print the forecast's issue time u
 
 ## headline
 
-How a warm sea fills a river in the sky
+Why California is flooding
 
 ## standfirst
 
-California's floods began far out over the Pacific. Here is how sea water becomes a river of vapour, and what happens when it meets the mountains.
+A very warm sea, a river in the sky, and mountains in its way. Here is how they add up to a flood.
 
 ## map-1
 
