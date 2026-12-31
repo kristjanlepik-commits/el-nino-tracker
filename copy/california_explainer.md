@@ -2,7 +2,7 @@
 
 EDITOR OWNS THIS FILE. Brief: `floods/CALIFORNIA_BRIEF.md`. Everything above the first `##` is notes and never renders.
 
-Written 31 December 2026 for 1 January. The page is seven screens (bath, sea, thermo, glass, river, mirror, sponge), then
+Written 31 December 2026 for 1 January. The page is seven screens (bath, sea, thermo, glass, river, mirror, sponge; `mirror` is now the mountain ridge), then
 rain, what comes next and El Niño, then the sources. In each screen, `-h` is the headline, `-p` the line under it and the rest are labels.
 
 FLO reviewed the earlier text: `research/california_copy_review_flo_2026-12-31.md`. FLO still has to check the screens and the sources.
@@ -22,7 +22,7 @@ A very warm sea, a river in the sky, and mountains in its way. Here is how they 
 
 ## bath-p
 
-You already know how it works: hot water, steam, a cold mirror.
+It starts like a hot bath: warm water fills the air with steam.
 
 ## sea-h
 
@@ -70,7 +70,7 @@ Warm sea
 
 ## mirror-h
 
-The mountains are the cold mirror.
+Then it hits the mountains.
 
 ## mirror-p
 
@@ -106,7 +106,7 @@ Did El Niño do this?
 
 ## src-pictures
 
-**The pictures.** The bath, tank, mirror, sponge, steam and rain are illustrations. Vapour is invisible; here it is drawn as mist, and its height in the tank is to scale. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from NOAA data.
+**The pictures.** The bath, jars, sponge, steam, rain and the air over the mountains are illustrations. Vapour is invisible; here it is drawn as mist, and each full jar stands for the same amount. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from NOAA data.
 
 ## src-sea
 
