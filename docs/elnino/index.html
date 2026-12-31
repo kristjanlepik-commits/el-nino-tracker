@@ -996,7 +996,7 @@ SG.addEventListener('click',e=>{ const b=e.target.closest('.ar'); if(!b)return; 
 const arrowOnMap=(e,d)=>{ if(d&&!open&&!phone&&e.target!==tb&&(e.target===document.body||say.contains(e.target))){e.preventDefault();go(clamp(Math.round(mT)+d,0,17));} };
 addEventListener('keydown',e=>{ if(e.target.id==='q')return; if(e.key==='Escape'){ if(open)close(); film(0); }
   const d={ArrowRight:1,ArrowLeft:-1}[e.key]; if(!d||!open||e.metaKey||e.ctrlKey||e.altKey||!ST.contains(document.activeElement))return arrowOnMap(e,d); e.preventDefault(); if(open.list)return go(clamp(Math.round(mT)+d,0,17)); const x=leaf(d); if(x)hop(()=>show(x)); else if(d>0&&!place&&Math.round(mT)<17)onward(); });
-let filmT=0,self=false,atPt=0; const pl=$('#play'), wait=()=>2100+230*HD()[Math.round(mT)][0].split(' ').length;
+let filmT=0,self=false,atPt=0; const pl=$('#play'), wait=()=>3900+300*HD()[Math.round(mT)][0].split(' ').length;
 const busy=()=>document.hidden||!seen||SG.getBoundingClientRect().top<-SG.clientHeight*.25||!tip.hidden&&performance.now()-atPt<5000||[...SG.querySelectorAll(':focus-visible')].some(x=>x!==pl);
 const roll=()=>{ if(busy()){filmT=setTimeout(roll,700);return;} const i=Math.round(mT); hover(null); if(i>16){ const s=self; film(0); if(s)go(DATA.opens); return; } go(i+1); filmT=setTimeout(roll,wait()); };
 function film(v,own_){ clearTimeout(filmT); const was=filmT; filmT=0; self=!!(v&&own_); if(v){ if(intro)endIntro(); if(calmOn)calm(false); if(!own_)go(Math.round(mT)>16?0:Math.round(mT)+1); filmT=setTimeout(roll,wait()); } if(v||was||!pl.textContent){ pl.textContent=v?S_.pause:S_.play; pl.className=v?'on':''; } }
@@ -1065,7 +1065,7 @@ function tick(now){ requestAnimationFrame(tick); let dt=clamp((now-last)/1000,0,
   const idle=now-lastMove>60000&&!intro; if(still||idle||!gl){ if(!dirty&&lensK===lensT&&Math.abs(m-mT)<.001&&!(amount&&amount.t<1))return; }
   if(intro&&!q.has('it'))stepIntro(dt); const pm=m; if(!intro){const st=calmOn||foodOn?0:1; sea=still?st:sea+(st-sea)*(1-Math.exp(-dt*9));}
   if(q.has('it')){} else if(still||!gl){m=dragT?Math.round(mT):mT;lensK=lensT;ring=0;front=9;sea=calmOn||foodOn?0:1;ptr[2]=0;}
-  else{ T+=dt*(idle?0:1); m+=(mT-m)*(1-Math.exp(-dt*(dragT?16:5.5))); if(Math.abs(mT-m)<.0008)m=mT; wind+=(clamp((m-pm)/Math.max(dt,.004)*.22,-1.6,1.6)-wind)*(1-Math.exp(-dt*9)); lensK=clamp(lensK+Math.sign(lensT-lensK)*dt*2.8,0,1); if(Math.abs(lensK-lensT)<.03)lensK=lensT;
+  else{ T+=dt*(idle?0:1); m+=(mT-m)*(1-Math.exp(-dt*(dragT?16:filmT?2:5.5))); if(Math.abs(mT-m)<.0008)m=mT; wind+=(clamp((m-pm)/Math.max(dt,.004)*.22,-1.6,1.6)-wind)*(1-Math.exp(-dt*9)); lensK=clamp(lensK+Math.sign(lensT-lensK)*dt*2.8,0,1); if(Math.abs(lensK-lensT)<.03)lensK=lensT;
     if(!intro&&!calmOn&&front<9){front+=dt*3.1;ring=1-sm(2.4,3.4,front);if(front>3.8){front=9;ring=0;}} ptr[2]+=(ptrT-ptr[2])*(1-Math.exp(-dt*8)); }
   if(amount&&amount.t<1){ amount.t=still?1:Math.min(1,amount.t+dt/1.5); amount.draw(clamp(amount.t,0,1)); }
   knob.style.left=TX(m)+'px'; speak(); layout(); placeLabels(dt); render(); drawFields(); if(!cv.classList.contains('on'))cv.classList.add('on'); dirty=false; window.__f=(window.__f||0)+1; }
