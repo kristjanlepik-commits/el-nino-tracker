@@ -70,11 +70,11 @@ Warm sea
 
 ## lift-h
 
-The warm sea tops it up.
+One last drink before land.
 
 ## lift-p
 
-Just before land, the river passes over the warm water. More vapour rises into it there, giving it more rain to drop.
+Right before it hits California, the river crosses record-warm water and soaks up even more.
 
 ## mirror-h
 
