@@ -266,12 +266,14 @@ h1 { font-weight: 500; font-size: clamp(42px, 7vw, 76px); line-height: 1; letter
 
 :root{--ca-ink:#0d1a24;--bone:#f1f0ec;--pad:24px}
 #stage *{box-sizing:border-box;margin:0}
-html{scroll-snap-type:y proximity;-webkit-text-size-adjust:100%}
+html{scroll-snap-type:y mandatory;-webkit-text-size-adjust:100%}
 #stage{font:400 19px/1.42 Spectral,Georgia,serif;color:var(--bone);overflow-x:clip}
 #gl{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;display:block}
 #stage{position:relative;touch-action:pan-y}
 #stage{line-height:1.42;color:var(--bone)}
-#stage section{height:135vh;height:135svh;position:relative;scroll-snap-align:start}
+/* one flick, one screen (Kristjan: "it seems to almost skip some pages") */
+#stage section{height:100vh;height:100svh;position:relative;scroll-snap-align:start;scroll-snap-stop:always}
+.mast-over,#after{scroll-snap-align:start;scroll-snap-stop:always}
 #stage section>*{position:fixed;will-change:opacity}
 #stage section:not(.on)>*{visibility:hidden}
 #stage .words{left:var(--pad);top:max(26px,env(safe-area-inset-top));width:min(calc(100vw - 48px),620px)}
@@ -341,7 +343,6 @@ html{scroll-snap-type:y proximity;-webkit-text-size-adjust:100%}
 #stage [data-l=m1]{text-align:center}
 #stage [data-l=m1] span{max-width:5.6em;margin:0 auto;white-space:normal;text-wrap:balance}
 #stage [data-s=bath] .words p{max-width:17em}
-#stage [data-s=sponge]{height:185vh;height:185svh}
 
 
 .ebd { margin:38px 0 0; border-top:3px solid var(--ink); padding-top:17px;
@@ -777,13 +778,22 @@ const stageEl=document.querySelector('#stage'); let dy=-1;
 let last=0,clock=20,slow=0,cnt=0,tried=0;
 function frame(now){ const raw=now-last, dt=Math.min(.05,raw/1000||0); last=now; const T=clamp((scrollY-stageEl.offsetTop)/SEC[0].offsetHeight,0,LAST+.35);
   { const d=Math.max(0,stageEl.offsetTop-scrollY); if(d!==dy){ dy=d; document.documentElement.style.setProperty('--dy',d+'px'); } }
-  if(cur===null||STILL||Math.abs(T-cur)>1.4)cur=T; else cur+=(T-cur)*(1-Math.exp(-dt*11)); DT=dt;
+  if(cur===null||STILL||Math.abs(T-cur)>3)cur=T; else { const d=(T-cur)*(1-Math.exp(-dt*11)), m=dt*2.6; cur+=clamp(d,-m,m); } DT=dt;      // a fast scroll still passes through every screen
   if(!(STILL&&!moved&&Math.abs(T-shown)<.0005)&&scrollY<after.offsetTop){ shown=T; moved=false; if(!STILL)clock+=dt; words(cur);
     const near=Math.min(Math.round(cur),LAST), p=cur-near, same=(p>0&&ORDER[near]===ORDER[near+1])||(p<0&&ORDER[near]===ORDER[near-1]), veil=same||(near===LAST&&p>0)?0:clamp((Math.abs(p)-.355)/.125), was=ACTIVE; ACTIVE=ORDER[near]; if(ACTIVE!=='tank'&&was==='tank')heatUser=null;
     if(G){ G.viewport(0,0,cv.width,cv.height); paint(near,p,veil,clock); }
     // give up sharpness before smoothness
     if(!STILL&&raw<200){ slow+=raw; if(++cnt===24){ if(slow/24>24&&q>.6&&tried<6){ q=Math.max(.6,q*.84); tried++; size(); } slow=0; cnt=0; } } }
   requestAnimationFrame(frame); }
+// One swipe or turn of the wheel, one screen. The browser alone either stops between two screens or, with small wheel steps, never leaves the first.
+{ let until=0, step=0, used=false, sum=0, lastT=0, lastA=0, dir=0; const tops=()=>[0,...SEC.slice(1).map(e=>stageEl.offsetTop+e.offsetTop),after.offsetTop];
+  const to=y=>scrollTo({top:y,behavior:STILL?'instant':'smooth'});
+  addEventListener('wheel',e=>{ if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||!e.deltaY)return; const T=tops(), end=T[T.length-1], y=scrollY, d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?H:1), now=e.timeStamp, a=Math.abs(d), quiet=now-lastT, turn=d*dir<0;
+    if(quiet>200||turn||(now>until&&(a>lastA*1.5+8||(now-step>1300&&a>=30)))){ used=false; if(quiet>400||turn)sum=0; }        // a new push, not the tail of the last one
+    lastT=now; lastA=a; dir=d;
+    if(!used&&y>end-2&&(d>0||y+d>end))return;                                                     // below the screens the page scrolls as any other
+    e.preventDefault(); if(used||now<until)return; sum+=d; if(Math.abs(sum)<16)return;
+    let i=0; while(i<T.length-1&&T[i+1]<=y+2)i++; const n=d>0?Math.min(i+1,T.length-1):y>T[i]+2?i:Math.max(i-1,0); used=true; sum=0; step=now; until=now+650; to(T[n]); },{passive:false}); }
 function go(){ q=Math.min(devicePixelRatio||1,innerWidth>=1000?1.25:1.6); layout(); requestAnimationFrame(frame); }
 let rt; addEventListener('resize',()=>{ if(document.documentElement.clientWidth===W&&Math.abs(innerHeight-H)<110&&'ontouchstart' in window)return; clearTimeout(rt); rt=setTimeout(layout,80); });
 Promise.race([Promise.all(['500 27px Spectral','400 17px Spectral'].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,1500))]).then(go,go);
