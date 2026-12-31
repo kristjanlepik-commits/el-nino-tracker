@@ -62,7 +62,7 @@ Then came a river in the sky.
 
 ## river-p
 
-On Tuesday, this band of vapour carried as much water as 48 Mississippis. Just before land, it crossed the warm sea.
+At its peak on Tuesday, this band of vapour carried as much water as 48 Mississippis. Just before land, it crossed the warm sea.
 
 ## river-sea
 
@@ -106,7 +106,7 @@ Did El Niño do this?
 
 ## src-pictures
 
-**The pictures.** The bath, tank, mirror, sponge, steam and rain are illustrations. Vapour is invisible; here it is drawn as mist, and its height in the tank is to scale. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from measurements and NOAA's analysis.
+**The pictures.** The bath, tank, mirror, sponge, steam and rain are illustrations. Vapour is invisible; here it is drawn as mist, and its height in the tank is to scale. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from NOAA data.
 
 ## src-sea
 
