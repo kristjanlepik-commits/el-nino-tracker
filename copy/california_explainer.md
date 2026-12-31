@@ -5,9 +5,7 @@ EDITOR OWNS THIS FILE. Brief: `floods/CALIFORNIA_BRIEF.md`. Everything above the
 Written 31 December 2026 for 1 January. The sea leads, as Kristjan asked. Order on the page: sea, river, mountains,
 ground, rain so far, El Niño, what comes next.
 
-**FLO, please confirm before publish:** sea-2, sea-3, sea-4 and river-2 (the science is general, not from a payload; sea-4 is
-NASA Earth Observatory, 14 December, already used on the El Niño map); the 48 in river-3, which has no payload field yet;
-"saturated by Friday" in ground-2 (from the brief).
+FLO reviewed every line on 31 December: `research/california_copy_review_flo_2026-12-31.md`. Its corrections are in.
 
 **Out of date after Friday 1 January:** river-6, river-7, ground-2, next-1. Rewrite on 2 January with what was measured.
 next-2 and next-3 move with each forecast run. Print the forecast's issue time under scenes 3 and 7.
@@ -34,7 +32,7 @@ Warm water evaporates faster, and warmer air can hold more of it: about 4% more 
 
 ## sea-4
 
-Why is the sea so warm? NASA points to El Niño, on top of a marine heatwave that began in December 2025.
+**Right along the coast it is 6.0°F (3.3°C) above normal,** the warmest for late December in records going back to 1981. NASA points to El Niño, on top of a marine heatwave that began off Southern California in December 2025.
 
 ## river-1
 
@@ -50,11 +48,11 @@ It ran east for thousands of miles, above the ocean that feeds it, towards Calif
 
 ## river-4
 
-**On Tuesday afternoon it was strongest at San Francisco.** The longer the bar, the more vapour is reaching that part of the coast.
+**On Tuesday afternoon it was strongest near San Francisco.** The longer the bar, the more vapour is reaching that part of the coast.
 
 ## river-5
 
-**Then it slid south and weakened:** Monterey on Tuesday night, Santa Barbara on Wednesday. Dark strokes show what has happened, and they end here.
+**Then it slid south and weakened:** Monterey on Tuesday night, Point Conception on Wednesday. Dark strokes show what has happened, and they end here.
 
 ## river-6
 
@@ -78,7 +76,7 @@ From Monday to Wednesday, 2.9 inches (74 mm) fell at San Jose airport. On a ridg
 
 ## ground-2
 
-Dry soil soaks up rain until it is full. NOAA expects that by Friday. After that, the rain runs off.
+Dry soil soaks up rain until it is full. NOAA expects that in Southern California by Friday. After that, the rain runs off.
 
 ## ground-3
 
@@ -98,7 +96,7 @@ San Diego has had 2.8 times its normal rain, Los Angeles 2.1 times and San Franc
 
 ## elnino-2
 
-Two strong El Niños brought Los Angeles more than 30 inches (760 mm) of rain, in 1982-83 and 1997-98. A third, in 2015-16, brought 6.9 (175 mm). Normal is 12.6 (320 mm).
+Eight of the nine strong El Niño winters since 1950 were wetter than normal in Los Angeles. The ninth, 2015-16, brought 6.9 inches (175 mm). Normal is 12.6 (320 mm).
 
 ## next-1
 
