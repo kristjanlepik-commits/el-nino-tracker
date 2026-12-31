@@ -2,15 +2,15 @@
 
 EDITOR OWNS THIS FILE. Brief: `floods/CALIFORNIA_BRIEF.md`. Everything above the first `##` is notes and never renders.
 
-Written 31 December 2026 for 1 January. The sea leads, as Kristjan asked. Order on the page: sea, river, mountains,
-ground, rain so far, El Niño, what comes next.
+Written 31 December 2026 for 1 January. The page is seven screens (bath, sea, thermo, glass, river, mirror, sponge), then
+rain, what comes next and El Niño, then the sources. In each screen, `-h` is the headline, `-p` the line under it and the rest are labels.
 
-FLO reviewed every line on 31 December: `research/california_copy_review_flo_2026-12-31.md`. Its corrections are in.
+FLO reviewed the earlier text: `research/california_copy_review_flo_2026-12-31.md`. FLO still has to check the screens and the sources.
 
-river-2, river-5 and river-7 are not on the page (Design cut them, 31 December). They stay here because the build asks for all seven.
+**Not on the page now:** air, map-1 to 4, river-1 to 7, mountains, ground-1, ground-2. Kept until the build stops asking for them.
 
-**Out of date after Friday 1 January:** river-6, river-7, ground-2, next-1. Rewrite on 2 January with what was measured.
-next-2 and next-3 move with each forecast run. Print the forecast's issue time under scenes 3 and 7.
+**Out of date after Friday 1 January:** sponge-forecast, next-1, src-risk. Rewrite on 2 January with what was measured.
+next-2 and next-3 move with each forecast run.
 
 ## headline
 
@@ -19,6 +19,110 @@ Why California is flooding
 ## standfirst
 
 A very warm sea, a river in the sky, and mountains in its way. Here is how they add up to a flood.
+
+## bath-p
+
+You already know how it works: hot water, steam, a cold mirror.
+
+## sea-h
+
+This winter, the Pacific is the bath.
+
+## sea-p
+
+Red is where the sea is warmer than normal.
+
+## sea-california
+
+6°F warmer
+
+## sea-elnino
+
+nearly 7°F warmer
+
+## thermo-h
+
+The sea along California is the warmest on record for late December.
+
+## thermo-p
+
+Each scratch is one December, back to 1981.
+
+## glass-h
+
+Warmer sea, wetter air.
+
+## glass-p
+
+Water rises off the sea as vapour. Over a sea this warm, the air can hold a quarter more of it.
+
+## river-h
+
+Then came a river in the sky.
+
+## river-p
+
+On Tuesday, this band of vapour carried as much water as 48 Mississippis. Just before land, it crossed the warm sea.
+
+## river-sea
+
+Warm sea
+
+## mirror-h
+
+The mountains are the cold mirror.
+
+## mirror-p
+
+They push the wet air up. It cools, and the vapour turns to rain.
+
+## mirror-ridge
+
+ridge above Los Gatos
+
+## sponge-h
+
+The ground is the sponge.
+
+## sponge-p
+
+Dry, it soaks up the rain. Full, it can't, and the water runs off.
+
+## sponge-forecast
+
+NOAA expects Southern California's ground to be full by Friday.
+
+## ask-rain
+
+How bad is it?
+
+## ask-next
+
+Is more rain coming?
+
+## ask-elnino
+
+Did El Niño do this?
+
+## src-pictures
+
+**The pictures.** The bath, tank, mirror, sponge, steam and rain are illustrations. Vapour is invisible; here it is drawn as mist, and its height in the tank is to scale. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from measurements and NOAA's analysis.
+
+## src-sea
+
+**The sea.** NOAA OISST, 24 to 28 December, preliminary. Normal is 1991 to 2020; records go back to 1981. Along California means 32 to 38 N, 117 to 124 W: 17.6°C now, 14.2°C normal. Air can hold about 7% more vapour for each 1°C, so about 25% more here. That is a limit, not a measure of extra rain. Farther out, the sea under this river was close to normal. The warm sea did not make the river; it could add to it near land.
+
+## src-river
+
+**The river in the sky.** NOAA analysis for Tuesday morning, 29 December, from the run of {river_run}. At its peak, early that day, it carried 29 million cubic feet (814,000 cubic metres) of water a second. Mississippi: average flow at the mouth, USGS.
+
+## src-rain
+
+**Rain.** NOAA ACIS gauges, preliminary, to 30 December (Los Angeles to 29 December). From 28 to 30 December: Santa Cruz 91 mm, the ridge above Los Gatos 250 mm, San Jose 74 mm. In the chart, each pale line is one past winter; Los Angeles and San Francisco are the downtown gauges. Forecast: ECMWF, 51 runs, scaled to each gauge; the band holds the middle 8 in 10 runs. El Niño winters: Los Angeles downtown, 1 October to 30 June.
+
+## src-risk
+
+**Flood risk.** NOAA Weather Prediction Center, excessive rainfall outlook, Friday 4 a.m. to Saturday 4 a.m. in California, issued {risk_issued}. High means at least a 70% chance of rain heavy enough for flash floods within 25 miles of a point.
 
 ## map-1
 
