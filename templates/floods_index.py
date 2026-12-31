@@ -80,6 +80,8 @@ def _pieces(today):
 
     out = []
     for src in sorted((ROOT / "floods" / "data").glob("payload_*.json")):
+        if " " in src.name:                 # a stray copy ("payload_x 2.json") would list its piece twice
+            continue
         try:
             payload = json.loads(src.read_text())
         except ValueError:
@@ -245,9 +247,13 @@ def render(root_prefix="../", today="2026-08-30"):
     # the index never points at a page that is not there, and the explainer
     # is never an orphan once it is.
     expl = ""
+    if (ROOT / "docs/floods/a-river-in-the-sky/index.html").exists():       # Editor's headline and standfirst
+        expl = ('<a class="fxexpl" href="a-river-in-the-sky/"><span>Explainer &middot; 31 December 2026</span>'
+                '<b>Why California is flooding</b><em>A very warm sea, a river in the sky, and mountains in its way. '
+                'Here is how they add up to a flood.</em></a>')
     if (ROOT / "docs/floods/how-a-flood-is-made/index.html").exists():
         es = (ROOT / "docs/floods/asi-se-forma-una-inundacion/index.html").exists()
-        expl = ('<a class="fxexpl" href="how-a-flood-is-made/"><span>Explainer &middot; 16 October 2026</span>'
+        expl += ('<a class="fxexpl" href="how-a-flood-is-made/"><span>Explainer &middot; 16 October 2026</span>'
                 '<b>How a flood is made</b><em>Barcelona&#x27;s record day, the sea, the air, the pump and the '
                 'ground, and this weekend in ECMWF&#x27;s forecast.</em></a>'
                 + ('<p class="fxnote"><a href="asi-se-forma-una-inundacion/" lang="es" hreflang="es">'

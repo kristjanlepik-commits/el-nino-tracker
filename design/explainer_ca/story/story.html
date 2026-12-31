@@ -1,0 +1,17 @@
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="stage">
+<section data-s="bath"><div class="words"><h1>{headline}</h1><p>{bath-p}</p></div><p class="cue" aria-hidden="true">Scroll</p></section>
+<section data-s="sea"><div class="words"><h2>{sea-h}</h2><p>{sea-p}</p></div>
+  <div class="lab ink" data-l="cal"><b>California</b><span>{sea-california}</span></div><div class="lab" data-l="belt"><b>El Niño</b><span>{sea-elnino}</span></div></section>
+<section data-s="thermo"><div class="words"><h2>{thermo-h}</h2><p>{thermo-p}</p></div><p class="sr">Normal is 58°F. The old record was 62°F, in 2014. This year it is 64°F.</p></section>
+<section data-s="glass"><div class="words"><h2>{glass-h}</h2><p>{glass-p}</p></div>
+  <div class="lab" data-l="norm"><b>Normal December</b><span>Four jars</span></div><div class="lab new" data-l="more"><div id="more"><b>This December</b><span>One jar more</span></div></div><div class="lab big" data-l="temp"><b><span class="sea">Sea </span><i id="temp">58°F</i></b></div>
+  <div class="heat"><label for="heat">Drag to warm the sea</label><input id="heat" type="range" min="0" max="100" value="0" aria-valuetext="58°F, normal"><div class="ends"><span>Normal</span><span>Now</span></div></div></section>
+<section data-s="river"><div class="words"><h2>{river-h}</h2><p>{river-p}</p></div>
+  <div class="lab ink" data-l="cal2"><b>California</b></div><div class="lab" data-l="hot"><span>{river-sea}</span></div></section>
+<section data-s="river"><div class="words"><h2>{lift-h}</h2><p>{lift-p}</p></div>
+  <div class="lab ink" data-l="cal3"><b>California</b></div><div class="lab" data-l="hot2"><b>{river-sea}</b><span>{sea-california}</span></div></section>
+<section data-s="ridge"><div class="words"><h2>{mirror-h}</h2><p>{mirror-p}</p></div>
+  <div class="lab" data-l="m0"><b>3.6 in</b><span>Santa Cruz</span></div><div class="lab big" data-l="m1"><b>9.85 in</b><span>{mirror-ridge}</span></div><div class="lab" data-l="m2"><b>2.9 in</b><span>San Jose</span></div><p class="tip">Rain, 28 to 30 December.</p></section>
+<section data-s="sponge"><div class="words"><h2>{sponge-h}</h2><p>{sponge-p}</p></div><p class="fc"><b>Forecast</b>{sponge-forecast}</p></section>
+</div>
