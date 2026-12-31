@@ -22,8 +22,8 @@
     "tracked": 97,
     "anomalous": 7,
     "record": 7,
-    "record_among_anomalous": 3,
-    "at_least_2x": 9,
+    "record_among_anomalous": 5,
+    "at_least_2x": 10,
     "at_least_3x": 4,
     "drawn": 7,
     "_definitions": {
@@ -50,26 +50,19 @@
       {
         "iso": "VEN",
         "region": "Venezuela",
-        "z": 6.06,
-        "multiple": 2.7,
+        "z": 5.65,
+        "multiple": 2.5,
         "why": "z"
       },
       {
         "iso": "ZWE",
         "region": "Zimbabwe",
-        "z": 4.6,
-        "multiple": 4.0,
-        "why": "z"
-      },
-      {
-        "iso": "TUR",
-        "region": "Turkey",
-        "z": 4.22,
-        "multiple": 3.5,
+        "z": 5.07,
+        "multiple": 4.6,
         "why": "z"
       }
     ],
-    "n": 3,
+    "n": 2,
     "gate_cap": 20,
     "gate_cap_binding": false
   },
@@ -85,10 +78,10 @@
   ],
   "events": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "Zimbabwe",
       "title": "Well clear of its 2015 record week",
-      "stat": "4.0x",
+      "stat": "4.6x",
       "stat_label": "same-week mean, 14 yrs",
       "attribution": null,
       "anomalous": true,
@@ -104,40 +97,84 @@
           "multiple",
           "record"
         ],
-        "z": 4.6,
-        "multiple": 4.0,
+        "z": 5.07,
+        "multiple": 4.6,
         "rank_in_record": 1
       },
       "pinned": false,
       "volume_context": false,
       "multiple_unstable": true,
-      "z": 4.6,
+      "z": 5.07,
       "land_use": {
-        "cropland_ratio": 0.444,
+        "cropland_ratio": 0.405,
         "reading": "depleted",
-        "detections_on_crop_pct": 4.79,
+        "detections_on_crop_pct": 4.36,
         "country_land_crop_pct": 10.77,
-        "n_detections_sampled": 192,
-        "detections_on_crop": 9.2,
+        "n_detections_sampled": 206,
+        "detections_on_crop": 9.0,
         "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
-        "recur_pct": 21.4,
-        "night_pct": 55.2,
-        "frp_median": 3.46,
-        "n_detections": 192,
-        "peak_to_median_day": 1.48,
+        "recur_pct": 32.5,
+        "night_pct": 58.7,
+        "frp_median": 3.43,
+        "n_detections": 206,
+        "peak_to_median_day": 1.26,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/zimbabwe/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
+      "region": "Canada",
+      "title": "Well clear of its 2024 record week",
+      "stat": "3.1x",
+      "stat_label": "same-week mean, 14 yrs",
+      "attribution": "non_enso",
+      "anomalous": true,
+      "qualifies_on": [
+        "z",
+        "multiple",
+        "record"
+      ],
+      "strength": {
+        "verdict": "corroborated",
+        "signals": [
+          "z",
+          "multiple",
+          "record"
+        ],
+        "z": 2.57,
+        "multiple": 3.1,
+        "rank_in_record": 1
+      },
+      "pinned": true,
+      "volume_context": false,
+      "multiple_unstable": true,
+      "z": 2.57,
+      "land_use": {
+        "withheld": "insufficient_sample",
+        "detections_on_crop": 12.5
+      },
+      "persistence": {
+        "recur_pct": 0.0,
+        "night_pct": 51.9,
+        "frp_median": 4.73,
+        "n_detections": 420,
+        "peak_to_median_day": 2.83,
+        "verdict": "fire_like",
+        "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
+      },
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
+      "href": "fires/canada/"
+    },
+    {
+      "date": "2026-12-30",
       "region": "Turkey",
-      "title": "Well clear of its 2020 record week",
-      "stat": "3.5x",
+      "title": "Just past its 2020 record week",
+      "stat": "2.6x",
       "stat_label": "same-week mean, 14 yrs",
       "attribution": null,
       "anomalous": true,
@@ -153,129 +190,40 @@
           "multiple",
           "record"
         ],
-        "z": 4.22,
-        "multiple": 3.5,
+        "z": 2.42,
+        "multiple": 2.6,
         "rank_in_record": 1
       },
       "pinned": false,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 4.22,
+      "z": 2.42,
       "land_use": {
-        "cropland_ratio": 3.812,
+        "cropland_ratio": 3.797,
         "reading": "enriched",
-        "detections_on_crop_pct": 89.47,
+        "detections_on_crop_pct": 89.12,
         "country_land_crop_pct": 23.47,
-        "n_detections_sampled": 1283,
-        "detections_on_crop": 1147.9,
+        "n_detections_sampled": 961,
+        "detections_on_crop": 856.5,
         "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
         "recur_pct": 0.0,
-        "night_pct": 5.4,
-        "frp_median": 4.77,
-        "n_detections": 1283,
-        "peak_to_median_day": 1.7,
+        "night_pct": 5.6,
+        "frp_median": 5.07,
+        "n_detections": 961,
+        "peak_to_median_day": 2.05,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/turkey/"
     },
     {
-      "date": "2026-12-29",
-      "region": "New Zealand",
-      "title": "Second-heaviest of 15 seasons",
-      "stat": "3.4x",
-      "stat_label": "same-week mean, 14 yrs",
-      "attribution": null,
-      "anomalous": true,
-      "qualifies_on": [
-        "z",
-        "multiple"
-      ],
-      "strength": {
-        "verdict": "corroborated",
-        "signals": [
-          "z",
-          "multiple"
-        ],
-        "z": 2.65,
-        "multiple": 3.4,
-        "rank_in_record": 2
-      },
-      "pinned": false,
-      "volume_context": false,
-      "multiple_unstable": true,
-      "z": 2.65,
-      "land_use": {
-        "withheld": "insufficient_sample",
-        "detections_on_crop": 3.0
-      },
-      "persistence": {
-        "recur_pct": 0.0,
-        "night_pct": 78.4,
-        "frp_median": 5.59,
-        "n_detections": 153,
-        "peak_to_median_day": 12.56,
-        "verdict": "fire_like",
-        "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
-      },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
-      "href": "fires/new-zealand/"
-    },
-    {
-      "date": "2026-12-29",
-      "region": "Bolivia",
-      "title": "Second-heaviest of 15 seasons",
-      "stat": "2.9x",
-      "stat_label": "same-week mean, 14 yrs",
-      "attribution": null,
-      "anomalous": true,
-      "qualifies_on": [
-        "z",
-        "multiple"
-      ],
-      "strength": {
-        "verdict": "corroborated",
-        "signals": [
-          "z",
-          "multiple"
-        ],
-        "z": 2.23,
-        "multiple": 2.9,
-        "rank_in_record": 2
-      },
-      "pinned": false,
-      "volume_context": false,
-      "multiple_unstable": false,
-      "z": 2.23,
-      "land_use": {
-        "cropland_ratio": 1.78,
-        "reading": "enriched",
-        "detections_on_crop_pct": 2.83,
-        "country_land_crop_pct": 1.59,
-        "n_detections_sampled": 2139,
-        "detections_on_crop": 60.5,
-        "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
-      },
-      "persistence": {
-        "recur_pct": 0.0,
-        "night_pct": 37.0,
-        "frp_median": 5.49,
-        "n_detections": 2139,
-        "peak_to_median_day": 1.23,
-        "verdict": "fire_like",
-        "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
-      },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
-      "href": "fires/bolivia/"
-    },
-    {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "Venezuela",
       "title": "Well clear of its 2018 record week",
-      "stat": "2.7x",
+      "stat": "2.5x",
       "stat_label": "same-week mean, 14 yrs",
       "attribution": null,
       "anomalous": true,
@@ -291,32 +239,77 @@
           "multiple",
           "record"
         ],
-        "z": 6.06,
-        "multiple": 2.7,
+        "z": 5.65,
+        "multiple": 2.5,
         "rank_in_record": 1
       },
       "pinned": false,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 6.06,
+      "z": 5.65,
       "land_use": {
         "withheld": "no_mask_coverage",
         "detections_on_crop": null
       },
       "persistence": {
-        "recur_pct": 9.3,
-        "night_pct": 22.4,
-        "frp_median": 5.34,
-        "n_detections": 10811,
-        "peak_to_median_day": 1.16,
+        "recur_pct": 9.0,
+        "night_pct": 24.3,
+        "frp_median": 5.32,
+        "n_detections": 9987,
+        "peak_to_median_day": 1.26,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/venezuela/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
+      "region": "Bolivia",
+      "title": "Second-heaviest of 15 seasons",
+      "stat": "2.4x",
+      "stat_label": "same-week mean, 14 yrs",
+      "attribution": null,
+      "anomalous": true,
+      "qualifies_on": [
+        "multiple"
+      ],
+      "strength": {
+        "verdict": "multiple_only",
+        "signals": [
+          "multiple"
+        ],
+        "z": 1.78,
+        "multiple": 2.4,
+        "rank_in_record": 2
+      },
+      "pinned": false,
+      "volume_context": false,
+      "multiple_unstable": false,
+      "z": 1.78,
+      "land_use": {
+        "cropland_ratio": 1.852,
+        "reading": "enriched",
+        "detections_on_crop_pct": 2.94,
+        "country_land_crop_pct": 1.59,
+        "n_detections_sampled": 1784,
+        "detections_on_crop": 52.5,
+        "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
+      },
+      "persistence": {
+        "recur_pct": 0.0,
+        "night_pct": 35.0,
+        "frp_median": 6.08,
+        "n_detections": 1784,
+        "peak_to_median_day": 3.0,
+        "verdict": "fire_like",
+        "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
+      },
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
+      "href": "fires/bolivia/"
+    },
+    {
+      "date": "2026-12-30",
       "region": "Brazil",
       "title": "Second-heaviest of 15 seasons",
       "stat": "2.4x",
@@ -333,80 +326,89 @@
           "z",
           "multiple"
         ],
-        "z": 2.53,
+        "z": 2.1,
         "multiple": 2.4,
         "rank_in_record": 2
       },
       "pinned": false,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 2.53,
+      "z": 2.1,
       "land_use": {
-        "cropland_ratio": 0.173,
+        "cropland_ratio": 0.187,
         "reading": "depleted",
-        "detections_on_crop_pct": 1.2,
+        "detections_on_crop_pct": 1.29,
         "country_land_crop_pct": 6.9,
-        "n_detections_sampled": 19588,
-        "detections_on_crop": 234.3,
+        "n_detections_sampled": 20298,
+        "detections_on_crop": 261.3,
         "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
-        "recur_pct": 2.4,
-        "night_pct": 39.3,
-        "frp_median": 4.79,
-        "n_detections": 19588,
-        "peak_to_median_day": 1.28,
+        "recur_pct": 3.4,
+        "night_pct": 39.1,
+        "frp_median": 4.85,
+        "n_detections": 20298,
+        "peak_to_median_day": 1.24,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/brazil/"
     },
     {
-      "date": "2026-12-29",
-      "region": "Canada",
-      "title": "Fourth-heaviest of 15 seasons",
-      "stat": "2.1x",
+      "date": "2026-12-30",
+      "region": "Vietnam",
+      "title": "Just past its 2013 record week",
+      "stat": "2.3x",
       "stat_label": "same-week mean, 14 yrs",
-      "attribution": "non_enso",
+      "attribution": null,
       "anomalous": true,
       "qualifies_on": [
-        "multiple"
+        "z",
+        "multiple",
+        "record"
       ],
       "strength": {
-        "verdict": "multiple_only",
+        "verdict": "corroborated",
         "signals": [
-          "multiple"
+          "z",
+          "multiple",
+          "record"
         ],
-        "z": 1.34,
-        "multiple": 2.1,
-        "rank_in_record": 4
+        "z": 2.58,
+        "multiple": 2.3,
+        "rank_in_record": 1
       },
-      "pinned": true,
+      "pinned": false,
       "volume_context": false,
-      "multiple_unstable": true,
-      "z": 1.34,
+      "multiple_unstable": false,
+      "z": 2.58,
       "land_use": {
-        "withheld": "insufficient_sample",
-        "detections_on_crop": 9.4
+        "cropland_ratio": 2.284,
+        "reading": "enriched",
+        "detections_on_crop_pct": 30.45,
+        "country_land_crop_pct": 13.33,
+        "n_detections_sampled": 1296,
+        "detections_on_crop": 394.6,
+        "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
         "recur_pct": 0.0,
-        "night_pct": 50.5,
-        "frp_median": 5.72,
-        "n_detections": 303,
-        "peak_to_median_day": 2.07,
+        "night_pct": 13.3,
+        "frp_median": 4.03,
+        "n_detections": 1296,
+        "peak_to_median_day": 1.97,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
-      "href": "fires/canada/"
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
+      "href": "fires/vietnam/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "United States of America",
-      "title": "Third-heaviest of 15 seasons",
-      "stat": "1.5x",
+      "title": "Second-heaviest of 15 seasons",
+      "stat": "1.7x",
       "stat_label": "same-week mean, 14 yrs",
       "attribution": "non_enso",
       "anomalous": false,
@@ -414,40 +416,40 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": 1.24,
-        "multiple": 1.5,
-        "rank_in_record": 3
+        "z": 1.76,
+        "multiple": 1.7,
+        "rank_in_record": 2
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": false,
-      "z": 1.24,
+      "z": 1.76,
       "land_use": {
-        "cropland_ratio": 1.247,
+        "cropland_ratio": 1.256,
         "reading": "neutral",
-        "detections_on_crop_pct": 18.27,
+        "detections_on_crop_pct": 18.4,
         "country_land_crop_pct": 14.65,
-        "n_detections_sampled": 3332,
-        "detections_on_crop": 608.6,
+        "n_detections_sampled": 3786,
+        "detections_on_crop": 696.7,
         "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
-        "recur_pct": 12.0,
-        "night_pct": 53.1,
-        "frp_median": 2.59,
-        "n_detections": 3332,
-        "peak_to_median_day": 2.27,
+        "recur_pct": 13.0,
+        "night_pct": 50.9,
+        "frp_median": 2.74,
+        "n_detections": 3786,
+        "peak_to_median_day": 2.22,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/united-states-of-america/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "Spain",
-      "title": "Fifth-heaviest of 15 seasons",
-      "stat": "1.0x",
+      "title": "Fire week at 0.8x the seasonal norm",
+      "stat": "0.8x",
       "stat_label": "same-week mean, 14 yrs",
       "attribution": "non_enso",
       "anomalous": false,
@@ -455,32 +457,32 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": 0.05,
-        "multiple": 1.0,
-        "rank_in_record": 5
+        "z": -0.24,
+        "multiple": 0.8,
+        "rank_in_record": 8
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": true,
-      "z": 0.05,
+      "z": -0.24,
       "land_use": {
         "withheld": "insufficient_sample",
-        "detections_on_crop": 20.8
+        "detections_on_crop": 16.5
       },
       "persistence": {
-        "recur_pct": 23.6,
-        "night_pct": 37.4,
-        "frp_median": 3.21,
-        "n_detections": 123,
-        "peak_to_median_day": 1.41,
+        "recur_pct": 16.3,
+        "night_pct": 42.3,
+        "frp_median": 2.89,
+        "n_detections": 104,
+        "peak_to_median_day": 1.47,
         "verdict": "fire_like",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/spain/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "France",
       "title": "Fire week at 0.8x the seasonal norm",
       "stat": "0.8x",
@@ -491,40 +493,40 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": -0.41,
+        "z": -0.4,
         "multiple": 0.8,
         "rank_in_record": 9
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": true,
-      "z": -0.41,
+      "z": -0.4,
       "land_use": {
         "cropland_ratio": 0.0,
         "reading": "depleted",
         "detections_on_crop_pct": 0.0,
         "country_land_crop_pct": 27.57,
-        "n_detections_sampled": 93,
+        "n_detections_sampled": 98,
         "detections_on_crop": 0.0,
         "means": "Share of this week's detections falling on cropland, against the share of the country that IS cropland. Above 1.3 the fires sit on farmland more often than chance; below 0.77 less often. It says WHERE detections fall, not what is burning: the instrument sees a thermal anomaly, not a substrate."
       },
       "persistence": {
-        "recur_pct": 50.5,
-        "night_pct": 91.4,
-        "frp_median": 2.29,
-        "n_detections": 93,
+        "recur_pct": 63.3,
+        "night_pct": 92.9,
+        "frp_median": 2.23,
+        "n_detections": 98,
         "peak_to_median_day": 1.53,
         "verdict": "persistent_source",
         "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/france/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "United Kingdom",
-      "title": "Fire week at 0.2x the seasonal norm",
-      "stat": "0.2x",
+      "title": "Fire week at 0.3x the seasonal norm",
+      "stat": "0.3x",
       "stat_label": "same-week mean, 14 yrs",
       "attribution": "non_enso",
       "anomalous": false,
@@ -532,23 +534,23 @@
       "strength": {
         "verdict": "none",
         "signals": [],
-        "z": -1.04,
-        "multiple": 0.2,
-        "rank_in_record": 14
+        "z": -0.92,
+        "multiple": 0.3,
+        "rank_in_record": 12
       },
       "pinned": true,
       "volume_context": false,
       "multiple_unstable": true,
-      "z": -1.04,
+      "z": -0.92,
       "land_use": {
         "withheld": "insufficient_sample",
-        "detections_on_crop": 1.0
+        "detections_on_crop": 0.0
       },
       "persistence": {
         "verdict": "not_assessed",
         "why": "fewer than 50 detections this week, too few for a recurrence rate to mean anything"
       },
-      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 23-29",
+      "source": "NASA FIRMS NOAA-20, SNPP-equivalent, wk Dec 24-30",
       "href": "fires/united-kingdom/"
     }
   ]
