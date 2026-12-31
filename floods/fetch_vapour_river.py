@@ -16,6 +16,7 @@ import concurrent.futures as cf
 import datetime as dt
 import json
 import os
+import sys
 
 import urllib.error
 import urllib.request
@@ -112,7 +113,8 @@ def frame(run, fh):
 
 def main():
     os.makedirs(CACHE, exist_ok=True)
-    run = newest_run()
+    # --run YYYYMMDDHH rebuilds from a named run, so a fix does not also change the forecast under review
+    run = dt.datetime.strptime(sys.argv[2], "%Y%m%d%H") if sys.argv[1:2] == ["--run"] else newest_run()
     print("newest complete run", run, flush=True)
     lat = np.arange(N, S - 0.1, -0.5); lon = np.arange(W, E + 0.1, 0.5)
     plan, t = [], START
@@ -141,6 +143,7 @@ def main():
                        "coast_ivt": {f"{a}N {360 - b}W": int(round(ivt[int((N - a) * 2), int((b - W) * 2)])) for a, b in coast}})
         print(f"{t:%d %b %H} {kind:8s} max {ivt.max():5.0f}  flow130W {flow:9.0f} m3/s  coast {list(frames[-1]['coast_ivt'].values())}", flush=True)
         t += dt.timedelta(hours=6)
+    pk = max((f for f in frames if f["kind"] == "analysis"), key=lambda f: f["flow_130w_m3s"])
     json.dump({"_about": "Integrated vapour transport over the North Pacific, FLO from NOAA GFS 0.5 deg. Rows north "
                          "to south, columns west to east; longitudes are degrees east and run past 180.",
                "source": "NOAA GFS. kind=analysis is NOAA's estimate of what happened; kind=forecast is NOAA's "
@@ -150,6 +153,9 @@ def main():
                "coarse_lat": lat[::2].tolist(), "coarse_lon": lon[::2].tolist(),
                "flow_130w_note": "eastward water vapour crossing 130W between 25 and 45N where IVT >= 250, as "
                                  "cubic metres of liquid water per second",
+               "peak_flow": {"time": pk["time"], "m3s": pk["flow_130w_m3s"], "million_ft3s": round(pk["flow_130w_m3s"] * 35.3147 / 1e6, 1),
+                             "times_mississippi": round(pk["flow_130w_m3s"] * 35.3147 / 593000),
+                             "mississippi": "average flow at the mouth, 593,000 cubic feet a second, USGS Open-File Report 87-242"},
                "frames": frames}, open(OUT, "w"), separators=(",", ":"))
     print("wrote", OUT, os.path.getsize(OUT) // 1024, "KB", len(frames), "frames")
 
