@@ -100,7 +100,7 @@ Eight of the nine strong El Niño winters since 1950 were wetter than normal in 
 
 ## next-1
 
-**On Friday, NOAA's highest flood risk, level 4 of 4, covers Los Angeles to San Diego.**
+**On Friday, NOAA's highest flood risk, level 4 of 4, covers Santa Barbara, Los Angeles and San Diego.**
 
 ## next-2
 
