@@ -79,8 +79,20 @@ def sea():
                  "above_normal_c": round(m[2026] - n, 2), "above_normal_f": round(1.8 * (m[2026] - n), 1),
                  "rank": o.index(2026) + 1, "of": len(o), "first_year": 1981, "warmest": [[y, round(m[y] - n, 2)] for y in o[:5]],
                  "by_year_anom_c": {y: round(m[y] - n, 2) for y in yrs}, "lat": [float(x) for x in la[::2]], "lon": [float(x) for x in lo[::2]],
-                 "anom_c": c(an), "temp_c_2026": c(F[2026]), "temp_c_normal": c(base), **_under_river(la, lo, F[2026], an)})
+                 "anom_c": c(an), "temp_c_2026": c(F[2026]), "temp_c_normal": c(base), "area_ranks": _ranks(la, lo, F),
+                 **_under_river(la, lo, F[2026], an)})
     print("sea box", round(m[2026] - n, 2), "C, rank", o.index(2026) + 1, "of", len(o), [(y, round(m[y] - n, 2)) for y in o[:4]])
+
+
+def _ranks(la, lo, F):
+    """The coast box was chosen after seeing the map (31 Dec); the wide box in sea() was declared first."""
+    w = np.cos(np.radians(la))[:, None] * np.ones(F[2026].shape); out = {}
+    for k, (s, n, a, b) in {"coast 32-38N 124-117W": (32, 38, 236, 243), "Nino3.4": (-5, 5, 190, 240)}.items():
+        M = ((la >= s) & (la <= n))[:, None] & ((lo >= a) & (lo <= b))[None, :] & np.isfinite(F[2026])
+        m = {y: float((F[y][M] * w[M]).sum() / w[M].sum()) for y in F}
+        nrm = np.mean([m[y] for y in range(1991, 2021)]); o = sorted(m, key=m.get, reverse=True)
+        out[k] = {"rank": o.index(2026) + 1, "of": len(o), "first_year": min(F), "top": [[y, round(float(m[y] - nrm), 2)] for y in o[:4]]}
+    return out
 
 
 def _under_river(la, lo, now, an):
