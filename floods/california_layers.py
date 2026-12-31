@@ -91,7 +91,8 @@ def _ranks(la, lo, F):
         M = ((la >= s) & (la <= n))[:, None] & ((lo >= a) & (lo <= b))[None, :] & np.isfinite(F[2026])
         m = {y: float((F[y][M] * w[M]).sum() / w[M].sum()) for y in F}
         nrm = np.mean([m[y] for y in range(1991, 2021)]); o = sorted(m, key=m.get, reverse=True)
-        out[k] = {"rank": o.index(2026) + 1, "of": len(o), "first_year": min(F), "top": [[y, round(float(m[y] - nrm), 2)] for y in o[:4]]}
+        out[k] = {"rank": o.index(2026) + 1, "of": len(o), "first_year": min(F), "top": [[y, round(float(m[y] - nrm), 2)] for y in o[:4]],
+                  "normal_c": round(float(nrm), 2), "by_year_anom_c": {y: round(float(m[y] - nrm), 2) for y in sorted(m)}}
     return out
 
 
