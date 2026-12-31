@@ -13,6 +13,7 @@ Run:  .venv/bin/python floods/california_rain.py
 import concurrent.futures as cf
 import datetime as dt
 import json
+import sys
 import os
 import urllib.request
 
@@ -27,7 +28,7 @@ STATIONS = {  # name: (ACIS id, lat, lon)
     "San Jose": ("SJCthr 9", 37.36, -121.93), "Sacramento": ("SACthr 9", 38.51, -121.50),
     "Fresno": ("FATthr 9", 36.78, -119.72), "Redding": ("RDDthr 9", 40.51, -122.30), "Eureka": ("EKAthr 9", 40.81, -124.16)}
 SPELLS = [1, 3, 7, 14, 21, 30]
-STRONG = [1957, 1965, 1972, 1982, 1997, 2015, 2023]           # strong El Nino winters, by starting year
+STRONG = [1957, 1965, 1972, 1982, 1991, 1997, 2009, 2015, 2023]     # strong and very strong in data/enso_events.csv, by starting year
 
 
 def post(sid):
@@ -84,8 +85,14 @@ def station(item):
     out["whole_winter"] = {"what": "1 October to 30 June", "median_in": round(float(np.median(list(whole.values()))), 2),
                            "wettest": [[y, round(whole[y], 2)] for y in sorted(whole, key=whole.get, reverse=True)[:5]],
                            "strong_el_nino": {y: round(whole[y], 2) for y in STRONG if y in whole}}
-    out["cumulative_in"] = {str(y): [round(float(z), 2) for z in np.nancumsum(seas[y])][:n if y == 2026 else 273]
-                            for y in seas if y == 2026 or np.isfinite(seas[y]).mean() >= 0.9}
+    # A winter with gaps after mid January still gets its line, cut there. Until 31 Dec 2026 it was dropped,
+    # which hid San Jose's own record, 1894-95, from the chart while the text named it.
+    cut = (dt.date(2027, 1, 13) - dt.date(2026, 10, 1)).days + 1
+    size = {y: 273 if np.isfinite(x).mean() >= 0.9 else cut for y, x in seas.items() if np.isfinite(x[:cut]).mean() >= 0.9}
+    size[2026] = n
+    out["cumulative_in"] = {str(y): [round(float(z), 2) for z in np.nancumsum(seas[y])][:size[y]] for y in sorted(size)}
+    if "--history-only" in sys.argv:
+        return name, out
     u = ("https://ensemble-api.open-meteo.com/v1/ensemble?models=ecmwf_ifs025&daily=precipitation_sum&forecast_days=15"
          f"&precipitation_unit=inch&timezone=America%2FLos_Angeles&latitude={la}&longitude={lo}")
     try:
@@ -123,6 +130,14 @@ def station(item):
 def main():
     with cf.ThreadPoolExecutor(6) as ex:
         res = dict(ex.map(station, STATIONS.items()))
+    if "--history-only" in sys.argv:                 # correct the past winters without moving the forecast under review
+        old = json.load(open(OUT))
+        for k, v in res.items():
+            s = old["stations"][k]
+            s["cumulative_in"] = {**v["cumulative_in"], "2026": s["cumulative_in"]["2026"]}
+            s["strong_el_nino"], s["whole_winter"] = v["strong_el_nino"], v["whole_winter"]
+        json.dump(old, open(OUT, "w"), separators=(",", ":"))
+        return
     meta = json.load(urllib.request.urlopen("https://ensemble-api.open-meteo.com/data/ecmwf_ifs025_ensemble/static/meta.json", timeout=30))
     run = dt.datetime.utcfromtimestamp(meta["last_run_initialisation_time"])
     bad = {k: v for k, v in res.items() if "error" in v or "error" in v.get("outlook", {})}
