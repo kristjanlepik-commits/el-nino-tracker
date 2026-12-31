@@ -7,6 +7,8 @@ ground, rain so far, El Niño, what comes next.
 
 FLO reviewed every line on 31 December: `research/california_copy_review_flo_2026-12-31.md`. Its corrections are in.
 
+river-2, river-5 and river-7 are not on the page (Design cut them, 31 December). They stay here because the build asks for all seven.
+
 **Out of date after Friday 1 January:** river-6, river-7, ground-2, next-1. Rewrite on 2 January with what was measured.
 next-2 and next-3 move with each forecast run. Print the forecast's issue time under scenes 3 and 7.
 
@@ -18,21 +20,25 @@ How a warm sea fills a river in the sky
 
 California's floods began far out over the Pacific. Here is how sea water becomes a river of vapour, and what happens when it meets the mountains.
 
-## sea-1
+## map-1
 
-**The sea off California is 2.8°F (1.6°C) warmer than normal.** In records going back to 1981, only 2014 was warmer at this time of year.
+**In a normal December, the sea along California is 58°F (14°C).**
 
-## sea-2
+## map-2
 
-Warm water evaporates faster, and warmer air can hold more of it: about 4% more for each degree Fahrenheit (7% for each degree Celsius).
+**This December it is 64°F (18°C).** That is 6°F (3.3°C) warmer than normal. The wide red band to the south is El Niño.
 
-## sea-3
+## map-3
 
-**That vapour is what rain is made of.** A storm that crosses warm water can pick up more of it, and drop more rain.
+**That is the warmest late December in records going back to 1981.** Each dot is one year. The next warmest, 2014, was 4.1°F (2.3°C) above normal.
 
-## sea-4
+## map-4
 
-**Right along the coast it is 6.0°F (3.3°C) above normal,** the warmest for late December in records going back to 1981. NASA points to El Niño, on top of a marine heatwave that began off Southern California in December 2025.
+**This is how a warm sea sets up a flood.** El Niño tends to steer winter storms towards California. The warm water along the coast can give them more moisture just before they land.
+
+## air
+
+**The warmer the sea, the wetter the air.** Water rises from the sea as vapour. Air over a sea this warm can hold about 25% more of it than in a normal December. That gives a storm more rain to drop.
 
 ## river-1
 
@@ -56,7 +62,7 @@ It ran east for thousands of miles, above the ocean that feeds it, towards Calif
 
 ## river-6
 
-**White is NOAA's forecast.** It expects the river to strengthen again on Friday morning, at Los Angeles and San Diego.
+**White is NOAA's forecast.** It expects the most vapour to arrive further south on Friday morning, at Los Angeles and San Diego.
 
 ## river-7
 
