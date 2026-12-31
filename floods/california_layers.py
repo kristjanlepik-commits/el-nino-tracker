@@ -40,9 +40,9 @@ def save(name, d):
 
 
 def _oisst(day):
-    """NOAA OISST v2.1 for one day, North Pacific, cached. Falls back to the preliminary file."""
+    """NOAA OISST v2.1 for one day, Pacific 20S-60N, cached. Falls back to the preliminary file."""
     import netCDF4
-    f = os.path.join(CACHE, f"oisst_{day:%Y%m%d}.npz")
+    f = os.path.join(CACHE, f"oisst_wide_{day:%Y%m%d}.npz")
     if not os.path.exists(f):
         b = f"https://www.ncei.noaa.gov/data/sea-surface-temperature-optimum-interpolation/v2.1/access/avhrr/{day:%Y%m}/oisst-avhrr-v02r01.{day:%Y%m%d}"
         try:
@@ -52,7 +52,7 @@ def _oisst(day):
         with LOCK:                                    # netCDF4 is not thread-safe: it segfaulted here
             d = netCDF4.Dataset("m", memory=raw)
             la, lo = np.array(d["lat"][:]), np.array(d["lon"][:])
-            i = (la >= 10) & (la <= 60); j = (lo >= 160) & (lo <= 255)
+            i = (la >= -20) & (la <= 60); j = (lo >= 120) & (lo <= 285)
             a = np.ma.filled(d["sst"][0, 0].astype(float), np.nan)[np.ix_(i, j)]
             d.close()
         np.savez_compressed(f + ".part.npz", sst=a.astype("f4"), lat=la[i], lon=lo[j])
@@ -79,8 +79,32 @@ def sea():
                  "above_normal_c": round(m[2026] - n, 2), "above_normal_f": round(1.8 * (m[2026] - n), 1),
                  "rank": o.index(2026) + 1, "of": len(o), "first_year": 1981, "warmest": [[y, round(m[y] - n, 2)] for y in o[:5]],
                  "by_year_anom_c": {y: round(m[y] - n, 2) for y in yrs}, "lat": [float(x) for x in la[::2]], "lon": [float(x) for x in lo[::2]],
-                 "anom_c": c(an)})
+                 "anom_c": c(an), "temp_c_2026": c(F[2026]), "temp_c_normal": c(base), **_under_river(la, lo, F[2026], an)})
     print("sea box", round(m[2026] - n, 2), "C, rank", o.index(2026) + 1, "of", len(o), [(y, round(m[y] - n, 2)) for y in o[:4]])
+
+
+def _under_river(la, lo, now, an):
+    """What the sea was like beneath the river itself, not only at the coast."""
+    r = json.load(open(os.path.join(HERE, "data", "explainer_california_river.json")))
+    rl, rn = np.array(r["lat"]), np.array(r["lon"])
+    I = np.array(next(f for f in r["frames"] if f["time"] == "2026-12-29T12:00Z")["ivt"], float)
+    G = np.zeros(an.shape)
+    ok = np.ix_((la >= rl.min()) & (la <= rl.max()), (lo >= rn.min()) & (lo <= rn.max()))
+    ii = [int(np.argmin(abs(rl - x))) for x in la[(la >= rl.min()) & (la <= rl.max())]]
+    jj = [int(np.argmin(abs(rn - x))) for x in lo[(lo >= rn.min()) & (lo <= rn.max())]]
+    G[ok] = I[np.ix_(ii, jj)]
+    w = np.cos(np.radians(la))[:, None] * np.ones(an.shape)
+    f = lambda M, z: round(float((z[M] * w[M]).sum() / w[M].sum()), 2)
+    fin = np.isfinite(an)
+    box = lambda s, n, a, b: ((la >= s) & (la <= n))[:, None] & ((lo >= a) & (lo <= b))[None, :] & fin
+    out = {}
+    for k, M in {"under the river, 29 Dec 12 UTC, 400+ transport, east of 165W": (G >= 400) & (lo >= 195)[None, :] & (la <= 42)[:, None] & fin,
+                 "within about 6 degrees of the California coast, 32-38N": box(32, 38, 236, 243),
+                 "El Nino belt, 5S-5N 170-120W (Nino 3.4)": box(-5, 5, 190, 240),
+                 "eastern equatorial Pacific, 5S-5N 150-90W": box(-5, 5, 210, 270)}.items():
+        out[k] = {"temp_c": f(M, now), "anom_c": f(M, an), "warmest_spot_anom_c": round(float(an[M].max()), 1)}
+        print(k, out[k])
+    return {"areas": out}
 
 
 def ground():
