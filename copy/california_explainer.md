@@ -70,11 +70,11 @@ Warm sea
 
 ## lift-h
 
-The warm sea can top it up.
+The warm sea tops it up.
 
 ## lift-p
 
-Just before land, the river passes over the warm water. More vapour can rise into it there, so it has more rain to drop.
+Just before land, the river passes over the warm water. More vapour rises into it there, giving it more rain to drop.
 
 ## mirror-h
 
@@ -118,7 +118,7 @@ Did El Niño do this?
 
 ## src-sea
 
-**The sea.** NOAA OISST, 24 to 28 December, preliminary. Normal is 1991 to 2020; records go back to 1981. Along California means 32 to 38 N, 117 to 124 W: 17.6°C now, 14.2°C normal. Air can hold about 7% more vapour for each 1°C, so about 25% more here. That is a limit, not a measure of extra rain. Farther out, the sea under this river was close to normal. The warm sea did not make the river; it could add to it near land.
+**The sea.** NOAA OISST, 24 to 28 December, preliminary. Normal is 1991 to 2020; records go back to 1981. Along California means 32 to 38 N, 117 to 124 W: 17.6°C now, 14.2°C normal. Air can hold about 7% more vapour for each 1°C, so about 25% more here. That is a limit, not a measure of extra rain. Farther out, the sea under this river was close to normal. The warm sea did not make the river; it topped it up near land, by about 3% over the last 120 miles (200 km). That is our estimate from NOAA's model.
 
 ## src-river
 
