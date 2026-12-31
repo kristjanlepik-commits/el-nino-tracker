@@ -114,7 +114,7 @@ Did El Niño do this?
 
 ## src-river
 
-**The river in the sky.** NOAA analysis for Tuesday morning, 29 December, from the run of {river_run}. At its peak, early that day, it carried 29 million cubic feet (814,000 cubic metres) of water a second. Mississippi: average flow at the mouth, USGS.
+**The river in the sky.** NOAA analysis for Tuesday 29 December, 10 a.m. in California. At its peak, at 4 a.m. that day, it carried 29 million cubic feet (814,000 cubic metres) of water a second. Mississippi: average flow at the mouth, USGS.
 
 ## src-rain
 
