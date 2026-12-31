@@ -2,7 +2,7 @@
 
 EDITOR OWNS THIS FILE. Brief: `floods/CALIFORNIA_BRIEF.md`. Everything above the first `##` is notes and never renders.
 
-Written 31 December 2026 for 1 January. The page is seven screens (bath, sea, thermo, glass, river, mirror, sponge; `mirror` is now the mountain ridge), then
+Written 31 December 2026 for 1 January. The page is eight screens (bath, sea, thermo, glass, river, lift, mirror, sponge; `mirror` is now the mountain ridge), then
 rain, what comes next and El Niño, then the sources. In each screen, `-h` is the headline, `-p` the line under it and the rest are labels.
 
 FLO reviewed the earlier text: `research/california_copy_review_flo_2026-12-31.md`. FLO still has to check the screens and the sources.
@@ -62,11 +62,19 @@ Then came a river in the sky.
 
 ## river-p
 
-At its peak on Tuesday, this band of vapour carried as much water as 48 Mississippis. Just before land, it crossed the warm sea.
+At its peak on Tuesday, this band of vapour carried as much water as 48 Mississippis.
 
 ## river-sea
 
 Warm sea
+
+## lift-h
+
+The warm sea can top it up.
+
+## lift-p
+
+Just before land, the river passes over the warm water. More vapour can rise into it there, so it has more rain to drop.
 
 ## mirror-h
 
@@ -106,7 +114,7 @@ Did El Niño do this?
 
 ## src-pictures
 
-**The pictures.** The bath, jars, sponge, steam, rain and the air over the mountains are illustrations. Vapour is invisible; here it is drawn as mist, and each full jar stands for the same amount. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from NOAA data.
+**The pictures.** The bath, jars, sponge, steam, rain and the air over the mountains are illustrations. Vapour is invisible; here it is drawn as mist, and each full jar stands for the same amount. The rose vapour rising into the river shows where it passes over warm water, not how much was added. The mountain is drawn steeper than it is. The warm sea, the river in the sky and the scratches on the thermometer are drawn from NOAA data.
 
 ## src-sea
 
