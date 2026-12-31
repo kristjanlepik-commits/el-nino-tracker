@@ -52,6 +52,21 @@ def capture(out, parts, part):
     print("part", part, lo, hi)
 
 
+def card():
+    """The share picture, 1200 x 630: the first screen, with its title large enough to read in a feed."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(args=["--use-angle=metal", "--ignore-gpu-blocklist", "--enable-gpu"])
+        g = b.new_page(viewport=dict(width=1200, height=630))
+        g.add_init_script(CLOCK)
+        g.goto(URL)
+        g.wait_for_timeout(1500)
+        g.add_style_tag(content=CSS + "#stage [data-s=bath] h1{font-size:88px!important;line-height:1!important} #stage [data-s=bath] .words p{font-size:32px!important;max-width:13em!important} #foot b{font-size:26px} ")
+        g.evaluate("()=>{ const f=document.createElement('div'); f.id='foot'; f.innerHTML='<span></span><b>The Long Swell</b>'; document.body.append(f); tried=99; q=1.5; layout(); for(let i=0;i<90;i++)__tick(40); }")
+        g.screenshot(path=str(Path(__file__).with_name("explainer_ca") / "card.jpg"), type="jpeg", quality=90)
+        b.close()
+
+
 def join(out):
     from PIL import Image
     tool = out / "frames_to_mp4"
@@ -68,7 +83,9 @@ def join(out):
 if __name__ == "__main__":
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
-    if sys.argv[2:] == ["join"]:
+    if sys.argv[2:] == ["card"]:
+        card()
+    elif sys.argv[2:] == ["join"]:
         join(out)
     elif len(sys.argv) > 2:
         capture(out, int(sys.argv[2]), int(sys.argv[3]))

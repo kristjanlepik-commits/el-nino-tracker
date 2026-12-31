@@ -37,7 +37,7 @@ RIVER = ["river-1", "river-3", "river-4", "river-6"]
 # Then, of a plot of dots: "this is very confusing, even I do not understand this". So one bar a year, in order.
 SCREENS = ["bath-p", "sea-h", "sea-p", "sea-california", "sea-elnino", "thermo-h", "thermo-p", "glass-h", "glass-p", "river-h", "river-p", "river-sea", "lift-h", "lift-p",
            "mirror-h", "mirror-p", "mirror-ridge", "sponge-h", "sponge-p", "sponge-forecast"]
-SLOTS = ["headline", "standfirst", "ask-rain", "rain-1", "ask-next", "next-1", "ground-3", "next-2", "ask-elnino", "elnino-1", "elnino-2",
+SLOTS = ["headline", "standfirst", "ask-rain", "rain-1", "ask-next", "next-1", "ground-3", "next-2", "next-3", "ask-elnino", "elnino-1", "elnino-2",
          "src-pictures", "src-sea", "src-river", "src-rain", "src-risk"] + SCREENS
 
 
@@ -191,7 +191,7 @@ def page(w):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{h(title)} | {SITE_NAME}</title>
-{head_meta(title=f"{title} | {SITE_NAME}", description=w["standfirst"].replace("*", ""), path=f"/{SLUG}/")}
+{head_meta(title=f"{title} | {SITE_NAME}", description=w["standfirst"].replace("*", ""), path=f"/{SLUG}/", og_image=f"https://thelongswell.com/{SLUG}/card.jpg")}
 <style>
 {T.font_faces_css("../../fonts/")}
 :root {{
@@ -218,7 +218,7 @@ def page(w):
 <section class="years" id="years"><div class="cities"></div><p class="yb"></p><p class="ys"></p><div class="plot"><canvas role="img"></canvas></div><p class="yk"><span><i class="w"></i>This winter</span><span><i class="f"></i>Forecast</span><span><i class="n"></i>Normal</span><span><i class="t"></i>x</span></p><p class="yf"></p></section>
 <div class="col"><h2 class="ask">{prose(w["ask-next"])}</h2><p class="lead">{prose(w["next-1"])}</p></div>
 <div class="fri">{fig}<div class="fk"><span><i class="high"></i>Highest flood risk</span><span><i class="moderate"></i>Moderate</span><span><i class="slight"></i>Slight</span></div></div>
-<div class="col"><p class="lead" style="padding-top:22px">{prose(w["ground-3"])}</p><p class="lead">{prose(w["next-2"])}</p>
+<div class="col"><p class="lead" style="padding-top:22px">{prose(w["ground-3"])}</p><p class="lead">{prose(w["next-2"])}</p><p class="lead">{prose(w["next-3"])}</p>
 <h2 class="ask">{prose(w["ask-elnino"])}</h2><p class="lead">{prose(w["elnino-1"])}</p><p class="lead">{prose(w["elnino-2"])}</p>{nino()}
 <div style="padding-top:9vh">{small}</div>
 {sub_band()}</div>
@@ -240,6 +240,7 @@ def main():
     out = Path("/tmp/el_nino_preview") / SLUG if preview else ROOT / "docs" / SLUG
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html)
+    (out / "card.jpg").write_bytes((JS / "card.jpg").read_bytes())      # made by design/california_clip.py <out> card
     print("wrote", out, len(html) // 1024, "KB")
 
 
