@@ -44,6 +44,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from fires.rolling_area import from_years  # noqa: E402
+
 EVENTS_CUR = ROOT / "data" / "events.json"
 EVENTS_PUB = ROOT / "fires" / "data" / "published" / "events.json"
 AREA_CUR = ROOT / "fires" / "data" / "burnt_area.json"
@@ -269,13 +273,10 @@ def classify(prev: dict, cur: dict) -> tuple[list[str], list[str]]:
         if pa != ca:
             report.append(f"EU envelope: area_ha {pa} -> {ca}")
 
-    # fires/data/area_history/<ISO>.json: the season-record claim on
-    # every country page, computed exactly as
-    # fires/build_country_pages.py:231-239 does, "this year" being the
-    # newest year key present rather than date.today().year, so this
-    # stays deterministic and testable rather than depending on the
-    # clock. Only whether the claim's TRUTH VALUE changes is a block; the
-    # margin by which a season leads or trails is ordinary.
+    # fires/data/area_history/<ISO>.json: the record claim on every country
+    # page, from the same fires/rolling_area.py the page is built from, so
+    # the two cannot define it differently. Only whether the claim's TRUTH
+    # VALUE changes is a block; the margin is ordinary.
     hist_pairs = cur.get("area_history") or {}
     hist_prev = prev.get("area_history") or {}
     for iso in sorted(set(hist_prev) & set(hist_pairs)):
@@ -283,9 +284,8 @@ def classify(prev: dict, cur: dict) -> tuple[list[str], list[str]]:
         cb = _beat_record(hist_pairs[iso])
         if pb != cb and pb is not None and cb is not None:
             block.append(
-                f"{iso}: season-record claim {pb} -> {cb}. This is the "
-                f"'has already passed <year>' / 'the record still stands' "
-                f"sentence on the country page, computed from "
+                f"{iso}: 12-month area record claim {pb} -> {cb}. This is "
+                f"the headline and rank on the country page, computed from "
                 f"fires/data/area_history/{iso}.json, a different file "
                 f"from burnt_area.json's own record check above.")
 
@@ -293,22 +293,13 @@ def classify(prev: dict, cur: dict) -> tuple[list[str], list[str]]:
 
 
 def _beat_record(years: dict) -> bool | None:
-    """True if the newest year's cumulative max beats every prior year's,
-    mirroring fires/build_country_pages.py's beat_record computation.
-    None when there's nothing to compare (a country with only one year
-    of history, or malformed data)."""
-    if not years or len(years) < 2:
-        return None
+    """True if the last 52 mapped weeks burned more than the same 52 weeks
+    of every earlier year (D-413). None when there is nothing to compare."""
     try:
-        year = max(int(y) for y in years)
+        r = from_years(years)
     except (TypeError, ValueError):
         return None
-    prior = [y for y in years if int(y) != year]
-    if not prior:
-        return None
-    rec_v = max(max(years[y].values()) for y in prior)
-    cur_v = max(years[str(year)].values())
-    return cur_v > rec_v
+    return r["rank"] == 1 if r and r["record"] else None
 
 
 def _load(path: Path):

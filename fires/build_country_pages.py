@@ -21,8 +21,9 @@ Reads, all committed:
 
     data/events.json                which countries have a page
     fires/data/current_week.json    detections, dailies, same-week history
-    fires/data/burnt_area.json      hectares to date, per-country source
-    fires/data/area_history/<ISO>   weekly cumulative area, every season
+    fires/data/burnt_area.json      which source maps each country's area
+    fires/data/area_history/<ISO>   weekly cumulative area, every season,
+                                    read through fires/rolling_area.py
 """
 from __future__ import annotations
 
@@ -35,12 +36,12 @@ from datetime import date
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO)
 
+from fires.rolling_area import rolling  # noqa: E402
 from templates.country_page import render  # noqa: E402
 
 EVENTS = os.path.join(REPO, "data", "events.json")
 DETAIL = os.path.join(REPO, "fires", "data", "current_week.json")
 AREA = os.path.join(REPO, "fires", "data", "burnt_area.json")
-AREA_HIST = os.path.join(REPO, "fires", "data", "area_history")
 OUTDIR = os.path.join(REPO, "docs", "fires")
 # The set of things that ARE countries, for the stamper. Same file the
 # channel takes its country geometry from, so "is this a country page"
@@ -79,13 +80,13 @@ def pretty_day(iso: str) -> str:
         return iso
 
 
-def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
-                area_year=None):
-    # TWO YEARS, because the two instruments cross New Year a week apart:
-    # detections on 1 January, mapped area when week 1 closes, about the
-    # 7th. `closed` means the area figure is a finished season.
-    area_year = area_year or year
-    closed = bool(area_cur and (area_cur.get("week") or 0) >= 52)
+def build_piece(ev, det, roll, source, window, elsewhere, year):
+    """`roll` is fires/rolling_area.py's dict, None without mapped area.
+
+    The area half is the last 52 mapped weeks, not the calendar year
+    (Kristjan, D-413): "since 1 January" restarted at nothing every New
+    Year and cut the southern summer in half.
+    """
     name = ev["region"]
     hist = {int(k): v for k, v in det["hist"].items()}
     now, mean = det["count"], det["mean"]
@@ -155,29 +156,23 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
                  (f"{name} is burning above its normal rate, and within "
                   f"its historical range"))
 
-    if area_cur and area_years and not (volume_context and not anomalous):
-        year_mult = area_cur.get("multiple") or 0.0
-        prev = [y for y in area_years if y != area_year]
-        rec = max(prev, key=lambda y: max(area_years[y].values())) if prev else None
-        rec_v = max(area_years[rec].values()) if rec else 0
-        beat_record = bool(rec and max(area_years[area_year].values()) > rec_v)
-        # A broken all-time record outranks any ratio. Comparing the two
-        # multiples alone put France on its week at 10.2x against 8.9x,
-        # which is true but weaker than the fact it displaced: a season
-        # that has already passed every completed year on record is a
-        # different kind of statement from a large multiple, and no
-        # ratio is more extreme than it. Below that, the two multiples
-        # decide.
-        if beat_record:
-            claim = (f"{name} burned more in {area_year} than in any "
-                     f"other year on record" if closed else
-                     f"{name} has already burned more this year than in "
-                     f"any full year on record")
-        elif year_mult > week_mult and not unstable:
+    if roll and not (volume_context and not anomalous):
+        year_mult = roll["multiple"] or 0.0
+        # A broken record outranks any ratio. Comparing the two multiples
+        # alone put France on its week at 10.2x against 8.9x, which is
+        # true but weaker than the fact it displaced. Below that, the two
+        # multiples decide.
+        #
+        # multiple_unstable is NOT consulted: it says the WEEK's multiple
+        # rests on few detections, and the week claim prints a rank. It
+        # used to block this line too, so Spain opened on "10th-heaviest
+        # fire week, of 15" with 3.2 times its normal area burned.
+        if roll["record"] and roll["rank"] == 1:
+            claim = (f"{name} burned more land in the last 12 months than "
+                     f"in the same 12 months of any earlier year on record")
+        elif year_mult > week_mult:
             claim = (f"{name} burned {year_mult:.1f} times its normal "
-                     f"area in {area_year}" if closed else
-                     f"{name} has burned {year_mult:.1f} times its normal "
-                     f"area for this point in the year")
+                     f"area in the last 12 months")
 
     piece = {
         "region": name,
@@ -186,10 +181,9 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
         "claim": claim,
         "standfirst": (
             "Two questions, side by side. How bad was this week, measured "
-            "against every week like it. How bad is the year, measured "
-            "against every season on record. Different instruments, "
-            "different units"
-            + ("." if closed else ", and one of them is not finished.")),
+            "against every week like it. How bad were the last 12 months, "
+            "measured against the same 12 months in earlier years. "
+            "Different instruments, different units."),
         "attribution": ev.get("attribution"),   # D-076: null, not "pending"
         # Orthogonal, and a country carries more than one: Spain is
         # anomalous AND pinned, Canada is pinned AND volume_context and
@@ -206,7 +200,10 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
         "verdict": (
             ("Above normal, and within this country's historical range"
              if volume_context and not anomalous else
-             "Cleared the anomaly gate for this week")
+             "Cleared the anomaly gate for this week" if anomalous else
+             # Pinned: shown every week whatever it reads.
+             "Did not clear the anomaly gate this week. This page is "
+             "updated every week either way")
             + (". The multiple rests on a thin baseline, so the rank is "
                "the sturdier reading" if unstable else "")
             + (f". Standardised anomaly z = {z:+.1f}" if z is not None else "")),
@@ -231,10 +228,9 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
             "The multiple is a rate: how much fire activity satellites "
             "detected this week against what this week normally looks "
             "like. The hectare figure is a stock: how much land has been "
-            f"mapped as burnt {f'in {area_year}' if closed else 'since January'}. "
-            "A country can have an "
-            "unremarkable week and still be having a record year, and the "
-            "reverse is also true."),
+            "mapped as burnt over the last 12 months. A country can have an "
+            "unremarkable week after a record 12 months, and the reverse "
+            "is also true."),
         "what_this_is_not": (
             "Not one number at two zoom levels. The two figures come from "
             "different instruments with different latencies, and they are "
@@ -244,67 +240,12 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
             "for this event. Not a forecast of where the season ends."),
     }
 
-    if area_cur and area_years:
-        # DROP THE LEADING ALL-ZERO YEARS BEFORE ANYTHING READS THIS.
-        #
-        # EFFIS reports a year it did not cover as zero, so a country
-        # whose record starts late carries flat zero seasons at the
-        # front. min() over them made the caption claim a span the data
-        # does not have: Algeria's page said "every season since 2006"
-        # when its coverage begins in 2009, and drew three phantom
-        # fire-free seasons a reader has no way to identify as absent.
-        #
-        # This is the same absence-as-zero defect socials found in
-        # avg_ha on 2026-08-30, which I fixed inside _clean_avg and did
-        # not carry to the chart. For a MEAN the zeros deflate the
-        # baseline and inflate the multiple. For a RECORD they do not
-        # move the number at all, since a maximum ignores zeros, but
-        # they make the SPAN wrong, and the span is the whole strength
-        # of "the biggest season since 2006". 35 of 97 countries carry
-        # such a run; Slovakia's is fourteen years long, leaving six.
-        #
-        # Interior zeros are kept: a quiet year after coverage began is
-        # a real measurement and belongs on the chart.
-        _ordered = sorted(area_years)
-        _lead = 0
-        for _y in _ordered:
-            if area_years[_y] and max(area_years[_y].values()) == 0:
-                _lead += 1
-            else:
-                break
-        if _lead and _lead < len(_ordered):
-            area_years = {y: v for y, v in area_years.items()
-                          if y >= _ordered[_lead]}
-        first_year = min(area_years)
-        prev = [y for y in area_years if y != area_year]
-        rec = max(prev, key=lambda y: max(area_years[y].values())) if prev else None
-        rec_v = max(area_years[rec].values()) if rec else 0
-        cur_v = max(area_years[area_year].values())
-        beat = (f"It {'' if closed else 'has already '}passed {rec}, the previous record season, "
-                f"at {rec_v:,.0f} ha." if rec and cur_v > rec_v else
-                f"The record season, {rec}, reached {rec_v:,.0f} ha."
-                if rec else "")
-        weeks_in = max(area_years[area_year])
+    if roll:
         piece["area"] = {
-            "area_ha": area_cur["area_ha"],
-            "multiple": area_cur.get("multiple") or 0.0,
-            "week": area_cur.get("week"),
-            "as_of": area_cur.get("as_of"),
-            "source": area_cur.get("source", ""),
-            "instrument": f'{area_cur.get("source", "")} mapped perimeters, weekly',
-            "years": area_years,
-            "year": area_year,
-            "closed": closed,
-            "first_year": first_year,
-            "cumulative_note": (
-                f"Only {area_year if closed else 'this year'} carries hue; every grey line is one earlier "
-                f"season accumulating from January. {beat}"),
-            "weekly_note": (
-                f"Week by week rather than cumulative, so a single heavy "
-                f"week is visible as one."
-                + ("" if closed else
-                   f" The cell runs to week 52: {52 - weeks_in} weeks of "
-                   f"this season have not happened yet.")),
+            "rolling": roll,
+            "week": roll["week"],
+            "as_of": roll["as_of"],
+            "instrument": f"{source} mapped perimeters, weekly",
         }
         # Instruments, plural, both named, each with its own baseline. The
         # source is read per country: 33 of 45 resolve to GWIS and 12 to
@@ -312,12 +253,15 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
         # Canadian fires.
         piece["rail_instruments"] = (
             f'{_instrument_line(det)}<br>thermal anomaly counts, daily, 375 m'
-            f'<br><br>{area_cur.get("source", "")} burnt area<br>'
+            f'<br><br>{source} burnt area<br>'
             f'mapped perimeters, weekly. Area lands in the week it is '
             f'mapped, which need not be the week it burned.')
         piece["rail_baseline"] = (
             f'Weekly multiple: same-week mean, {min(hist)} to {max(hist)}.'
-            f'<br>Cumulative: complete seasons, {first_year} to {area_year - 1}.')
+            f'<br>Last 12 months: the same 52 weeks in {len(roll["earlier"])} '
+            f'earlier years, from {min(roll["earlier"])}.'
+            if roll["earlier"] else
+            f'Weekly multiple: same-week mean, {min(hist)} to {max(hist)}.')
         piece["rail_revision"] = (
             'Mapped area for recent weeks rises as perimeters are '
             'completed, and a week&rsquo;s area may be mapped after the '
@@ -374,32 +318,16 @@ def main() -> None:
         if not det or not det.get("hist"):
             print(f"  skip {ev['region']}: no detection detail")
             continue
-        area_cur = areas.get(iso)
-        # A country can have fire detections and no mapped burnt area at
-        # all: Saudi Arabia and Libya both read 0 ha for 2026 across a
-        # 21-year EFFIS/GWIS record, because desert fire leaves no
-        # mappable perimeter. The row exists, so `areas.get(iso)` is
-        # truthy, and every value in it is zero.
-        #
-        # Passing that through renders an area cell whose series maxes at
-        # zero. Treat "no area anywhere" as no area section, which the
-        # template already handles, rather than an area section full of
-        # zeros. This is an adapter decision about which data exists, not
-        # a layout one.
-        if area_cur and not (area_cur.get("area_ha") or 0):
-            area_cur = None
-        area_years = None
-        area_year = (area_cur or {}).get("year") or year
-        hist_path = os.path.join(AREA_HIST, f"{iso}.json")
-        if area_cur and os.path.exists(hist_path):
-            try:
-                raw = json.load(open(hist_path))["years"]
-                area_years = {int(y): {int(w): v for w, v in wk.items()}
-                              for y, wk in raw.items()}
-                if area_year not in area_years:
-                    area_years = None
-            except (OSError, ValueError, KeyError):
-                area_years = None
+        # None for a country no instrument has ever mapped (Saudi Arabia,
+        # Libya: desert fire leaves no perimeter). NOT decided on this
+        # year's hectares: every northern country reads 0 in week 1.
+        roll = rolling(iso)
+        cur = areas.get(iso) or {}
+        if cur.get("area_ha") and not roll:
+            print(f"  WARNING: {ev['region']} has {cur['area_ha']:,} ha in "
+                  f"burnt_area.json and no 12-month window from "
+                  f"area_history/{iso}.json; its page will say no area is "
+                  f"published", file=sys.stderr)
         # events.json hrefs are root-relative because the landing page
         # consumes them from the site root. This page already sits at
         # /fires/<slug>/, so the prefix has to become a sibling hop or
@@ -414,8 +342,8 @@ def main() -> None:
             elsewhere.append(dict(o, href=href))
             if len(elsewhere) == 3:
                 break
-        piece = build_piece(ev, det, area_cur, area_years, window,
-                            elsewhere, year, area_year)
+        piece = build_piece(ev, det, roll, cur.get("source", ""), window,
+                            elsewhere, year)
         out = os.path.join(OUTDIR, slugify(ev["region"]))
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w") as fh:
@@ -625,7 +553,7 @@ def emit_archive(live_slugs, window, window_end=None) -> str:
             # READ FROM THE PAGE, 2026-12-22. The carry-forward above
             # only works if every run's archive survives to the next, and
             # it did not: CI's publish commit adds docs/ only, so from 10
-            # November each rewrite was discarded and 47 of 48 archived
+            # November each rewrite was discarded and 48 of 58 archived
             # rows drifted from their own pages (Albania said 22 August
             # while its page showed 2 to 8 October). The page header has
             # since come to carry the figures window ("This week &middot;

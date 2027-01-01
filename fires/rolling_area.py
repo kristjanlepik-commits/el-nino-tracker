@@ -9,6 +9,7 @@ southern summer in half.
 
 Returned:
     year, week    the newest mapped week, and the year it belongs to
+    as_of         ISO date the newest mapped week ends on
     label         "2026", or "2025-26" when the window crosses New Year
     area_ha       hectares mapped in the 52 weeks ending there
     mean_ha       mean of the same 52-week window in earlier years
@@ -26,22 +27,19 @@ from __future__ import annotations
 
 import json
 import os
+from datetime import date, timedelta
 
 HIST = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                     "data", "area_history")
 WEEKS = 52
 
 
-def _seasons(iso: str) -> dict:
+def _seasons(raw: dict) -> dict:
     """{year: {week: cumulative ha}}, leading uncovered years dropped.
 
     The source writes zero for years before its coverage starts, which
     would draw seasons without fire that nobody observed.
     """
-    path = os.path.join(HIST, f"{iso}.json")
-    if not os.path.exists(path):
-        return {}
-    raw = json.load(open(path))["years"]
     years = {int(y): {int(w): v for w, v in wk.items()}
              for y, wk in raw.items() if wk}
     for y in sorted(years):
@@ -79,7 +77,15 @@ def _label(year: int, week: int) -> str:
 
 
 def rolling(iso: str) -> dict | None:
-    years = _seasons(iso)
+    path = os.path.join(HIST, f"{iso}.json")
+    if not os.path.exists(path):
+        return None
+    return from_years(json.load(open(path))["years"])
+
+
+def from_years(raw: dict) -> dict | None:
+    """rolling(), from an area_history file's own "years" dict."""
+    years = _seasons(raw)
     if not years:
         return None
     year = max(years)
@@ -99,7 +105,9 @@ def rolling(iso: str) -> dict | None:
     mean = sum(finals.values()) / len(finals) if finals else 0
     top = max(finals, key=finals.get) if finals else None
     return {
-        "year": year, "week": week, "label": _label(year, week),
+        "year": year, "week": week,
+        "as_of": (date(year, 1, 1) + timedelta(days=7 * week - 1)).isoformat(),
+        "label": _label(year, week),
         "area_ha": total,
         "mean_ha": round(mean, 1) if mean else None,
         "multiple": round(total / mean, 2) if mean else None,

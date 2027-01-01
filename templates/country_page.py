@@ -52,6 +52,7 @@ from __future__ import annotations
 
 import math
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -346,6 +347,154 @@ def _weekly_area(weeks: dict, cur_year: int, hue: str) -> str:
             + "".join(out) + "</svg>")
 
 
+def _short(v: float) -> str:
+    """Axis figures, short enough for the fixed gutter."""
+    return (f"{v / 1_000_000:,.1f}M" if v >= 1_000_000 else
+            f"{v / 1000:,.0f}k" if v >= 10_000 else f"{v:,.0f}")
+
+
+def _week_end(year: int, week: int) -> date:
+    """Last day of a mapped week. Both sources count seven-day weeks from 1 January."""
+    return date(year, 1, 1) + timedelta(days=7 * week - 1)
+
+
+def _rolling_axis(axis: list, X, H: int, top: int, right: float) -> list:
+    """Months under a sliding 52-week axis, and a rule where the year turns."""
+    out, months = [], []
+    for i, (y, w) in enumerate(axis):
+        m = (date(y, 1, 1) + timedelta(days=7 * (w - 1))).month
+        if not months or months[-1][1] != m:
+            months.append((i, m, y))
+    for i, m, y in months:
+        if m not in (1, 4, 7, 10) or (i == 0 and axis[0][1] > 1 and m != 1):
+            continue
+        turn = m == 1 and i > 0
+        if turn:
+            out.append(f'<line x1="{X(i - .5):.1f}" y1="{top}" x2="{X(i - .5):.1f}" '
+                       f'y2="{H - 20}" stroke="var(--ink-faint)" stroke-width="1"/>')
+        text = f"Jan {y}" if m == 1 else MONTHS[m - 1]
+        x = X(i - .5) + 3 if turn else X(i)
+        anchor = "end" if x > right - 40 else "start" if turn or i == 0 else "middle"
+        out.append(_halo("cx-s", right if anchor == "end" else x, H - 6, text, anchor=anchor))
+    return out
+
+
+def _rolling_lines(r: dict, hue: str) -> str:
+    """Compare: the last 52 weeks, and the same 52 weeks in every earlier year.
+
+    Kristjan, 1 January 2027 (D-413). Since 1 January restarted at nothing
+    every New Year and cut the southern summer in half.
+    """
+    W, H, PAD_L, PAD_R, PAD_T, PAD_B = 420, 190, 46, 58, 22, 26
+    rec = r.get("record")
+    ymax = max([r["area_ha"]] + [v[-1] for v in r["earlier"].values()]) * 1.08
+
+    def X(i):
+        return PAD_L + i / 51 * (W - PAD_L - PAD_R)
+
+    def Y(v):
+        return H - PAD_B - v / ymax * (H - PAD_T - PAD_B)
+
+    def line(vals):
+        return " ".join(f"{X(i):.1f},{Y(v):.1f}" for i, v in enumerate(vals))
+
+    out = []
+    for v in (0, ymax / 2):
+        out.append(f'<line x1="{PAD_L}" y1="{Y(v):.1f}" x2="{W - PAD_R}" '
+                   f'y2="{Y(v):.1f}" stroke="var(--rule)" stroke-width="0.7"/>')
+        out.append(_halo("cx-s", PAD_L - 5, Y(v) + 4, _short(v), anchor="end"))
+    out += _rolling_axis(r["axis"], X, H, PAD_T, W - PAD_R)
+    for vals in r["earlier"].values():
+        out.append(f'<polyline points="{line(vals)}" fill="none" '
+                   f'stroke="var(--rule)" stroke-width="1.1"/>')
+    if rec:
+        rv = rec["area_ha"]
+        out.append(f'<line x1="{PAD_L}" y1="{Y(rv):.1f}" x2="{W - PAD_R}" '
+                   f'y2="{Y(rv):.1f}" stroke="var(--ink-faint)" '
+                   f'stroke-width="1" stroke-dasharray="3 3"/>')
+        # On whichever side this year's own line leaves free: it crosses
+        # the old record once, early or late.
+        words = (f'{"old record" if r["rank"] == 1 else "record"}, '
+                 f'{rec["label"]}: {rv:,.0f} ha')
+        cross = next((i for i, v in enumerate(r["cumulative"]) if v > rv), 52)
+        late = cross >= 26
+        out.append(_halo("cx-s", PAD_L + 2 if late else W - PAD_R - 2,
+                         Y(rv) + (-6 if late else 13), words,
+                         anchor="start" if late else "end"))
+    out.append(f'<polyline points="{line(r["cumulative"])}" fill="none" '
+               f'stroke="{hue}" stroke-width="2.4"/>')
+    end = Y(r["cumulative"][-1])
+    out.append(f'<circle cx="{X(51):.1f}" cy="{end:.1f}" r="3.4" fill="{hue}"/>')
+    out.append(_halo("cx-b", X(51) + 7, end + 4, r["label"], fill=hue, weight="600"))
+    return (f'<svg viewBox="0 0 {W} {H}" class="ch" role="img" '
+            f'aria-label="Burnt area adding up over the last 52 weeks, against '
+            f'the same 52 weeks in {len(r["earlier"])} earlier years">'
+            + "".join(out) + "</svg>")
+
+
+def _rolling_bars(r: dict, hue: str) -> str:
+    """Decompose: when in the last 52 weeks it burned."""
+    W, H, PAD_T, PAD_B = 420, 168, 26, 26
+    hi = max(r["weekly"]) * 1.12
+    slot = W / 52.0
+    bw = max(slot * 0.62, 1.6)
+
+    def X(i):
+        return slot * (i + .5)
+
+    def Y(v):
+        return H - PAD_B - (v / hi) * (H - PAD_B - PAD_T)
+
+    out = _rolling_axis(r["axis"], X, H, PAD_T + 24, W)
+    for i, v in enumerate(r["weekly"]):
+        out.append(f'<rect x="{X(i) - bw / 2:.1f}" y="{Y(v):.1f}" width="{bw:.1f}" '
+                   f'height="{max(H - PAD_B - Y(v), 0.8):.1f}" fill="{hue}"/>')
+    top = max(range(52), key=lambda i: r["weekly"][i])
+    d = _week_end(*r["axis"][top])
+    left = X(top) < W / 2
+    out.append(_halo("cx-b", X(top) + (6 if left else -6), Y(r["weekly"][top]) + 4,
+                     f'{r["weekly"][top]:,.0f} ha, week to {d.day} {MONTHS[d.month - 1]}',
+                     anchor="start" if left else "end", fill=hue, weight="600"))
+    return (f'<svg viewBox="0 0 {W} {H}" class="ch" role="img" '
+            f'aria-label="Burnt area in each of the last 52 weeks">'
+            + "".join(out) + "</svg>")
+
+
+def _rolling_column(area: dict) -> str:
+    """The right-hand column from fires/rolling_area.py."""
+    r = area["rolling"]
+    mult = r.get("multiple")
+    hue = emphasis(mult or 0, 1.0)
+    against = (f',<br>{mult:.1f}&times; the average for the same 12 months '
+               f'in earlier years' if mult else "")
+    try:
+        d = date.fromisoformat(str(area["as_of"])[:10])
+        through = f"{d.day} {MONTHS[d.month - 1]} {d.year}"
+    except ValueError:
+        through = str(area["as_of"])
+    return f"""
+      <div class="col">
+        <p class="cell-lab">The last 12 months</p>
+        <p class="hero" style="color:{hue}">
+          {r["area_ha"]:,} <span class="unit">ha</span></p>
+        <p class="cell-sub">burnt area mapped{against}<br>
+          {h(area["instrument"])}, to {h(through)}</p>
+        <p class="ch-lab">Adding up, against earlier years</p>
+        {_rolling_lines(r, hue)}
+        <p class="ch-note">Each grey line is the same 52 weeks in an earlier
+          year, starting from zero. Of {r["of"]} such years, this one ranks
+          {_ordinal(r["rank"])} by area burned.</p>
+        <p class="ch-lab">Week by week</p>
+        {_rolling_bars(r, hue)}
+        <p class="ch-note">Area counts in the week it was mapped, which can
+          be later than the week it burned.</p>
+      </div>"""
+
+
+def _ordinal(n: int) -> str:
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
 # INDEXABLE SINCE D-183, 2026-08-17. The unlisted period ENDED here, it did
 # not fail to exist: fires/SPEC.md line 11 records that unlisted was chosen
 # with Kristjan on 2026-07-25, and defined by two testable conditions, no
@@ -382,7 +531,10 @@ def render(piece: dict, root_prefix: str = "../../") -> str:
         <p class="ch-note">{h(det["daily_note"])}</p>
       </div>"""
 
-    if area:
+    if area and area.get("rolling"):
+        right = _rolling_column(area)
+    elif area:
+        # Until fires/build_country_pages.py passes area["rolling"] (D-413).
         # The area year can trail the page year until week 1 is mapped.
         ayear = area.get("year", year)
         closed = area.get("closed", False)
