@@ -79,6 +79,36 @@ MAP_LINK_CSS = """/* The map's own paper and ink, not tokens: the band is a piec
 """
 
 
+# The story on top of the front page. Kristjan, 31 December 2026, of the mock-up in research/proto/front-california/:
+# "yes, build it and push it live". Words are the Editor's. To take it down, set STORY = None; Editorial asks him when.
+STORY = dict(path="floods/a-river-in-the-sky/", image="front-california.jpg", on="2027-01-01",
+             title="Why California is flooding", line="It starts like a hot bath.")
+STORY_CSS = """
+.story{position:relative;display:flex;align-items:center;min-height:300px;margin:20px 0 34px;padding:26px 30px;
+ color:#f1efea;text-decoration:none;background:#10181d url(%s) 50%% 42%%/cover}
+.story .t{display:block;font:500 46px/1.06 "%s",Georgia,serif;max-width:9em}
+.story .d{display:block;margin-top:10px;font:400 20px/1.35 "%s",Georgia,serif}
+.story:hover .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.story:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (max-width:640px){
+ .story{align-items:flex-start;min-height:330px;padding:18px 16px;background-size:auto 128%%;
+  background-position:72%% 60%%;margin:14px 0 26px}
+ .story::before{content:"";position:absolute;inset:0 0 45%%;background:linear-gradient(#10181df2,#10181d00)}
+ .story>span{position:relative}
+ .story .t{font-size:33px}
+ .story .d{font-size:18px;margin-top:6px}}
+"""
+
+
+def story_link(root_prefix):
+    """The card for STORY, its styles and its date, or nothing if there is no story or its page or picture is missing."""
+    if not STORY or not all((ROOT / "docs" / f).exists() for f in (STORY["path"] + "index.html", STORY["image"])):
+        return "", "", None
+    return ('\n<a class="story" href="%s%s"><span><span class="t">%s <span aria-hidden="true">&rarr;</span></span>'
+            '<span class="d">%s</span></span></a>\n' % (root_prefix, STORY["path"], h(STORY["title"]), h(STORY["line"])),
+            STORY_CSS % (root_prefix + STORY["image"], T.FONT_PROSE, T.FONT_PROSE), STORY["on"])
+
+
 def map_link(root_prefix):
     """The band that leads to the map at /elnino/ and its styles, or nothing:
     until launch this page comes out byte for byte as it did without it.
@@ -842,6 +872,7 @@ def _crops_record_clause(d, n_marks):
 
 def page(d, canonical, og_image_url, root_prefix, desc, brief_date_iso):
     _link, _link_css = map_link(root_prefix)
+    _story, _story_css, _story_on = story_link(root_prefix)
     # The map and the lede are isolated too: a failure in either leaves the
     # readings and the issue standing. A failed map draws no counts line,
     # since zeros there would state "0 drawn" as a finding.
@@ -1106,7 +1137,7 @@ svg .mln{{font-family:"{prose}",Georgia,serif;font-size:12px;fill:var(--ink);
 {masthead}
 
 <div class="asof"><span style="color:var(--ink)">Updated {updated}</span></div>
-
+{story}
 <p class="standing">{standing}</p>
 <h1>{lede}</h1>{map_link}
 <div class="seclab">Where, this week
@@ -1210,7 +1241,7 @@ averaged</span></div>
         p25=hb["9715_>2.5"]["mid"], p35=hb["record_>3.5"]["mid"],
         spread=_spread(hb),
         n34=n34, rp=root_prefix, masthead=site_masthead(root_prefix), issue=brief_date_iso,
-        updated=max([x for x in (brief_date_iso, _cut) if x]), standing=h(STANDING_QUESTION), sitename=h(SITE_NAME),
+        updated=max([x for x in (brief_date_iso, _cut, _story_on) if x]), standing=h(STANDING_QUESTION), sitename=h(SITE_NAME),
         desc=h(desc), canonical=h(canonical), ogimage=h(og_image_url),
         analytics=ANALYTICS_SNIPPET, mastcss=SITE_MASTHEAD_CSS,
         rule_dark=T.RULE_DARK, root_prefix=root_prefix,
@@ -1247,7 +1278,7 @@ averaged</span></div>
                   + _safe_crops_clause(d, _mb["n_crops_rec"])) if map_ok else "",
         mb_sst=(" &middot; ocean field observed 7 days to %s"
                 % _mb["sst_date"]) if _mb.get("sst_date") else "",
-        map_link=_link, map_css=_link_css,
+        map_link=_link, map_css=_link_css + _story_css, story=_story,
         script=_mb["script"],
         form=email_capture_form(label="Subscribe"),
         promise=h(EMAIL_CAPTURE_PROMISE), ecss=EMAIL_FORM_CSS,
