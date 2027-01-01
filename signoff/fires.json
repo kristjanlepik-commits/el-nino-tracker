@@ -1,10 +1,10 @@
 {
   "channel": "fires",
-  "approved_hash": "1df096c99a0ef6d0a4bb6a877605ff0f47762357ae2d7aeb6e2fa4d08ab6f764",
-  "approved_commit": "f817fb5446ef969264c3f0eeffa7e7418d974255",
-  "approved_at": "2027-01-01T15:06:47+00:00",
+  "approved_hash": "8343405f283d3f933a6271e37fce275676c55218d50aeb2a0bc8dc6d35837045",
+  "approved_commit": "626438465914ee9a6ceea0df8df69a6c1abfacf0",
+  "approved_at": "2027-01-01T16:28:44+00:00",
   "approved_by": "TLS Fire",
-  "note": "New Year stopgap: preview build reviewed, Spain page viewed rendered, 10 current pages have hectares again labelled 2026 the full year; 2 and 8 January simulated",
+  "note": "D-413 rolling 12-month column: reviewed Spain, France, Canada, Brazil on a preview build, desktop and phone, plus simulated 2027 weeks 1, 9, 20, 39. Totals match burnt_area.json for 91 countries.",
   "inputs": [
     "fires/build_country_pages.py",
     "fires/build_page.py",
