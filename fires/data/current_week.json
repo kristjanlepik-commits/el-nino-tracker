@@ -6566,7 +6566,7 @@
   "USA": {
    "iso": "USA",
    "name": "United States of America",
-   "count": 4560,
+   "count": 4558,
    "sensor": [
     "VIIRS_NOAA20_NRT"
    ],
@@ -6597,7 +6597,7 @@
     "2026-12-28": 844,
     "2026-12-29": 905,
     "2026-12-30": 676,
-    "2026-12-31": 942
+    "2026-12-31": 940
    },
    "daily_expected": 7,
    "daily_due": 7,
@@ -6605,16 +6605,16 @@
    "hist_due": 15,
    "hist_excluded_for_comparability": [],
    "lat": 33.1,
-   "lon": -96.07,
+   "lon": -96.04,
    "basis": "weighted",
    "cropland": {
     "detections_on_crop_pct": 19.12,
     "country_land_crop_pct": 14.65,
     "ratio": 1.305,
     "reading": "enriched",
-    "expected_on_crop": 655.4,
+    "expected_on_crop": 655.1,
     "detections_on_crop": 855.2,
-    "n_detections_sampled": 4474,
+    "n_detections_sampled": 4472,
     "source": "ASAP crop mask v04, 500 m percent cropland, JRC",
     "mask_vintage": {
      "mask": "asap_mask_crop_v04.tif",
@@ -6627,14 +6627,14 @@
     "recur_pct": 13.2,
     "night_pct": 49.5,
     "frp_median": 2.81,
-    "n_detections": 4474,
+    "n_detections": 4472,
     "peak_to_median_day": 1.39,
     "verdict": "fire_like",
     "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
    },
    "reading": {
     "multiple": 1.96,
-    "count": 4560,
+    "count": 4558,
     "publishable": true,
     "withheld_because": null,
     "means": "This week's detections against this country's own mean for the same week in prior years. `publishable` is false when the multiple exists but must not be shown as a fire reading: `persistent_source` means the heat behaves like a flare or fixed industrial source rather than fire, `below_noise_floor` means fewer than 150 detections, which cannot support a ratio, and `no_baseline` means there is no prior-year mean to divide by. Do not compute count/mean yourself; that is this field without its gates."
