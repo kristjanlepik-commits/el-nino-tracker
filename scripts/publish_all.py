@@ -262,6 +262,9 @@ SIGNOFF_INPUTS = {
     "fires": [
         "templates/country_page.py",
         "fires/build_page.py", "fires/build_country_pages.py",
+        # Computes the country pages' hectares and record claims since
+        # D-413, and the builder imports it. Added at Fire's request.
+        "fires/rolling_area.py",
         # Fire found these missing entirely, 2026-08-22: the EU area
         # envelope on /fires (median 839k, 2025 record 1035k, could
         # exceed vs on course to exceed) had NO sign-off coverage. The
