@@ -195,6 +195,13 @@ COMPLETE_KEY = "_complete"
 DEFECTS = os.path.join(REPO, "fires", "data", "archive_defects.json")
 
 
+# The SNPP archive starts on 2012-01-20. 2012 is marked complete, so the
+# days before it read as zero fire and a window touching 1 to 19 January
+# undercounted 2012. The sweep cannot list them: with no neighbours that
+# hold data there is nothing for it to compare against.
+PRE_ARCHIVE = {f"2012-01-{d:02d}" for d in range(1, 20)}
+
+
 def _defective_dates():
     """Dates the SNPP archive is known to be wrong on, thin or absent.
 
@@ -214,7 +221,7 @@ def _defective_dates():
         d = json.load(open(DEFECTS))
     except (OSError, ValueError):
         return set()
-    return set(d.get("thin", [])) | set(d.get("absent", []))
+    return set(d.get("thin", [])) | set(d.get("absent", [])) | PRE_ARCHIVE
 
 
 DEFECTIVE = _defective_dates()

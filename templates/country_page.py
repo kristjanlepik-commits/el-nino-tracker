@@ -328,7 +328,8 @@ def _weekly_area(weeks: dict, cur_year: int, hue: str) -> str:
                      f"{inc[peak]:,.0f} ha in week {peak}", anchor="end",
                      fill=hue, weight="600"))
     out.append(_halo("cx-s", px - 6, Y(inc[peak]) - 4,
-                     f"{len(order)} weeks in, {52 - max(order)} still to come",
+                     f"{len(order)} weeks in, {52 - max(order)} still to come"
+                     if max(order) < 52 else f"all 52 weeks of {cur_year}",
                      anchor="end"))
     early = [w for w in inc if w <= 12]
     if early:
@@ -382,20 +383,23 @@ def render(piece: dict, root_prefix: str = "../../") -> str:
       </div>"""
 
     if area:
+        # The area year can trail the page year until week 1 is mapped.
+        ayear = area.get("year", year)
+        closed = area.get("closed", False)
         right = f"""
       <div class="col">
-        <p class="cell-lab">This year &middot; since 1 January</p>
+        <p class="cell-lab">{f"{ayear} &middot; the full year" if closed else "This year &middot; since 1 January"}</p>
         <p class="hero" style="color:{emphasis(area["multiple"], 1.0)}">
           {area["area_ha"]:,} <span class="unit">ha</span></p>
         <p class="cell-sub">burnt area mapped, {area["multiple"]:.1f}&times;
-          the average for this point in the year<br>
+          the average {"full year" if closed else "for this point in the year"}<br>
           {h(area["instrument"])}, week {area["week"]},
           through {h(area["as_of"])}</p>
         <p class="ch-lab">Cumulative, every season since {area["first_year"]}</p>
-        {_cumulative(area["years"], year, emphasis(area["multiple"], 1.0))}
+        {_cumulative(area["years"], ayear, emphasis(area["multiple"], 1.0))}
         <p class="ch-note">{h(area["cumulative_note"])}</p>
-        <p class="ch-lab">Week by week, {year} so far</p>
-        {_weekly_area(area["years"][year], year, emphasis(area["multiple"], 1.0))}
+        <p class="ch-lab">Week by week, {ayear}{"" if closed else " so far"}</p>
+        {_weekly_area(area["years"][ayear], ayear, emphasis(area["multiple"], 1.0))}
         <p class="ch-note">{h(area["weekly_note"])}</p>
       </div>"""
     else:

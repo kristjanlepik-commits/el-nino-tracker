@@ -79,7 +79,13 @@ def pretty_day(iso: str) -> str:
         return iso
 
 
-def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
+def build_piece(ev, det, area_cur, area_years, window, elsewhere, year,
+                area_year=None):
+    # TWO YEARS, because the two instruments cross New Year a week apart:
+    # detections on 1 January, mapped area when week 1 closes, about the
+    # 7th. `closed` means the area figure is a finished season.
+    area_year = area_year or year
+    closed = bool(area_cur and (area_cur.get("week") or 0) >= 52)
     name = ev["region"]
     hist = {int(k): v for k, v in det["hist"].items()}
     now, mean = det["count"], det["mean"]
@@ -151,10 +157,10 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
 
     if area_cur and area_years and not (volume_context and not anomalous):
         year_mult = area_cur.get("multiple") or 0.0
-        prev = [y for y in area_years if y != year]
+        prev = [y for y in area_years if y != area_year]
         rec = max(prev, key=lambda y: max(area_years[y].values())) if prev else None
         rec_v = max(area_years[rec].values()) if rec else 0
-        beat_record = bool(rec and max(area_years[year].values()) > rec_v)
+        beat_record = bool(rec and max(area_years[area_year].values()) > rec_v)
         # A broken all-time record outranks any ratio. Comparing the two
         # multiples alone put France on its week at 10.2x against 8.9x,
         # which is true but weaker than the fact it displaced: a season
@@ -163,10 +169,14 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
         # ratio is more extreme than it. Below that, the two multiples
         # decide.
         if beat_record:
-            claim = (f"{name} has already burned more this year than in "
+            claim = (f"{name} burned more in {area_year} than in any "
+                     f"other year on record" if closed else
+                     f"{name} has already burned more this year than in "
                      f"any full year on record")
         elif year_mult > week_mult and not unstable:
-            claim = (f"{name} has burned {year_mult:.1f} times its normal "
+            claim = (f"{name} burned {year_mult:.1f} times its normal "
+                     f"area in {area_year}" if closed else
+                     f"{name} has burned {year_mult:.1f} times its normal "
                      f"area for this point in the year")
 
     piece = {
@@ -178,7 +188,8 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
             "Two questions, side by side. How bad was this week, measured "
             "against every week like it. How bad is the year, measured "
             "against every season on record. Different instruments, "
-            "different units, and one of them is not finished."),
+            "different units"
+            + ("." if closed else ", and one of them is not finished.")),
         "attribution": ev.get("attribution"),   # D-076: null, not "pending"
         # Orthogonal, and a country carries more than one: Spain is
         # anomalous AND pinned, Canada is pinned AND volume_context and
@@ -220,7 +231,8 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
             "The multiple is a rate: how much fire activity satellites "
             "detected this week against what this week normally looks "
             "like. The hectare figure is a stock: how much land has been "
-            "mapped as burnt since January. A country can have an "
+            f"mapped as burnt {f'in {area_year}' if closed else 'since January'}. "
+            "A country can have an "
             "unremarkable week and still be having a record year, and the "
             "reverse is also true."),
         "what_this_is_not": (
@@ -264,15 +276,15 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
             area_years = {y: v for y, v in area_years.items()
                           if y >= _ordered[_lead]}
         first_year = min(area_years)
-        prev = [y for y in area_years if y != year]
+        prev = [y for y in area_years if y != area_year]
         rec = max(prev, key=lambda y: max(area_years[y].values())) if prev else None
         rec_v = max(area_years[rec].values()) if rec else 0
-        cur_v = max(area_years[year].values())
-        beat = (f"It has already passed {rec}, the previous record season, "
+        cur_v = max(area_years[area_year].values())
+        beat = (f"It {'' if closed else 'has already '}passed {rec}, the previous record season, "
                 f"at {rec_v:,.0f} ha." if rec and cur_v > rec_v else
                 f"The record season, {rec}, reached {rec_v:,.0f} ha."
                 if rec else "")
-        weeks_in = max(area_years[year])
+        weeks_in = max(area_years[area_year])
         piece["area"] = {
             "area_ha": area_cur["area_ha"],
             "multiple": area_cur.get("multiple") or 0.0,
@@ -281,15 +293,18 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
             "source": area_cur.get("source", ""),
             "instrument": f'{area_cur.get("source", "")} mapped perimeters, weekly',
             "years": area_years,
+            "year": area_year,
+            "closed": closed,
             "first_year": first_year,
             "cumulative_note": (
-                f"Only this year carries hue; every grey line is one earlier "
+                f"Only {area_year if closed else 'this year'} carries hue; every grey line is one earlier "
                 f"season accumulating from January. {beat}"),
             "weekly_note": (
                 f"Week by week rather than cumulative, so a single heavy "
-                f"week is visible as one. The cell runs to week 52: "
-                f"{52 - weeks_in} weeks of this season have not happened "
-                f"yet."),
+                f"week is visible as one."
+                + ("" if closed else
+                   f" The cell runs to week 52: {52 - weeks_in} weeks of "
+                   f"this season have not happened yet.")),
         }
         # Instruments, plural, both named, each with its own baseline. The
         # source is read per country: 33 of 45 resolve to GWIS and 12 to
@@ -302,7 +317,7 @@ def build_piece(ev, det, area_cur, area_years, window, elsewhere, year):
             f'mapped, which need not be the week it burned.')
         piece["rail_baseline"] = (
             f'Weekly multiple: same-week mean, {min(hist)} to {max(hist)}.'
-            f'<br>Cumulative: complete seasons, {first_year} to {year - 1}.')
+            f'<br>Cumulative: complete seasons, {first_year} to {area_year - 1}.')
         piece["rail_revision"] = (
             'Mapped area for recent weeks rises as perimeters are '
             'completed, and a week&rsquo;s area may be mapped after the '
@@ -347,7 +362,10 @@ def main() -> None:
     except (OSError, ValueError, KeyError):
         areas = {}
     name2iso = {v.get("name"): k for k, v in dets.items()}
-    year = date.today().year
+    # The year the detections week ENDS in. The clock said 2027 on the
+    # morning the page still showed 25 to 31 December 2026.
+    year = max((date.fromisoformat(e["date"]).year for e in events
+                if e.get("date")), default=date.today().year)
 
     written = 0
     for ev in events:
@@ -371,13 +389,14 @@ def main() -> None:
         if area_cur and not (area_cur.get("area_ha") or 0):
             area_cur = None
         area_years = None
+        area_year = (area_cur or {}).get("year") or year
         hist_path = os.path.join(AREA_HIST, f"{iso}.json")
         if area_cur and os.path.exists(hist_path):
             try:
                 raw = json.load(open(hist_path))["years"]
                 area_years = {int(y): {int(w): v for w, v in wk.items()}
                               for y, wk in raw.items()}
-                if year not in area_years:
+                if area_year not in area_years:
                     area_years = None
             except (OSError, ValueError, KeyError):
                 area_years = None
@@ -396,7 +415,7 @@ def main() -> None:
             if len(elsewhere) == 3:
                 break
         piece = build_piece(ev, det, area_cur, area_years, window,
-                            elsewhere, year)
+                            elsewhere, year, area_year)
         out = os.path.join(OUTDIR, slugify(ev["region"]))
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w") as fh:

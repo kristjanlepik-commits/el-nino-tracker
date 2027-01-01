@@ -52,7 +52,9 @@ def main():
             except ValueError:
                 years = {}
         todo = [y for y in range(first, this_year + 1)
-                if str(y) not in years or y == this_year]
+                # Last year too: GWIS keeps revising it upward after it
+                # closes (Brazil 2026 rose 31,376 ha overnight into 2027).
+                if str(y) not in years or y >= this_year - 1]
         if not todo:
             continue
         for y in todo:

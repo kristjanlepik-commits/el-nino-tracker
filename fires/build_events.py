@@ -667,7 +667,12 @@ def main():
     # The years a complete baseline WOULD span. Compared against what
     # each country's hist actually holds, so a consumer can see 13 of 14
     # rather than inferring a 13-year record.
-    YEARS_EXPECTED = list(range(2012, datetime.now(timezone.utc).year))
+    # READ FROM THE BASELINE, NOT THE CLOCK. This was 2012 to last year, so
+    # on 2027-01-01 it grew to 15 while the baseline stayed 2012-2025, and
+    # three headlines said "of 16, 1 excluded" when 15 were compared and
+    # none excluded. 2026 is not in the baseline: SNPP ended that November.
+    _y0, _y1 = (int(y) for y in hist_doc["years"].split("-"))
+    YEARS_EXPECTED = list(range(_y0, _y1 + 1))
     # Years the baseline dropped deliberately so the current week could keep
     # a day they were defective on. Distinct from years with no archive,
     # which are a genuine gap and stay counted as due.

@@ -52,19 +52,41 @@ def get(url, tries=3):
 
 
 def latest_cumulative(scope, iso):
-    """Last populated cumulative row, or None if the source has no data."""
-    try:
-        doc = get(f"{BASE}/{scope}/weekly?country={iso}&year={YEAR}")
-    except Exception:
-        return None
-    rows = [r for r in doc.get("banfcumulative", [])
-            if r.get("area_ha") is not None]
-    return rows[-1] if rows else None
+    """(last populated cumulative row, its year), or (None, None).
+
+    A NEW YEAR HAS NO ROWS UNTIL ITS FIRST WEEK CLOSES, about 7 January.
+    On 2027-01-01 this asked for 2027 only, got 52 nulls per country,
+    read that as "no data", and the run wrote an empty file over 97 good
+    countries: every current page then said no series is published for
+    the country. So an empty new year falls back to the year just ended,
+    and the year travels with the row so no page can call it this year.
+    """
+    for year in (YEAR, YEAR - 1):
+        try:
+            doc = get(f"{BASE}/{scope}/weekly?country={iso}&year={year}")
+        except Exception:
+            return None, None
+        rows = [r for r in doc.get("banfcumulative", [])
+                if r.get("area_ha") is not None]
+        if rows:
+            return rows[-1], year
+    return None, None
+
+
+def as_of_date(row, year):
+    """The week's close, in the year that was ASKED for.
+
+    `mddate` carries the month and day of the week's close but stamps the
+    server's current year on every year: on 2027-01-01, week 52 of 2026
+    came back as 20271230.
+    """
+    md = str(row["mddate"])
+    return date(year, int(md[4:6]), int(md[6:8]))
 
 
 
 
-def _clean_avg(iso, week):
+def _clean_avg(iso, week, year):
     """Mean prior-year burnt area at this week, ignoring a LEADING run of
     all-zero years.
 
@@ -121,7 +143,7 @@ def _clean_avg(iso, week):
                               "than averaged", "years_dropped": lead}, {}
 
     per_year = {y: years[y][wk] for y in ordered[lead:]
-                if int(y) < YEAR and wk in years[y]}
+                if int(y) < year and wk in years[y]}
     used = list(per_year.values())
     if not used:
         return None, {"basis": "no prior year carries this week"}, {}
@@ -131,7 +153,7 @@ def _clean_avg(iso, week):
              "years_used": len(used), "years_dropped": lead},
             per_year)
 
-def _week_step(iso, week):
+def _week_step(iso, week, year):
     """Hectares mapped in THIS week alone, both sides from the same file.
 
     WHY THIS SHIPS RATHER THAN LEAVING CONSUMERS TO SUBTRACT. area_ha is
@@ -174,7 +196,7 @@ def _week_step(iso, week):
         years = raw.get("years") or raw
     except (OSError, ValueError):
         return None
-    cur_year = years.get(str(YEAR)) or {}
+    cur_year = years.get(str(year)) or {}
     a, b = str(int(week) - 1), str(week)
     if a not in cur_year or b not in cur_year:
         return None
@@ -208,24 +230,24 @@ def main():
     out, stale, missing = {}, [], []
     for i, (iso, c) in enumerate(hist.items(), 1):
         # EFFIS first for its longer record, GWIS as the global fallback.
-        row, scope = latest_cumulative("effis", iso), "effis"
+        (row, year), scope = latest_cumulative("effis", iso), "effis"
         if row is None:
-            row, scope = latest_cumulative("gwis", iso), "gwis"
+            (row, year), scope = latest_cumulative("gwis", iso), "gwis"
         if row is None:
             missing.append(iso)
             continue
-        md = str(row["mddate"])
-        asof = datetime.strptime(md, "%Y%m%d").date()
+        asof = as_of_date(row, year)
         lag = (date.today() - asof).days
         if lag > MAX_LAG_DAYS:
             stale.append(f"{iso} ({lag}d)")
-        avg, avg_basis, at_week = _clean_avg(iso, row["week"])
-        step = _week_step(iso, row["week"])
+        avg, avg_basis, at_week = _clean_avg(iso, row["week"], year)
+        step = _week_step(iso, row["week"], year)
         if avg is None:
             avg = row.get("area_ha_avg") or 0
             avg_basis = {"basis": "EFFIS area_ha_avg, unadjusted"}
         out[iso] = {
             "name": c["name"], "source": scope.upper(),
+            "year": year,     # the year area_ha belongs to, not today's
             "week": row["week"], "as_of": asof.isoformat(), "lag_days": lag,
             "area_ha": row["area_ha"],
             "avg_ha": round(avg, 1) if avg else None,
@@ -275,6 +297,14 @@ def main():
               f"{row['area_ha']:>11,} ha  x{out[iso]['multiple'] or 0:<5}",
               flush=True)
         time.sleep(0.3)
+
+    # NEVER REPLACE A GOOD FILE WITH A THIN ONE. Exit 1 leaves the previous
+    # data on disk, which fetch_area_daily and the workflow already treat
+    # as "older, still valid". The 2027-01-01 run wrote 0 countries and
+    # exited 0, so every step after it reported success.
+    if len(out) < len(hist) * 0.9:
+        raise SystemExit(f"REFUSING to write: {len(out)}/{len(hist)} "
+                         f"countries have burnt area. Previous file kept.")
 
     doc = {
         "_readme": [
