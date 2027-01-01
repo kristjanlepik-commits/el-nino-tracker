@@ -2572,7 +2572,7 @@
   "IDN": {
    "iso": "IDN",
    "name": "Indonesia",
-   "count": 580,
+   "count": 588,
    "sensor": [
     "VIIRS_NOAA20_NRT"
    ],
@@ -2603,7 +2603,7 @@
     "2026-12-28": 50,
     "2026-12-29": 63,
     "2026-12-30": 84,
-    "2026-12-31": 78
+    "2026-12-31": 87
    },
    "daily_expected": 7,
    "daily_due": 7,
@@ -2616,11 +2616,11 @@
    "cropland": {
     "detections_on_crop_pct": 4.29,
     "country_land_crop_pct": 3.63,
-    "ratio": 1.183,
+    "ratio": 1.182,
     "reading": "insufficient_sample",
-    "expected_on_crop": 20.7,
-    "detections_on_crop": 24.4,
-    "n_detections_sampled": 569,
+    "expected_on_crop": 20.9,
+    "detections_on_crop": 24.8,
+    "n_detections_sampled": 577,
     "source": "ASAP crop mask v04, 500 m percent cropland, JRC",
     "mask_vintage": {
      "mask": "asap_mask_crop_v04.tif",
@@ -2631,16 +2631,16 @@
    },
    "persistence": {
     "recur_pct": 0.0,
-    "night_pct": 46.4,
-    "frp_median": 3.23,
-    "n_detections": 569,
-    "peak_to_median_day": 1.81,
+    "night_pct": 47.1,
+    "frp_median": 3.16,
+    "n_detections": 577,
+    "peak_to_median_day": 1.68,
     "verdict": "fire_like",
     "means": "How often this week's detections recur in the same 500 m cell across the seven days, with the night share and median radiative power beside it. A fire burns an area and moves or goes out; a flare or industrial source returns to the same pixel night after night at low power. An inference from REPETITION, not a measurement of what is there."
    },
    "reading": {
-    "multiple": 0.95,
-    "count": 580,
+    "multiple": 0.96,
+    "count": 588,
     "publishable": true,
     "withheld_because": null,
     "means": "This week's detections against this country's own mean for the same week in prior years. `publishable` is false when the multiple exists but must not be shown as a fire reading: `persistent_source` means the heat behaves like a flare or fixed industrial source rather than fire, `below_noise_floor` means fewer than 150 detections, which cannot support a ratio, and `no_baseline` means there is no prior-year mean to divide by. Do not compute count/mean yourself; that is this field without its gates."
