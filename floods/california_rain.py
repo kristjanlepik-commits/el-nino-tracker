@@ -4,7 +4,8 @@ Declared before looking at the long-run ranks (31 Dec 2026): the stations and th
 Station rain: NOAA ACIS daily gauge data (preliminary for 2026). A spell is only counted when at least
 90% of its days are reported. Ranks compare the wettest spell of each length since 1 October with the
 wettest 1 October to end-of-data spell of every other year, so like is compared with like.
-Outlook: ECMWF's 51-member ensemble via Open-Meteo, 15 days, added to what has already fallen. It is
+Outlook: ECMWF's 51-member ensemble via Open-Meteo, 15 days, added to what has already fallen;
+it starts the day after each gauge's last reading. It is
 ECMWF's forecast, not ours, at a model grid point, so it is scaled by how that model compared with this
 gauge since 1 October.
 
@@ -67,6 +68,7 @@ def station(item):
     order = sorted(tot, key=tot.get, reverse=True)
     med = float(np.median([v for y, v in tot.items() if y != 2026]))
     out = {"acis_name": d["meta"]["name"], "lat": la, "lon": lo, "last_day": last.isoformat(), "years": len(tot),
+           "wettest_days": [[round(v, 2), k.isoformat()] for k, v in sorted(((k, v) for k, v in day.items() if v == v), key=lambda z: -z[1])[:8]],
            "first_year": min(tot), "since_1_oct_in": round(tot[2026], 2), "median_in": round(med, 2),
            "times_median": round(tot[2026] / med, 2), "rank": order.index(2026) + 1,
            "wettest": [[y, round(tot[y], 2)] for y in order[:5]],
@@ -87,13 +89,14 @@ def station(item):
                            "strong_el_nino": {y: round(whole[y], 2) for y in STRONG if y in whole}}
     # A winter with gaps after mid January still gets its line, cut there. Until 31 Dec 2026 it was dropped,
     # which hid San Jose's own record, 1894-95, from the chart while the text named it.
-    cut = (dt.date(2027, 1, 13) - dt.date(2026, 10, 1)).days + 1
+    # The cut follows the forecast's last day, or a chart drawn to that day would run past the line.
+    cut = (dt.date.today() + dt.timedelta(14) - dt.date(2026, 10, 1)).days + 1
     size = {y: 273 if np.isfinite(x).mean() >= 0.9 else cut for y, x in seas.items() if np.isfinite(x[:cut]).mean() >= 0.9}
     size[2026] = n
     out["cumulative_in"] = {str(y): [round(float(z), 2) for z in np.nancumsum(seas[y])][:size[y]] for y in sorted(size)}
     if "--history-only" in sys.argv:
         return name, out
-    u = ("https://ensemble-api.open-meteo.com/v1/ensemble?models=ecmwf_ifs025&daily=precipitation_sum&forecast_days=15"
+    u = ("https://ensemble-api.open-meteo.com/v1/ensemble?models=ecmwf_ifs025&daily=precipitation_sum&forecast_days=15&past_days=5"
          f"&precipitation_unit=inch&timezone=America%2FLos_Angeles&latitude={la}&longitude={lo}")
     try:
         f = json.load(urllib.request.urlopen(u, timeout=60))["daily"]
@@ -102,6 +105,10 @@ def station(item):
         c = np.nancumsum(mem[:, keep], axis=1)
         good = np.isfinite(mem[:, keep]).all(axis=0)
         c = c[:, good]; days = [f["time"][i] for i, g in zip(keep, good) if g]
+        # A gauge that reports late must not lose the days between its last reading and today. On 2 Jan 2027
+        # downtown Los Angeles had no reading for 1 January, the day of the storm: that day stays forecast.
+        if days != [(last + dt.timedelta(i + 1)).isoformat() for i in range(len(days))]:
+            raise ValueError(f"forecast does not follow on from the gauge: {last} then {days[:2]}")
         end = (dt.date.fromisoformat(days[-1]) - dt.date(2026, 10, 1)).days + 1
         hist = {y: float(np.nansum(x[:end])) for y, x in seas.items() if y < 2026 and np.isfinite(x[:end]).mean() >= 0.9}
         # A model grid square is not a gauge: scale by how the same model did here since 1 October

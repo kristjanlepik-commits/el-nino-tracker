@@ -194,17 +194,24 @@ def mountains():
     save("mountains", {"source": "NOAA ACIS daily gauges, 28 to 30 December 2026, inches, preliminary; volunteer gauges read in the morning, airports at midnight", "transects": out})
 
 
-def risk():
+def risk(days=(1, 2, 3), name="friday", note="High is the top of four levels. Replace with measured rain on 2 January."):
     out = {}
-    for k in (1, 2, 3):
+    for k in days:
         d = json.loads(get(f"https://www.wpc.ncep.noaa.gov/exper/eromap/geojson/Day{k}_Latest.geojson"))
         r = lambda g: [[[[round(a, 2), round(b, 2)] for a, b, *_ in ring] for ring in poly] for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]])]
         out[f"day{k}"] = {"valid": d["features"][0]["properties"]["VALID_TIME"], "issued_utc": d["features"][0]["properties"]["ISSUE_TIME"],
                           "areas": [{"level": f["properties"]["OUTLOOK"], "polygons": r(f["geometry"])} for f in d["features"]]}
-    save("friday", {"source": "NOAA Weather Prediction Center, Excessive Rainfall Outlook. NOAA's forecast, not ours", "outlook": out,
-                    "note": "High is the top of four levels. Replace with measured rain on 2 January."})
+    save(name, {"source": "NOAA Weather Prediction Center, Excessive Rainfall Outlook. NOAA's forecast, not ours", "outlook": out,
+                    "note": note})
     print({k: (v["valid"], v["issued_utc"], [a["level"] for a in v["areas"]]) for k, v in out.items()})
 
 
+def north():
+    """5 and 6 January, northern California. Saved apart from "friday", which the live page is still drawn from."""
+    risk((3, 4, 5), "north", "Moderate is level 3 of 4: at least a 40% chance of rain heavy enough for flash floods within 25 miles of a point. "
+         "The discussion issued with it expects 3 to 8 inches in the 24 hours from 4 a.m. on Tuesday 5 January, Pacific time. "
+         "Replace with measured rain on 6 January.")
+
+
 if __name__ == "__main__":
-    {"sea": sea, "ground": ground, "burn": burn, "mountains": mountains, "risk": risk}[sys.argv[1]]()
+    {"sea": sea, "ground": ground, "burn": burn, "mountains": mountains, "risk": risk, "north": north}[sys.argv[1]]()
