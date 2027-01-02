@@ -9,8 +9,10 @@ FLO reviewed the earlier text: `research/california_copy_review_flo_2026-12-31.m
 
 **Not on the page now:** air, map-1 to 4, river-1 to 7, mountains, ground-1, ground-2. Kept until the build stops asking for them.
 
-**Out of date after Friday 1 January:** sponge-forecast, next-1, src-risk. Rewrite on 2 January with what was measured.
-next-2 and next-3 move with each forecast run.
+**Changed 2 January:** next-1, next-2, rain-2 and src-risk, after FLO's update, checked against NOAA ACIS and the Weather Prediction Center.
+Take off the page: sponge-forecast, ground-3 and the Friday map. Put rain-2 under rain-1.
+
+**Out of date after Wednesday 6 January:** next-1, next-2, src-risk. next-3 moves with each forecast run.
 
 ## headline
 
@@ -126,11 +128,11 @@ Did El Niño do this?
 
 ## src-rain
 
-**Rain.** NOAA ACIS gauges, preliminary, to 30 December (Los Angeles to 29 December). From 28 to 30 December: Santa Cruz 91 mm, the ridge above Los Gatos 250 mm, San Jose 74 mm. In the chart, each pale line is one past winter; Los Angeles and San Francisco are the downtown gauges. Forecast: ECMWF, 51 runs, scaled to each gauge; the band holds the middle 8 in 10 runs. El Niño winters: Los Angeles downtown, 1 October to 30 June.
+**Rain.** NOAA ACIS gauges, preliminary, to 30 December (Los Angeles to 29 December). From 28 to 30 December: Santa Cruz 91 mm, the ridge above Los Gatos 250 mm, San Jose 74 mm. In the chart, each pale line is one past winter; Los Angeles and San Francisco are the downtown gauges. Forecast: ECMWF, 51 runs, scaled to each gauge; the band holds the middle 8 in 10 runs. El Niño winters: Los Angeles downtown, 1 October to 30 June. San Diego, 1 January: NOAA ACIS, preliminary, level with 6 February 1937.
 
 ## src-risk
 
-**Flood risk.** NOAA Weather Prediction Center, excessive rainfall outlook, Friday 4 a.m. to Saturday 4 a.m. in California, issued {risk_issued}. High means at least a 70% chance of rain heavy enough for flash floods within 25 miles of a point.
+**Flood risk.** NOAA Weather Prediction Center, excessive rainfall outlook for Tuesday 5 and Wednesday 6 January, issued 2 January. Level 3, Moderate, means at least a 40% chance of rain heavy enough for flash floods within 25 miles of a point.
 
 ## map-1
 
@@ -206,7 +208,7 @@ Dry soil soaks up rain until it is full. NOAA expects that in Southern Californi
 
 ## rain-2
 
-San Diego has had 2.8 times its normal rain, Los Angeles 2.1 times and San Francisco 1.8 times.
+**San Diego got 2.71 inches (69 mm) on New Year's Day.** It was the city's fifth-wettest day since 1850.
 
 ## elnino-1
 
@@ -218,11 +220,11 @@ Eight of the nine strong El Niño winters since 1950 were wetter than normal in 
 
 ## next-1
 
-**On Friday, NOAA's highest flood risk, level 4 of 4, covers Santa Barbara, Los Angeles and San Diego.**
+**On Tuesday, NOAA expects 3 to 8 inches (75 to 200 mm) of rain in northern California.** The flood risk is level 3 of 4.
 
 ## next-2
 
-More is likely. NOAA gives central and northern California a better than 70% chance of a wetter than normal 5 to 9 January.
+Wednesday is level 3 too, and by then the ground will be soaked.
 
 ## next-3
 
