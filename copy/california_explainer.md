@@ -9,7 +9,7 @@ FLO reviewed the earlier text: `research/california_copy_review_flo_2026-12-31.m
 
 **Not on the page now:** air, map-1 to 4, river-1 to 7, mountains, ground-1, ground-2. Kept until the build stops asking for them.
 
-**Changed 2 January:** next-1, next-2, rain-2 and src-risk, after FLO's update, checked against NOAA ACIS and the Weather Prediction Center.
+**Changed 2 January:** next-1, next-2, next-3, rain-1, rain-2, src-rain and src-risk, after FLO's update (data 771035c2f), checked against NOAA ACIS and the Weather Prediction Center.
 Take off the page: sponge-forecast, ground-3 and the Friday map. Put rain-2 under rain-1.
 
 **Out of date after Wednesday 6 January:** next-1, next-2, src-risk. next-3 moves with each forecast run.
@@ -128,7 +128,7 @@ Did El Niño do this?
 
 ## src-rain
 
-**Rain.** NOAA ACIS gauges, preliminary, to 30 December (Los Angeles to 29 December). From 28 to 30 December: Santa Cruz 91 mm, the ridge above Los Gatos 250 mm, San Jose 74 mm. In the chart, each pale line is one past winter; Los Angeles and San Francisco are the downtown gauges. Forecast: ECMWF, 51 runs, scaled to each gauge; the band holds the middle 8 in 10 runs. El Niño winters: Los Angeles downtown, 1 October to 30 June. San Diego, 1 January: NOAA ACIS, preliminary, level with 6 February 1937.
+**Rain.** NOAA ACIS gauges, preliminary, to 1 January (Los Angeles to 31 December). From 28 to 30 December: Santa Cruz 91 mm, the ridge above Los Gatos 250 mm, San Jose 74 mm. In the chart, each pale line is one past winter; Los Angeles and San Francisco are the downtown gauges. Forecast: ECMWF, 51 runs, scaled to each gauge; the band holds the middle 8 in 10 runs. El Niño winters: Los Angeles downtown, 1 October to 30 June. San Diego, 1 January: NOAA ACIS, preliminary, level with 6 February 1937.
 
 ## src-risk
 
@@ -204,7 +204,7 @@ Dry soil soaks up rain until it is full. NOAA expects that in Southern Californi
 
 ## rain-1
 
-**San Jose has had 8.8 inches (224 mm) of rain since 1 October, 2.2 times normal.** In 130 years of records, only six had more by this date.
+**San Jose has had 9.4 inches (240 mm) of rain since 1 October, 2.3 times normal.** In 130 years of records, only four had more by this date.
 
 ## rain-2
 
@@ -228,4 +228,4 @@ Wednesday is level 3 too, and by then the ground will be soaked.
 
 ## next-3
 
-**San Jose could break a record from 1895.** ECMWF's forecast points to 11.9 to 15.2 inches (301 to 385 mm) by 13 January. The most by that date is 11.7 (297 mm).
+**San Jose is on course to break a record from 1956.** ECMWF's forecast points to 13.1 to 15.7 inches (331 to 399 mm) by 15 January. The most by that date is 13.2 (336 mm).
