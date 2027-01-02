@@ -1,13 +1,14 @@
 {
   "channel": "fires",
-  "approved_hash": "8343405f283d3f933a6271e37fce275676c55218d50aeb2a0bc8dc6d35837045",
-  "approved_commit": "626438465914ee9a6ceea0df8df69a6c1abfacf0",
-  "approved_at": "2027-01-01T16:28:44+00:00",
+  "approved_hash": "b58af89b1619163b091139433caf098b8de81b4dd769248f08cfc508dd0b12a7",
+  "approved_commit": "2da5687a3325649078e687cc3be29b33b160916c",
+  "approved_at": "2027-01-02T13:28:48+00:00",
   "approved_by": "TLS Fire",
-  "note": "D-413 rolling 12-month column: reviewed Spain, France, Canada, Brazil on a preview build, desktop and phone, plus simulated 2027 weeks 1, 9, 20, 39. Totals match burnt_area.json for 91 countries.",
+  "note": "rolling_area.py joins the sign-off inputs (Platform aff6d494b). No input changed since the 1 January review. Rebuilt all 12 pages on 2 January data: identical to the published ones, hectares match burnt_area.json for 91 countries.",
   "inputs": [
     "fires/build_country_pages.py",
     "fires/build_page.py",
+    "fires/rolling_area.py",
     "run_brief.py::ANALYTICS_SNIPPET",
     "run_brief.py::PAGES_BASE_URL",
     "run_brief.py::SITE_NAME",
